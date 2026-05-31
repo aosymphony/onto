@@ -12,6 +12,6 @@ name = "systems_db_mongodb"
 path = "src/lib.rs"
 
 [dependencies]
-foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+foundation-asset = { git = "https://github.com/bs2910/ao-base.git", tag = "v0.2.0" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
