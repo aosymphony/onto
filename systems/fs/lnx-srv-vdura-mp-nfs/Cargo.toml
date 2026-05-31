@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-srv-vdura-mp-nfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VDURA / PanFS NFS-gateway surface (NFSv3 / NFSv4.x exports served from the realm director, parallel sibling to the SMB / DirectFlow / S3 surfaces against the same data): product-foundation crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_srv_vdura_mp_nfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

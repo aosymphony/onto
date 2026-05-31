@@ -1,0 +1,81 @@
+//! # product-mssql-rds
+//!
+//! Vendor: AWS (hosting Microsoft SQL Server). Product-foundation
+//! crate for **AWS RDS for SQL Server**. Distinct product line from
+//! on-prem [`product-mssql`] and from Azure-hosted SQL flavours
+//! ([`product-mssql-azure`], [`product-mssql-managed-instance`]).
+//!
+//! Identity is the AWS DB instance id + RDS endpoint hostname;
+//! the AWS region is required for control-plane operations
+//! (`describe-db-snapshots`, `create-db-snapshot`). Backup model
+//! is `msdb.dbo.rds_backup_database` to S3 — `s3_bucket` /
+//! `s3_prefix` are backup-job knobs, not identity, and stay in
+//! the extractor's `RdsSqlBackupConfig`.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize, Default)]
+#[serde(rename_all = "snake_case")]
+pub enum Auth {
+    /// SQL auth — username + password against the RDS endpoint.
+    #[default]
+    Sql,
+    /// AWS IAM database authentication.
+    Iam,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// AWS DB instance identifier (e.g. `appdb-prod`).
+    pub instance_id: String,
+    /// RDS instance endpoint FQDN (e.g.
+    /// `appdb-prod.cluster-xyz.us-east-1.rds.amazonaws.com`).
+    /// Required for the SQL data plane.
+    #[serde(default)]
+    pub instance_endpoint: String,
+    /// SQL Server port (default 1433).
+    #[serde(default = "default_port")]
+    pub port: u16,
+    /// AWS region. Optional — falls back to the AWS CLI's
+    /// configured default.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub aws_region: Option<String>,
+
+    #[serde(default)]
+    pub auth: Auth,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub username: Option<String>,
+    #[serde(default, skip_serializing)]
+    pub password: Option<String>,
+}
+
+fn default_port() -> u16 {
+    1433
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("HTTP error: {0}")]
+    Http(String),
+    #[error("auth error (HTTP {status}): {message}")]
+    Auth { status: u16, message: String },
+    #[error("RDS returned HTTP {status}: {message}")]
+    Server { status: u16, message: String },
+    #[error("sqlcmd failed ({phase}): exit={exit_code}, stderr={stderr}")]
+    SqlcmdFailed {
+        phase: String,
+        exit_code: i32,
+        stderr: String,
+    },
+    #[error("aws CLI failed ({phase}): exit={exit_code}, stderr={stderr}")]
+    AwsCliFailed {
+        phase: String,
+        exit_code: i32,
+        stderr: String,
+    },
+    #[error("malformed config: {0}")]
+    Config(String),
+}

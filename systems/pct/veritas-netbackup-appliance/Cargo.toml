@@ -1,0 +1,16 @@
+[package]
+name = "systems-pct-veritas-netbackup-appliance"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Veritas NetBackup Appliance (5240 / 5340 / Flex / Flex Scale series) — pre-integrated NBU + storage. Sister to product-veritas-netbackup (the software)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_pct_veritas_netbackup_appliance"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

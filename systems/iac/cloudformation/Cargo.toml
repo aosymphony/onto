@@ -1,0 +1,17 @@
+[package]
+name = "systems-iac-cloudformation"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS CloudFormation product-foundation crate (Config, ObjectType, Auth alias, Error). Surface is the AWS CloudFormation API (Sigv4-signed) covering Stack / StackSet / ChangeSet / Template / Resource / StackPolicy / DriftDetection."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_iac_cloudformation"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "systems-saas-google-workspace"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Google Workspace (Gmail / Drive / Calendar / Chat / Meet via Admin SDK + Drive + Gmail APIs): product-foundation crate (Config, Workload, Auth, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_saas_google_workspace"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

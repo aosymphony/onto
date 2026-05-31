@@ -1,0 +1,16 @@
+[package]
+name = "systems-stor-net-brocade"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Brocade Fibre Channel SAN switching (Broadcom-owned post-2016 acquisition) — Gen 6 / Gen 7 / Gen 8 SAN directors + edge switches. Fabric OS (FOS) + Brocade SANnav management. Dominant FC SAN vendor.: product-foundation crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_net_brocade"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

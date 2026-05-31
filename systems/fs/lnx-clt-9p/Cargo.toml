@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-clt-9p"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Plan 9 protocol client (Linux kernel `9p.ko` — used by KVM/QEMU virtio-9p host-share, WSL1 mounts, /usr/lib/9pfs in BSD): product-foundation crate (Config + Error). Sister to product-lnx-srv-9p."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_clt_9p"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

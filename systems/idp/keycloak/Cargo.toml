@@ -1,0 +1,16 @@
+[package]
+name = "systems-idp-keycloak"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Keycloak (Red Hat / IBM-stewarded open-source IdP). Self-hosted. Realm-scoped — each realm is an independent IdP context. URL: https://<keycloak>/realms/<realm>. Auth via admin OAuth2 client + admin user, or Service-Account-Enabled clients. Notable: Realm / Client / User / Group / Role / Identity-Provider (federation) / Authentication-Flow / Required-Action."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_idp_keycloak"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

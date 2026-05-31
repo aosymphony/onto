@@ -1,0 +1,17 @@
+[package]
+name = "systems-orc-gke"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — GCP GKE (Google Kubernetes Engine — managed Kubernetes on GCP): product-foundation crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_orc_gke"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

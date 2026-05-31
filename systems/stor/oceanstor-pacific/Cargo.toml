@@ -1,0 +1,21 @@
+[package]
+name = "systems-stor-oceanstor-pacific"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Huawei OceanStor Pacific (distributed scale-out file/object/HDFS): product-foundation crate (Config + DiscoveryResult vocabulary)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_oceanstor_pacific"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

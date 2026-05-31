@@ -1,0 +1,17 @@
+[package]
+name = "systems-stor-vast-appliance"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VAST Data hardware appliance (DASE chassis: CNodes + DBoxes via NVMe-oF). Sister to product-lnx-srv-vastfs (the software FS layer that runs on this appliance)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_vast_appliance"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-hpe-clt-lustre"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — HPE Cray ClusterStor Lustre distribution. Sister to product-hpe-lustre-appliance."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_hpe_clt_lustre"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

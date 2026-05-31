@@ -1,0 +1,20 @@
+[package]
+name = "systems-wf-job-ca-wla"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Broadcom CA Workload Automation: product-foundation crate (Config, ObjectType, Auth alias, Error). Consumed by the discoverer/extractor/emitter adapters; depends only on canonical foundation crates."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_wf_job_ca_wla"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

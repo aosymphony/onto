@@ -1,0 +1,144 @@
+//! # product-jenkins
+//!
+//! Vendor-foundation crate for **Jenkins** — the open-source CI/CD
+//! automation server (with commercial distribution by CloudBees).
+//! Jenkins exposes a JSON REST API at every level of its UI tree:
+//! `<base>/api/json` for the controller, `<base>/job/<name>/api/json`
+//! for a job, `<base>/computer/api/json` for the build agents, etc.
+//! The same surface covers Freestyle, Pipeline (Jenkinsfile-as-code),
+//! Multibranch, Folder, and Maven job types — they're distinguished
+//! by the `_class` field on each row.
+//!
+//! Auth is HTTP Basic with `<username>:<api-token>` (operators
+//! generate the API token from the Jenkins UI under
+//! `<base>/user/<name>/configure`). CSRF crumb tokens are only
+//! required for state-changing POSTs; the read-only verbs this
+//! discoverer issues do not need a crumb.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use foundation_asset::HttpServiceAuth as Auth;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// Jenkins controller URL, e.g. `https://ci.example.com` or
+    /// `https://ci.example.com/jenkins` when behind a reverse-proxy
+    /// path prefix. The crate appends `/api/json` and the per-object
+    /// suffixes itself.
+    pub base_url: String,
+    #[serde(default = "default_timeout_secs")]
+    pub timeout_secs: u64,
+    pub auth: Auth,
+    /// Subset of object types to discover. Empty = all wired types.
+    #[serde(default)]
+    pub include_object_types: Vec<ObjectType>,
+    /// Tree-API depth — Jenkins's `?depth=N` controls how many
+    /// levels of nested objects are inlined in one response. Default
+    /// `1` keeps responses small; `2` is useful when walking Folder
+    /// trees in a single request.
+    #[serde(default = "default_depth")]
+    pub depth: u8,
+}
+
+fn default_timeout_secs() -> u64 { 30 }
+fn default_depth() -> u8 { 1 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectType {
+    /// Job in any flavour — Freestyle / Pipeline / Multibranch /
+    /// Folder / Maven. Discriminator is the `_class` JSON field.
+    Job,
+    /// Build = job run. Reachable via `<base>/job/<name>/<n>/api/json`.
+    Build,
+    /// Agent / executor node. `<base>/computer/api/json`.
+    Computer,
+    /// Organisational view (lists of jobs).
+    View,
+    /// Build queue snapshot.
+    Queue,
+    /// Stored credential (only the metadata; secret values are
+    /// never readable via REST).
+    Credential,
+    /// Jenkins user account.
+    User,
+    /// Installed plugin (relevant when correlating capabilities).
+    Plugin,
+}
+
+impl ObjectType {
+    pub const ALL: &'static [Self] = &[
+        Self::Job,
+        Self::Build,
+        Self::Computer,
+        Self::View,
+        Self::Queue,
+        Self::Credential,
+        Self::User,
+        Self::Plugin,
+    ];
+
+    /// REST path segment under the controller base URL.
+    /// Jobs and builds are dynamic (per-job), so the listing endpoint
+    /// returned here is the controller root for jobs/builds (the
+    /// caller walks the embedded `jobs[].url` references).
+    pub fn rest_path(&self) -> &'static str {
+        match self {
+            Self::Job        => "api/json",            // controller-level list of jobs[]
+            Self::Build      => "api/json",            // walked transitively via jobs[].builds[]
+            Self::Computer   => "computer/api/json",
+            Self::View       => "api/json",            // controller-level list of views[]
+            Self::Queue      => "queue/api/json",
+            Self::Credential => "credentials/api/json",
+            Self::User       => "asynchPeople/api/json",
+            Self::Plugin     => "pluginManager/api/json",
+        }
+    }
+
+    pub fn asset_kind(&self) -> Option<&'static str> {
+        match self {
+            Self::Job        => Some("Definition"),
+            Self::Build      => Some("Run"),
+            Self::Computer   => Some("Agent"),
+            Self::View       => Some("Group"),
+            Self::Queue      => Some("Queue"),
+            Self::Credential => Some("Connection"),
+            Self::User       => Some("Identity"),
+            Self::Plugin     => Some("Capability"),
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("jenkins transport: {0}")]
+    Transport(String),
+    #[error("jenkins http {status}: {message}")]
+    HttpStatus { status: u16, message: String },
+    #[error("jenkins auth rejected: {0}")]
+    AuthRejected(String),
+    #[error("jenkins crumb required for {0}")]
+    CrumbRequired(String),
+    #[error("jenkins payload decode: {0}")]
+    DecodeFailed(String),
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn all_covers_8() {
+        assert_eq!(ObjectType::ALL.len(), 8);
+    }
+
+    #[test]
+    fn computer_path_is_well_known() {
+        assert_eq!(ObjectType::Computer.rest_path(), "computer/api/json");
+        assert_eq!(ObjectType::Queue.rest_path(), "queue/api/json");
+        assert_eq!(ObjectType::Plugin.rest_path(), "pluginManager/api/json");
+    }
+}

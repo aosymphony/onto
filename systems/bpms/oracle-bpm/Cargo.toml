@@ -1,0 +1,17 @@
+[package]
+name = "systems-bpms-oracle-bpm"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Oracle BPM Suite (component of Oracle SOA Suite; declining but still present in many enterprises): product-foundation crate (Config, ObjectType, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_bpms_oracle_bpm"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

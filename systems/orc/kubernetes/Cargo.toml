@@ -1,0 +1,17 @@
+[package]
+name = "systems-orc-kubernetes"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Kubernetes: product-foundation crate (Config, Error). Shell-based via kubectl; uses ExecutorKind."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_orc_kubernetes"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

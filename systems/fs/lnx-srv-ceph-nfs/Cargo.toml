@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-srv-ceph-nfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — CephFS NFS gateway server (NFS-Ganesha with FSAL_CEPH against a CephFS filesystem; standard active-active NFS HA via Ceph nfs orch module): product-foundation crate (Config + Error). Sister to product-lnx-srv-ceph-smb + product-ceph (cluster vocabulary in stor/)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_srv_ceph_nfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

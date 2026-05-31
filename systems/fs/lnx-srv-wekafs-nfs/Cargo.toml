@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-srv-wekafs-nfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — WekaFS NFS-protocol gateway (NFSv3 / NFSv4.x server view of the same WekaFS namespace exposed via SMB / S3 / native WEKA client): product-foundation crate (Config + Error). Sister to product-lnx-srv-wekafs-{smb,s3} + product-lnx-srv-wekafs."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_srv_wekafs_nfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

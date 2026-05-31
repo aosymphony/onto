@@ -1,0 +1,62 @@
+//! # product-lnx-clt-sshfs
+//!
+//! Vendor: open-source (libfuse project / SSHFS upstream).
+//! SSHFS — FUSE filesystem layered over SFTP. Asymmetric:
+//! the **client** side is the FUSE driver (`sshfs` binary)
+//! that mounts a remote directory; the **server** side is
+//! a stock SSH daemon (`sshd`) with SFTP enabled — there
+//! is no separate "sshfs-server" software, so this product
+//! has no `-server` sister crate. (The sshd is modelled
+//! outside the fs/ family — it's an SSH/host-management
+//! product, not a filesystem product.)
+//!
+//! Identity is the (host, remote_path, mount_point) triple.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use std::path::PathBuf;
+use thiserror::Error;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// SSH host — `[user@]host[:port]`.
+    pub host: String,
+    /// Remote directory path (e.g. `/home/alice/data`).
+    pub remote_path: PathBuf,
+    /// Local mount point.
+    pub mount_point: PathBuf,
+    /// SSH key file (None = use ssh-agent / ssh-config
+    /// default identity).
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub identity_file: Option<PathBuf>,
+}
+
+pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
+    foundation_asset::FsAttribute::Client,
+    foundation_asset::FsAttribute::Posix,
+    foundation_asset::FsAttribute::PosixAcls,
+    foundation_asset::FsAttribute::General,
+    foundation_asset::FsAttribute::Lnx,
+    foundation_asset::FsAttribute::Mac,
+];
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("sshfs failed ({phase}): exit={exit_code}, stderr={stderr}")]
+    SshfsFailed {
+        phase: String,
+        exit_code: i32,
+        stderr: String,
+    },
+    #[error("ssh host `{host}` unreachable")]
+    HostUnreachable { host: String },
+    #[error("ssh auth failed for `{host}`: {message}")]
+    SshAuth { host: String, message: String },
+    #[error("sftp subsystem unavailable on `{host}` — sshd needs `Subsystem sftp …`")]
+    SftpSubsystemMissing { host: String },
+    #[error("FUSE not loaded / `/dev/fuse` unavailable: {0}")]
+    FuseUnavailable(String),
+    #[error("malformed config: {0}")]
+    Config(String),
+}

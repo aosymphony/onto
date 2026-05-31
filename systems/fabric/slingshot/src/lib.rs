@@ -1,0 +1,26 @@
+//! # product-slingshot
+//!
+//! HPE Cray Slingshot — Ethernet-based high-perf interconnect for HPE 
+//! Cray supercomputers (EX / Apollo); congestion control + adaptive 
+//! routing tuned for HPC.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    pub fabric_id: String,
+    pub mgmt_endpoint: String,
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("HTTP / API error: {0}")]
+    Api(String),
+    #[error("auth error: {0}")]
+    Auth(String),
+    #[error("malformed config: {0}")]
+    Config(String),
+}

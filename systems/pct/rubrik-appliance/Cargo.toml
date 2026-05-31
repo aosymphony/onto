@@ -1,0 +1,16 @@
+[package]
+name = "systems-pct-rubrik-appliance"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Rubrik Brik appliance — the original Rubrik form factor (R-series / Edge / RXM nodes). Sister to product-rubrik (Rubrik Backup Service software)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_pct_rubrik_appliance"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

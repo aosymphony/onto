@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-srv-gpfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — IBM Spectrum Scale (formerly GPFS): product-foundation crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_srv_gpfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

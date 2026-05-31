@@ -1,0 +1,17 @@
+[package]
+name = "systems-objstor-srv-hcp-cloud"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — HCP for Cloud Scale (multi-cloud HCP variant — S3-compatible endpoints in AWS / Azure / on-prem, designed for cloud-native + hybrid object workloads): product-foundation crate (Config + Error). Sister to product-hcp-{appliance,vm,ucp}."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_objstor_srv_hcp_cloud"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

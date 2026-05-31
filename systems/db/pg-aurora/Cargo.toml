@@ -1,0 +1,16 @@
+[package]
+name = "systems-db-pg-aurora"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS Aurora Postgres: product-foundation crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_db_pg_aurora"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

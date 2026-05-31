@@ -1,0 +1,76 @@
+//! # product-nintex
+//!
+//! Vendor: Nintex. Combines two heritages — the original Nintex
+//! Workflow Cloud and the K2 BPM platform (Nintex acquired K2 in
+//! 2020 and folded it into Nintex Automation Cloud).
+//!
+//! REST API: `https://api.nintex.io/...` (Public API for the modern
+//! cloud surface). Auth: Bearer (Nintex API key issued from the
+//! Nintex Cloud admin portal).
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use foundation_asset::HttpServiceAuth as Auth;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// Default `https://api.nintex.io`.
+    #[serde(default = "default_base_url")]
+    pub base_url: String,
+    /// Nintex tenant id — required for multi-tenant subscriptions.
+    #[serde(default)]
+    pub tenant: Option<String>,
+    #[serde(default = "default_timeout_secs")]
+    pub timeout_secs: u64,
+    pub auth: Auth,
+    #[serde(default)]
+    pub include_object_types: Vec<ObjectType>,
+}
+
+fn default_base_url() -> String { "https://api.nintex.io".to_string() }
+fn default_timeout_secs() -> u64 { 30 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectType {
+    Workflow,
+    WorkflowInstance,
+    Task,
+    Form,
+    Connection,
+    Connector,
+    /// Heritage K2 SmartObject — still surfaced by Nintex Automation
+    /// Cloud for tenants that migrated from K2.
+    SmartObject,
+}
+
+impl ObjectType {
+    pub const ALL: &'static [Self] = &[
+        Self::Workflow, Self::WorkflowInstance, Self::Task,
+        Self::Form, Self::Connection, Self::Connector,
+        Self::SmartObject,
+    ];
+
+    pub fn asset_kind(&self) -> Option<&'static str> {
+        match self {
+            Self::Workflow         => Some("Definition"),
+            Self::WorkflowInstance => Some("Run"),
+            Self::Task             => Some("Task"),
+            Self::Form             => Some("Task"),
+            Self::Connection       => Some("Connection"),
+            Self::Connector        => Some("Connection"),
+            Self::SmartObject      => Some("Definition"),
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("transport: {0}")] Transport(String),
+    #[error("http {status}: {message}")] HttpStatus { status: u16, message: String },
+    #[error("auth: {0}")] Auth(String),
+    #[error("schema: {0}")] Schema(String),
+}

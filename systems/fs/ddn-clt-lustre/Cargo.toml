@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-ddn-clt-lustre"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — DDN EXAScaler (DDN's commercial Lustre distribution + management). Sister to product-ddn-lustre-appliance."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_ddn_clt_lustre"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

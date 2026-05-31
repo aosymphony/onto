@@ -1,0 +1,40 @@
+//! # product-s3
+//!
+//! Vendor: AWS (canonical S3 API). Product-foundation crate for the
+//! **generic S3 object-store protocol** — covers AWS S3, MinIO,
+//! Ceph RGW, AIStore, SeaweedFS, Garage, OpenIO, Zenko, Storj,
+//! Riak CS, LeoFS, Cloudian, and the long tail of S3-compatible
+//! providers.
+//!
+//! ## What lives here
+//!
+//! * [`profiles`] — the per-provider [`S3Profile`] registry
+//!   (addressing style, signing version, default region, feature
+//!   flags). Built-in profiles for 12 providers.
+//! * [`parsers`] — pure-function XML/JSON parsers for the 6 most
+//!   important S3 admin operations and the [`S3Object`] /
+//!   [`ListObjectsV2Result`] response types.
+//!
+//! ## What lives elsewhere
+//!
+//! * The `S3CompatibleExtractor` (the [`FilesystemExtractor`] impl)
+//!   stays in `dsc-intn-objstor-s3` because it depends on
+//!   `dsc-intn-fs-core`'s `FilesystemExtractor` trait + the
+//!   `asset::ObjectFilesystemMeta` shape. Once a `s3-extractor` /
+//!   `s3-runtime` crate emerges to host the wire layer, both can
+//!   move.
+//! * `CredentialsRef` lives in `dsc-intn-fs-core` (shared
+//!   with WebDAV); this crate intentionally doesn't take that dep.
+
+#![forbid(unsafe_code)]
+
+pub mod parsers;
+pub mod profiles;
+
+pub use parsers::{
+    parse_bucket_encryption, parse_bucket_location, parse_bucket_policy,
+    parse_bucket_versioning, parse_lifecycle_config, parse_list_objects_v2,
+    EncryptionConfig, LifecycleSummary, ListObjectsV2Result, PolicySummary,
+    S3Object, VersioningStatus,
+};
+pub use profiles::{AddressingStyle, S3Profile, SigningVersion};

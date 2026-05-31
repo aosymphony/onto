@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-srv-nfs-kernel"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Linux kernel `nfsd` NFS server (in-kernel since 2.2; the dominant NFSv3 / NFSv4.x server on Linux, exports configured via `/etc/exports` + `exportfs`): product-foundation crate (Config + Error). Sister to product-lnx-srv-nfs-ganesha + product-lnx-clt-nfs."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_srv_nfs_kernel"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

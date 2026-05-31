@@ -1,0 +1,17 @@
+[package]
+name = "systems-vm-kubevirt"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — KubeVirt: product-foundation crate (Config, Error). Shell-based via kubectl."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_vm_kubevirt"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

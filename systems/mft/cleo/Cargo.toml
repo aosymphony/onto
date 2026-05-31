@@ -1,0 +1,17 @@
+[package]
+name = "systems-mft-cleo"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Cleo MFT product-foundation crate. REST is at <base>/api/ on Cleo Harmony / VLTrader covering mailboxes / actions / triggers / schedules / certificates / applications / audit-events."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_mft_cleo"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

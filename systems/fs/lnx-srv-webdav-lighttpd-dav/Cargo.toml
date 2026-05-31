@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-srv-webdav-lighttpd-dav"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — lighttpd `mod_webdav` WebDAV server (DAV class 1 + class 2 with SQLite property/lock store): product-foundation crate (Config + Error). Sister to product-lnx-srv-webdav-{apache-mod-dav,nginx-dav}."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_srv_webdav_lighttpd_dav"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

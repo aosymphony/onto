@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-srv-onefs-mp-nfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Dell PowerScale OneFS NFS-server surface (NFSv3 / NFSv4.x exports per access zone): product-foundation crate (Config + Error). Sister to product-srv-onefs-mp-smb."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_srv_onefs_mp_nfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

@@ -1,0 +1,17 @@
+[package]
+name = "systems-stor-onefs-appliance"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Dell PowerScale hardware appliance (formerly Isilon — F-/H-/A-series chassis). Sister to product-onefs (OneFS software FS that runs on this appliance)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_onefs_appliance"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "systems-iac-pulumi"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Pulumi product-foundation crate (Config, ObjectType, Auth alias, Error). REST surface is the Pulumi Cloud API at api.pulumi.com (or a self-hosted Pulumi Enterprise host) covering organizations / projects / stacks / resources / schedules / webhooks / policies."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_iac_pulumi"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-clt-vast"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VAST proprietary client (vendor NFS-over-RDMA / VAST DASE client driver mounting a VAST cluster's element store): product-foundation crate (Config + Error). Sister to product-lnx-srv-vastfs."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_clt_vast"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

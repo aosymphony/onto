@@ -1,0 +1,161 @@
+//! # product-gitlab
+//!
+//! Product-foundation crate for **GitLab CI/CD** — GitLab Inc.'s
+//! built-in continuous-integration system. Pipelines, jobs and
+//! schedules are first-class API resources; the pipeline grammar
+//! lives in the project repository as `.gitlab-ci.yml` (one or more
+//! `include:`-merged YAML documents).
+//!
+//! Two deployment shapes are equally addressable:
+//! * **gitlab.com** — managed SaaS, single base URL `https://gitlab.com`.
+//! * **Self-managed** — community / enterprise / dedicated install, any
+//!   base URL the operator runs (`https://gitlab.example.com`).
+//!
+//! REST is GitLab v4 at `<base>/api/v4/...`. Auth is one of:
+//! * Personal access token via header `PRIVATE-TOKEN: <pat>`,
+//! * Project / group access token via the same header,
+//! * OAuth2 / SAML federated token via `Authorization: Bearer <jwt>`.
+//! All three resolve to the same `HttpServiceAuth` alias.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use foundation_asset::HttpServiceAuth as Auth;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// GitLab base URL — `https://gitlab.com` for SaaS, or the
+    /// operator's self-managed host. The crate appends `/api/v4/...`.
+    pub base_url: String,
+    #[serde(default = "default_timeout_secs")]
+    pub timeout_secs: u64,
+    pub auth: Auth,
+    /// Subset of object types to discover. Empty = all wired types.
+    #[serde(default)]
+    pub include_object_types: Vec<ObjectType>,
+    /// REST page size (GitLab caps at 100). Default `50`.
+    #[serde(default = "default_per_page")]
+    pub per_page: u16,
+    /// When set, restrict discovery to projects under this group
+    /// (and its subgroups). Empty = full instance scope (subject to
+    /// the token's own permission scope).
+    #[serde(default)]
+    pub group_scope: Option<String>,
+}
+
+fn default_timeout_secs() -> u64 { 30 }
+fn default_per_page() -> u16 { 50 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectType {
+    /// Group container (organisation namespace).
+    Group,
+    /// Project (repository + CI/CD attached).
+    Project,
+    /// `.gitlab-ci.yml` source file pulled out of the project's
+    /// default branch. The pipeline grammar itself.
+    PipelineDefinition,
+    /// Pipeline run (a triggered execution of the definition).
+    Pipeline,
+    /// Job within a pipeline (a single stage's invocation).
+    Job,
+    /// Pipeline schedule (cron-style recurring trigger).
+    Schedule,
+    /// Registered CI/CD variable (project / group scope).
+    Variable,
+    /// Registered runner (shared / group / project-specific).
+    Runner,
+    /// Environment (deployment target binding).
+    Environment,
+    /// Member with role on a project / group.
+    Member,
+}
+
+impl ObjectType {
+    pub const ALL: &'static [Self] = &[
+        Self::Group,
+        Self::Project,
+        Self::PipelineDefinition,
+        Self::Pipeline,
+        Self::Job,
+        Self::Schedule,
+        Self::Variable,
+        Self::Runner,
+        Self::Environment,
+        Self::Member,
+    ];
+
+    /// REST path segment under `<base>/api/v4/`. Project-scoped paths
+    /// expect the caller to substitute `{project_id}`; the listing
+    /// endpoints returned here are the catalogue level (the caller
+    /// walks `projects[].id` then per-project sub-paths).
+    pub fn rest_path(&self) -> &'static str {
+        match self {
+            Self::Group              => "groups",
+            Self::Project            => "projects",
+            Self::PipelineDefinition => "projects/{id}/repository/files/.gitlab-ci.yml",
+            Self::Pipeline           => "projects/{id}/pipelines",
+            Self::Job                => "projects/{id}/jobs",
+            Self::Schedule           => "projects/{id}/pipeline_schedules",
+            Self::Variable           => "projects/{id}/variables",
+            Self::Runner             => "runners/all",
+            Self::Environment        => "projects/{id}/environments",
+            Self::Member             => "projects/{id}/members/all",
+        }
+    }
+
+    pub fn asset_kind(&self) -> Option<&'static str> {
+        match self {
+            Self::Group              => Some("Group"),
+            Self::Project            => Some("Project"),
+            Self::PipelineDefinition => Some("Definition"),
+            Self::Pipeline           => Some("Run"),
+            Self::Job                => Some("Step"),
+            Self::Schedule           => Some("Schedule"),
+            Self::Variable           => Some("Secret"),
+            Self::Runner             => Some("Agent"),
+            Self::Environment        => Some("Environment"),
+            Self::Member             => Some("Identity"),
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("gitlab transport: {0}")]
+    Transport(String),
+    #[error("gitlab http {status}: {message}")]
+    HttpStatus { status: u16, message: String },
+    #[error("gitlab auth rejected: {0}")]
+    AuthRejected(String),
+    #[error("gitlab rate-limited (retry after {retry_after_secs}s)")]
+    RateLimited { retry_after_secs: u32 },
+    #[error("gitlab payload decode: {0}")]
+    DecodeFailed(String),
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn all_covers_10() {
+        assert_eq!(ObjectType::ALL.len(), 10);
+    }
+
+    #[test]
+    fn pipeline_definition_lives_at_repo_file() {
+        assert_eq!(
+            ObjectType::PipelineDefinition.rest_path(),
+            "projects/{id}/repository/files/.gitlab-ci.yml",
+        );
+    }
+
+    #[test]
+    fn runner_uses_all_scope() {
+        assert_eq!(ObjectType::Runner.rest_path(), "runners/all");
+    }
+}

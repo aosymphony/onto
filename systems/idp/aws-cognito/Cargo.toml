@@ -1,0 +1,16 @@
+[package]
+name = "systems-idp-aws-cognito"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS Cognito. Two distinct services: User Pools (IdP for app users) + Identity Pools (federated identity for AWS-resource access). User Pool ID + AWS region as identity. Auth via AWS IAM SigV4. Notable: User Pool / App Client / Identity Pool / Lambda Triggers / Federated Identities (SAML/OIDC/Social)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_idp_aws_cognito"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

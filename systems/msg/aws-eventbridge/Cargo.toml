@@ -1,0 +1,16 @@
+[package]
+name = "systems-msg-aws-eventbridge"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS EventBridge (managed event routing — formerly CloudWatch Events): product-foundation crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_msg_aws_eventbridge"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

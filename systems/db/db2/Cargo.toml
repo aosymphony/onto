@@ -1,0 +1,17 @@
+[package]
+name = "systems-db-db2"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — IBM Db2: product-foundation crate (Config, Error). Shell-based via the db2 CLP."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_db_db2"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

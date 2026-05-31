@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-vxcfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Veritas Cluster File System (CFS) — VxFS's shared-disk cluster extension under InfoScale, peer-cluster (every node both client and server): product-foundation crate (Config + Error). Sister to product-lnx-vxfs (the single-host base FS)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_vxcfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

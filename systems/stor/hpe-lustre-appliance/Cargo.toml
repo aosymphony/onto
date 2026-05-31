@@ -1,0 +1,17 @@
+[package]
+name = "systems-stor-hpe-lustre-appliance"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — HPE Cray ClusterStor E1000 / HPE Lustre Storage Platform appliance hardware. Sister to product-hpe-lustre (the SW)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_hpe_lustre_appliance"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

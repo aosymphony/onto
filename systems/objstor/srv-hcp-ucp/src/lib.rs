@@ -1,0 +1,87 @@
+//! # product-srv-hcp-ucp
+//!
+//! Vendor: Hitachi Vantara. **HCP on Hitachi UCP** —
+//! HCP deployed on Hitachi **Unified Compute Platform**
+//! (UCP), the vendor's converged-infrastructure reference
+//! architecture. Co-locates HCP nodes with general compute
+//! workloads on the same UCP racks, with Hitachi-managed
+//! networking + storage fabric. Common in private-cloud +
+//! service-provider deployments where the customer wants
+//! Hitachi-architected co-location rather than separate HCP
+//! racks. Sister to [`product-srv-hcp-appliance`] (standalone
+//! HCP nodes), [`product-srv-hcp-vm`] (customer hypervisor),
+//! and [`product-srv-hcp-cloud`] (HCP for Cloud Scale).
+//!
+//! Notable UCP-deployment surface:
+//!   - **UCP Advisor** — Hitachi's UCP-orchestration
+//!     control plane; provisions HCP capacity alongside
+//!     vSphere / Kubernetes / SAP HANA workloads on the
+//!     same fabric.
+//!   - **Shared fabric** — UCP networking is FC + Ethernet
+//!     converged via Brocade / Cisco MDS. HCP IO competes
+//!     with neighbour workloads — Hitachi-supplied QoS
+//!     profiles enforce the carve-out.
+//!   - **VSP backend** — UCP-resident HCP often points its
+//!     bulk-tier at a VSP storage system rather than local
+//!     drives, so the failure domain extends across
+//!     additional vendor surfaces.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// Cluster name (matches HCP System Management UI).
+    pub cluster_name: String,
+    /// HCP System Management API endpoint —
+    /// `https://<mgmt>:9090/mapi`.
+    pub mgmt_endpoint: String,
+    /// UCP Advisor endpoint (the converged-platform control
+    /// plane).
+    pub ucp_advisor_endpoint: String,
+    /// Tenant scope. None = system-tenant operations only.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub tenant: Option<String>,
+    /// Namespace within the tenant. None = tenant-wide ops.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub namespace: Option<String>,
+}
+
+pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
+    foundation_asset::FsAttribute::Server,
+    foundation_asset::FsAttribute::Distributed,
+    foundation_asset::FsAttribute::NonPosix,
+    foundation_asset::FsAttribute::Snapshot,
+    foundation_asset::FsAttribute::Replication,
+    foundation_asset::FsAttribute::Compression,
+    foundation_asset::FsAttribute::Deduplication,
+    foundation_asset::FsAttribute::Encryption,
+    foundation_asset::FsAttribute::Tiering,
+    foundation_asset::FsAttribute::Quotas,
+    foundation_asset::FsAttribute::Enterprise,
+    foundation_asset::FsAttribute::Lnx,
+];
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("System Management API HTTP error: {0}")]
+    Mapi(String),
+    #[error("UCP Advisor HTTP error: {0}")]
+    UcpAdvisor(String),
+    #[error("HS3 / HS-REST data-plane HTTP {status}: {message}")]
+    Hs { status: u16, message: String },
+    #[error("auth error (HTTP {status}): {message}")]
+    Auth { status: u16, message: String },
+    #[error("tenant `{tenant}` not found in cluster `{cluster_name}`")]
+    TenantNotFound { cluster_name: String, tenant: String },
+    #[error("namespace `{namespace}` not found in tenant `{tenant}`")]
+    NamespaceNotFound { tenant: String, namespace: String },
+    #[error("UCP-fabric QoS limit reached for HCP — IO throttled: {0}")]
+    UcpQosThrottle(String),
+    #[error("VSP backend unreachable from HCP nodes: {0}")]
+    VspBackendDown(String),
+    #[error("malformed config: {0}")]
+    Config(String),
+}

@@ -1,0 +1,43 @@
+//! # product-rubrik-appliance
+//!
+//! Rubrik Brik appliance — the original Rubrik form factor (R-series / Edge / RXM nodes). Sister to product-rubrik (Rubrik Backup Service software).
+//!
+//! Notable hardware vocabulary:
+//!   - **Appliance model** — vendor-specific SKU (capacity
+//!     class + node generation).
+//!   - **Cluster size** — number of nodes when scale-out.
+//!   - **Firmware** — running version of the appliance OS
+//!     + backup software stack.
+//!   - **Support contract** — gates entitlement to
+//!     firmware updates + RMA service.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    pub cluster_name: String,
+    pub mgmt_endpoint: String,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub support_contract: Option<String>,
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("management HTTP error: {0}")]
+    Http(String),
+    #[error("auth error (HTTP {status}): {message}")]
+    Auth { status: u16, message: String },
+    #[error("appliance returned HTTP {status}: {message}")]
+    Server { status: u16, message: String },
+    #[error("node `{node}` offline / unhealthy")]
+    NodeUnhealthy { node: String },
+    #[error("firmware update on `{component}` failed: {message}")]
+    FirmwareUpdate { component: String, message: String },
+    #[error("support-contract `{contract}` expired or invalid")]
+    SupportContractInvalid { contract: String },
+    #[error("malformed config: {0}")]
+    Config(String),
+}

@@ -1,0 +1,17 @@
+[package]
+name = "systems-ipaas-opentext-ac"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — OpenText Application Center (iPaaS-style integration platform): product-foundation crate (Config, ObjectType, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_ipaas_opentext_ac"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

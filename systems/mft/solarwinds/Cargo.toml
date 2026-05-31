@@ -1,0 +1,17 @@
+[package]
+name = "systems-mft-solarwinds"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — SolarWinds Serv-U MFT product-foundation crate. REST is at <base>/rhinosoft/management/ covering domains / events / users / groups / audit."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_mft_solarwinds"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

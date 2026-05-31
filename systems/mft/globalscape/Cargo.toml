@@ -1,0 +1,17 @@
+[package]
+name = "systems-mft-globalscape"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Fortra GlobalScape EFT product-foundation crate. REST is at <base>/admin/api/ covering sites / event-rules / users / groups / audit-events."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_mft_globalscape"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

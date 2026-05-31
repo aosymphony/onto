@@ -1,0 +1,61 @@
+//! # product-mysql
+//!
+//! Vendor: Oracle Corporation. Product-foundation crate for
+//! **MySQL** — discovered via the `mysql` / `mysqldump` CLI
+//! tools. Auth lives in the DSN per MySQL convention; CLI
+//! credentials can also come from `~/.my.cnf`.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use foundation_asset::ExecutorKind;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// MySQL DSN — `mysql://user[:pass]@host:port/dbname`.
+    pub dsn: String,
+    /// Schemas to discover. Empty = all non-system (excludes
+    /// `mysql`, `information_schema`, `performance_schema`,
+    /// `sys`).
+    #[serde(default)]
+    pub schemas: Vec<String>,
+    /// Where to run mysql / mysqldump.
+    #[serde(default)]
+    pub executor: ExecutorKind,
+}
+
+#[derive(Debug, Clone, Copy, Serialize, Deserialize, PartialEq, Eq)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectKind {
+    Procedure,
+    Function,
+    Trigger,
+    View,
+}
+
+impl ObjectKind {
+    pub fn as_str(&self) -> &'static str {
+        match self {
+            ObjectKind::Procedure => "procedure",
+            ObjectKind::Function => "function",
+            ObjectKind::Trigger => "trigger",
+            ObjectKind::View => "view",
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("I/O: {0}")]
+    Io(#[from] std::io::Error),
+    #[error("mysql command failed ({phase}): exit={exit_code}, stderr={stderr}")]
+    CommandFailed {
+        phase: String,
+        exit_code: i32,
+        stderr: String,
+    },
+    #[error("parse: {0}")]
+    Parse(String),
+}

@@ -1,0 +1,17 @@
+[package]
+name = "systems-wf-dag-astro"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Astronomer Astro (managed Airflow with enterprise wrapper): product-foundation crate. Two-layer API — Astro control plane (Astronomer) + per-environment Airflow REST."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_wf_dag_astro"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "systems-cloud-alibaba-cloud"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Alibaba Cloud account — Asia-dominant public cloud; ECS / OSS / RDS / VPC / RAM-based identity. APIs at <region>.aliyuncs.com.: product-foundation crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_cloud_alibaba_cloud"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

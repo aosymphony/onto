@@ -1,0 +1,89 @@
+//! # product-ansible
+//!
+//! Product-foundation crate for **Red Hat Ansible Automation Platform**
+//! (formerly Ansible Tower / AWX). Discovery operates against
+//! `<base>/api/v2/...`. Auth is HTTP Basic or Bearer (OAuth2 token).
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use foundation_asset::HttpServiceAuth as Auth;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    pub base_url: String,
+    #[serde(default = "default_timeout_secs")]
+    pub timeout_secs: u64,
+    pub auth: Auth,
+    #[serde(default)]
+    pub include_object_types: Vec<ObjectType>,
+    #[serde(default)]
+    pub organization: Option<String>,
+}
+
+fn default_timeout_secs() -> u64 { 30 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectType {
+    Organization, Inventory, Host, Group, Project,
+    JobTemplate, Job, Schedule, Credential, Team,
+}
+
+impl ObjectType {
+    pub const ALL: &'static [Self] = &[
+        Self::Organization, Self::Inventory, Self::Host, Self::Group,
+        Self::Project, Self::JobTemplate, Self::Job, Self::Schedule,
+        Self::Credential, Self::Team,
+    ];
+
+    pub fn rest_path(&self) -> &'static str {
+        match self {
+            Self::Organization => "organizations",
+            Self::Inventory    => "inventories",
+            Self::Host         => "hosts",
+            Self::Group        => "groups",
+            Self::Project      => "projects",
+            Self::JobTemplate  => "job_templates",
+            Self::Job          => "jobs",
+            Self::Schedule     => "schedules",
+            Self::Credential   => "credentials",
+            Self::Team         => "teams",
+        }
+    }
+
+    pub fn asset_kind(&self) -> Option<&'static str> {
+        match self {
+            Self::Organization => Some("Tenant"),
+            Self::Inventory    => Some("Group"),
+            Self::Host         => Some("Server"),
+            Self::Group        => Some("Group"),
+            Self::Project      => Some("Project"),
+            Self::JobTemplate  => Some("Definition"),
+            Self::Job          => Some("Run"),
+            Self::Schedule     => Some("Schedule"),
+            Self::Credential   => Some("Secret"),
+            Self::Team         => Some("Group"),
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("ansible transport: {0}")]
+    Transport(String),
+    #[error("ansible http {status}: {message}")]
+    HttpStatus { status: u16, message: String },
+    #[error("ansible auth rejected: {0}")]
+    AuthRejected(String),
+    #[error("ansible payload decode: {0}")]
+    DecodeFailed(String),
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test] fn all_covers_10() { assert_eq!(ObjectType::ALL.len(), 10); }
+}

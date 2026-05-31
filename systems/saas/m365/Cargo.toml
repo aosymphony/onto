@@ -1,0 +1,17 @@
+[package]
+name = "systems-saas-m365"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Microsoft 365 (Exchange/OneDrive/SharePoint/Teams via Graph API): product-foundation crate (Config, Workload, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_saas_m365"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "systems-bpms-tibco-bpm"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — TIBCO BPM Enterprise (formerly TIBCO ActiveMatrix BPM; now Cloud Software Group BPM Enterprise): product-foundation crate (Config, ObjectType, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_bpms_tibco_bpm"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

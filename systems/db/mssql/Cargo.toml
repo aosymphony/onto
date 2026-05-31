@@ -1,0 +1,17 @@
+[package]
+name = "systems-db-mssql"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Microsoft SQL Server: product-foundation crate (Config, Error). Shell-based via sqlcmd/bcp."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_db_mssql"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

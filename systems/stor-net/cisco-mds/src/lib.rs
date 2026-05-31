@@ -1,0 +1,27 @@
+//! # product-cisco-mds
+//!
+//! Cisco MDS — Cisco's Fibre Channel SAN switching family (MDS 9700 
+//! directors + 9100/9200/9300/9396 edge). NX-OS for SAN. Sister to Cisco 
+//! Nexus (Ethernet) but a distinct product line.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    pub fabric_name: String,
+    pub mgmt_endpoint: String,
+    pub auth_credentials_env: String,
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("HTTP / API error: {0}")]
+    Api(String),
+    #[error("auth error: {0}")]
+    Auth(String),
+    #[error("malformed config: {0}")]
+    Config(String),
+}

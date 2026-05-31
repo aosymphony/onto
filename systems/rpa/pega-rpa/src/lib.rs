@@ -1,0 +1,78 @@
+//! # product-pega-rpa
+//!
+//! Vendor: Pegasystems. Pega Robotic Automation is the RPA component
+//! of Pega Platform (originated as OpenSpan, acquired 2016, now
+//! folded into Pega Infinity). The BPM/case-management surface lives
+//! in the sibling `bpms/pega` crate — keep them distinct since the
+//! object models, deployment topology, and customer audiences differ.
+//!
+//! REST API: Pega Application API at `<base>/prweb/api/v1/...`. Auth:
+//! Basic or OAuth2 client-credentials (Pega 8.x+ deployments
+//! generally prefer the OAuth2 flow with a registered API client).
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use foundation_asset::HttpServiceAuth as Auth;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// Pega instance URL, e.g. `https://pega.example.com`.
+    /// The crate appends `/prweb/api/v1/...` itself.
+    pub base_url: String,
+    /// Optional Pega application alias to scope reads.
+    #[serde(default)]
+    pub application: Option<String>,
+    #[serde(default = "default_timeout_secs")]
+    pub timeout_secs: u64,
+    pub auth: Auth,
+    #[serde(default)]
+    pub include_object_types: Vec<ObjectType>,
+}
+
+fn default_timeout_secs() -> u64 { 30 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectType {
+    /// Pega-RPA robotic-process definition (an "automation").
+    RoboticProcess,
+    /// Activity bound to a robotic process.
+    Activity,
+    /// Agent-schedule definition.
+    AgentSchedule,
+    /// Robot (Pega's term for the executor instance).
+    Robot,
+    /// Workgroup (assignment of robots to processes).
+    Workgroup,
+    /// Resource — credentials, connection definitions.
+    Resource,
+}
+
+impl ObjectType {
+    pub const ALL: &'static [Self] = &[
+        Self::RoboticProcess, Self::Activity, Self::AgentSchedule,
+        Self::Robot, Self::Workgroup, Self::Resource,
+    ];
+
+    pub fn asset_kind(&self) -> Option<&'static str> {
+        match self {
+            Self::RoboticProcess => Some("Definition"),
+            Self::Activity       => Some("Task"),
+            Self::AgentSchedule  => Some("Calendar"),
+            Self::Robot          => Some("Agent"),
+            Self::Workgroup      => Some("NodeGroup"),
+            Self::Resource       => Some("Connection"),
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("transport: {0}")] Transport(String),
+    #[error("http {status}: {message}")] HttpStatus { status: u16, message: String },
+    #[error("auth: {0}")] Auth(String),
+    #[error("schema: {0}")] Schema(String),
+}

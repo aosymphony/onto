@@ -1,0 +1,17 @@
+[package]
+name = "systems-vm-vsphere"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VMware vSphere / vCenter: product-foundation crate (Config, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_vm_vsphere"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

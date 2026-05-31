@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-clt-smb-kcifs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Linux kernel `cifs.ko` SMB client (the `mount -t cifs` / `mount.cifs` mount-side path; in-kernel since 2.6, owns nearly all production Linux SMB mounts): product-foundation crate (Config + Error). Sister to product-lnx-clt-smb-smbc (libsmbclient userspace) + product-lnx-srv-smb-{samba,ksmbd}."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_clt_smb_kcifs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

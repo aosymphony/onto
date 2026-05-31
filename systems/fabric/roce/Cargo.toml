@@ -1,0 +1,16 @@
+[package]
+name = "systems-fabric-roce"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — RDMA over Converged Ethernet — RDMA carrier protocol (v1 L2-only, v2 routable). Used by NVMe-over-RoCE (storage) and MPI-over-RoCE (HPC); requires PFC + ECN tuning for lossless behaviour.: product-foundation crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fabric_roce"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

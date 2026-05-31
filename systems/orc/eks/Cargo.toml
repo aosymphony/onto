@@ -1,0 +1,17 @@
+[package]
+name = "systems-orc-eks"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS EKS (Elastic Kubernetes Service — managed Kubernetes on AWS): product-foundation crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_orc_eks"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

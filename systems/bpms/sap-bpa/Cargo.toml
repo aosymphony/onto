@@ -1,0 +1,17 @@
+[package]
+name = "systems-bpms-sap-bpa"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — SAP Build Process Automation (modern successor to SAP Workflow Management + SAP Intelligent RPA on BTP): product-foundation crate (Config, ObjectType, Auth alias, Error). DACH-critical BPM."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_bpms_sap_bpa"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

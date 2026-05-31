@@ -1,0 +1,16 @@
+[package]
+name = "systems-db-greenplum"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Greenplum (MPP analytics, Postgres-derived): product-foundation crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_db_greenplum"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

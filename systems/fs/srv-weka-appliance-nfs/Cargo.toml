@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-srv-weka-appliance-nfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — WEKApod hardware-appliance NFS-server gateway (NFSv3 / NFSv4.x protocol gateway pods inside the appliance, against the same WekaFS namespace exposed via SMB / native WEKA client): product-foundation crate (Config + Error). Sister to product-srv-weka-appliance-{fs,smb} + product-weka-appliance."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_srv_weka_appliance_nfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

@@ -1,0 +1,17 @@
+[package]
+name = "systems-fs-lnx-clt-smb-smbc"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — libsmbclient SMB userspace client (the API behind smbclient(1), GVfs / KIO smb:// browsing, Nautilus Network share access; non-mounting): product-foundation crate (Config + Error). Sister to product-lnx-clt-smb-kcifs (kernel mount-side) + product-lnx-srv-smb-{samba,ksmbd}."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_fs_lnx_clt_smb_smbc"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+foundation-asset = { path = "../../../../ao-base/foundation/asset" }

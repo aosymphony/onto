@@ -1,0 +1,17 @@
+[package]
+name = "systems-wf-job-anow"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Beta Systems ANOW! workload-automation: product-foundation crate (Config, ObjectType, Auth alias, Error). RPC-style REST surface on top of SmartGWT RestDataSource, served from /automatenow/api/."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_wf_job_anow"
+path = "src/lib.rs"
+
+[dependencies]
+foundation-asset = { path = "../../../../../ao-base/foundation/asset" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
