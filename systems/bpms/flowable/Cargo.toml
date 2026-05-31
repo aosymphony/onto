@@ -12,6 +12,6 @@ name = "systems_bpms_flowable"
 path = "src/lib.rs"
 
 [dependencies]
-foundation-asset = { git = "https://github.com/bs2910/ao-base.git", tag = "v0.2.0" }
+foundation-asset = { git = "https://github.com/bs2910/ao-base.git", tag = "v0.2.1" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
