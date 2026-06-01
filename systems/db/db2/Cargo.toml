@@ -12,6 +12,6 @@ name = "systems_db_db2"
 path = "src/lib.rs"
 
 [dependencies]
-foundation-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.2" }
+foundation-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
