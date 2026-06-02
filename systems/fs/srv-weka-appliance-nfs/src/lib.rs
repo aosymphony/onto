@@ -34,20 +34,20 @@ pub struct Config {
     pub appliance_model: Option<String>,
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Server,
-    foundation_asset::FsAttribute::Distributed,
-    foundation_asset::FsAttribute::Posix,
-    foundation_asset::FsAttribute::PosixAcls,
-    foundation_asset::FsAttribute::Xattrs,
-    foundation_asset::FsAttribute::Quotas,
-    foundation_asset::FsAttribute::Snapshot,
-    foundation_asset::FsAttribute::Encryption,
-    foundation_asset::FsAttribute::Tiering,
-    foundation_asset::FsAttribute::Hpc,
-    foundation_asset::FsAttribute::Ai,
-    foundation_asset::FsAttribute::Enterprise,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Server,
+    fdn_asset::FsAttribute::Distributed,
+    fdn_asset::FsAttribute::Posix,
+    fdn_asset::FsAttribute::PosixAcls,
+    fdn_asset::FsAttribute::Xattrs,
+    fdn_asset::FsAttribute::Quotas,
+    fdn_asset::FsAttribute::Snapshot,
+    fdn_asset::FsAttribute::Encryption,
+    fdn_asset::FsAttribute::Tiering,
+    fdn_asset::FsAttribute::Hpc,
+    fdn_asset::FsAttribute::Ai,
+    fdn_asset::FsAttribute::Enterprise,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

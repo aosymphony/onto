@@ -33,11 +33,11 @@ pub struct Config {
     pub sqlite_db: Option<PathBuf>,
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Server,
-    foundation_asset::FsAttribute::NonPosix,
-    foundation_asset::FsAttribute::General,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Server,
+    fdn_asset::FsAttribute::NonPosix,
+    fdn_asset::FsAttribute::General,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

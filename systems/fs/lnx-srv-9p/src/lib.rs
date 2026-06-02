@@ -59,13 +59,13 @@ fn default_versions() -> Vec<NinePVersion> {
     vec![NinePVersion::V2000l]
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Server,
-    foundation_asset::FsAttribute::Posix,
-    foundation_asset::FsAttribute::PosixAcls,
-    foundation_asset::FsAttribute::Xattrs,
-    foundation_asset::FsAttribute::General,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Server,
+    fdn_asset::FsAttribute::Posix,
+    fdn_asset::FsAttribute::PosixAcls,
+    fdn_asset::FsAttribute::Xattrs,
+    fdn_asset::FsAttribute::General,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

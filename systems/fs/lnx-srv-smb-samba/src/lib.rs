@@ -61,15 +61,15 @@ fn default_dialects() -> Vec<SmbDialect> {
     vec![SmbDialect::Smb2, SmbDialect::Smb21, SmbDialect::Smb30, SmbDialect::Smb311]
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Server,
-    foundation_asset::FsAttribute::Posix,
-    foundation_asset::FsAttribute::NtAcls,
-    foundation_asset::FsAttribute::Xattrs,
-    foundation_asset::FsAttribute::Forks,
-    foundation_asset::FsAttribute::Encryption,
-    foundation_asset::FsAttribute::General,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Server,
+    fdn_asset::FsAttribute::Posix,
+    fdn_asset::FsAttribute::NtAcls,
+    fdn_asset::FsAttribute::Xattrs,
+    fdn_asset::FsAttribute::Forks,
+    fdn_asset::FsAttribute::Encryption,
+    fdn_asset::FsAttribute::General,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

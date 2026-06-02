@@ -53,18 +53,18 @@ pub struct Config {
 }
 
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Local,
-    foundation_asset::FsAttribute::SingleHost,
-    foundation_asset::FsAttribute::Posix,
-    foundation_asset::FsAttribute::PosixAcls,
-    foundation_asset::FsAttribute::Xattrs,
-    foundation_asset::FsAttribute::Snapshot,
-    foundation_asset::FsAttribute::Replication,
-    foundation_asset::FsAttribute::Compression,
-    foundation_asset::FsAttribute::Quotas,
-    foundation_asset::FsAttribute::General,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Local,
+    fdn_asset::FsAttribute::SingleHost,
+    fdn_asset::FsAttribute::Posix,
+    fdn_asset::FsAttribute::PosixAcls,
+    fdn_asset::FsAttribute::Xattrs,
+    fdn_asset::FsAttribute::Snapshot,
+    fdn_asset::FsAttribute::Replication,
+    fdn_asset::FsAttribute::Compression,
+    fdn_asset::FsAttribute::Quotas,
+    fdn_asset::FsAttribute::General,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

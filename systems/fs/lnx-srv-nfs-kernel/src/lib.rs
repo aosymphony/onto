@@ -52,13 +52,13 @@ fn default_versions() -> Vec<NfsVersion> {
     vec![NfsVersion::V3, NfsVersion::V42]
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Server,
-    foundation_asset::FsAttribute::Posix,
-    foundation_asset::FsAttribute::PosixAcls,
-    foundation_asset::FsAttribute::Quotas,
-    foundation_asset::FsAttribute::General,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Server,
+    fdn_asset::FsAttribute::Posix,
+    fdn_asset::FsAttribute::PosixAcls,
+    fdn_asset::FsAttribute::Quotas,
+    fdn_asset::FsAttribute::General,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

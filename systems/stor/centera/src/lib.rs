@@ -67,12 +67,12 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`foundation_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[foundation_asset::StorAttribute] = &[
-    foundation_asset::StorAttribute::Object,
-    foundation_asset::StorAttribute::ContentAddressed,
-    foundation_asset::StorAttribute::Appliance,
-    foundation_asset::StorAttribute::Archive,
-    foundation_asset::StorAttribute::Enterprise,
-    foundation_asset::StorAttribute::Hdd,
+/// [`fdn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
+    fdn_asset::StorAttribute::Object,
+    fdn_asset::StorAttribute::ContentAddressed,
+    fdn_asset::StorAttribute::Appliance,
+    fdn_asset::StorAttribute::Archive,
+    fdn_asset::StorAttribute::Enterprise,
+    fdn_asset::StorAttribute::Hdd,
 ];

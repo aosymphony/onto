@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use foundation_asset::HttpServiceAuth as Auth;
+pub use fdn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -38,13 +38,13 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`foundation_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[foundation_asset::StorAttribute] = &[
-    foundation_asset::StorAttribute::Block,
-    foundation_asset::StorAttribute::File,
-    foundation_asset::StorAttribute::Object,
-    foundation_asset::StorAttribute::Multiprotocol,
-    foundation_asset::StorAttribute::Unified,
-    foundation_asset::StorAttribute::Appliance,
-    foundation_asset::StorAttribute::Enterprise,
+/// [`fdn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
+    fdn_asset::StorAttribute::Block,
+    fdn_asset::StorAttribute::File,
+    fdn_asset::StorAttribute::Object,
+    fdn_asset::StorAttribute::Multiprotocol,
+    fdn_asset::StorAttribute::Unified,
+    fdn_asset::StorAttribute::Appliance,
+    fdn_asset::StorAttribute::Enterprise,
 ];

@@ -32,13 +32,13 @@ pub struct Config {
     pub identity_file: Option<PathBuf>,
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Client,
-    foundation_asset::FsAttribute::Posix,
-    foundation_asset::FsAttribute::PosixAcls,
-    foundation_asset::FsAttribute::General,
-    foundation_asset::FsAttribute::Lnx,
-    foundation_asset::FsAttribute::Mac,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Client,
+    fdn_asset::FsAttribute::Posix,
+    fdn_asset::FsAttribute::PosixAcls,
+    fdn_asset::FsAttribute::General,
+    fdn_asset::FsAttribute::Lnx,
+    fdn_asset::FsAttribute::Mac,
 ];
 
 #[derive(Debug, Error)]

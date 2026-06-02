@@ -43,13 +43,13 @@ pub struct Config {
     pub buckets: Vec<String>,
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Server,
-    foundation_asset::FsAttribute::Distributed,
-    foundation_asset::FsAttribute::NonPosix,
-    foundation_asset::FsAttribute::Hpc,
-    foundation_asset::FsAttribute::Ai,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Server,
+    fdn_asset::FsAttribute::Distributed,
+    fdn_asset::FsAttribute::NonPosix,
+    fdn_asset::FsAttribute::Hpc,
+    fdn_asset::FsAttribute::Ai,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

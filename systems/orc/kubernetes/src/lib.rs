@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use foundation_asset::ExecutorKind;
+pub use fdn_asset::ExecutorKind;
 
 /// Default list of resource kinds enumerated when the caller
 /// doesn't supply one. Backup-relevant only — excludes Secrets
