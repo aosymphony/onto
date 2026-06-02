@@ -26,14 +26,14 @@ pub struct Config {
     pub mount_point: PathBuf,
 }
 
-pub const ATTRIBUTES: &[foundation_asset::FsAttribute] = &[
-    foundation_asset::FsAttribute::Client,
-    foundation_asset::FsAttribute::Distributed,
-    foundation_asset::FsAttribute::Posix,
-    foundation_asset::FsAttribute::Xattrs,
-    foundation_asset::FsAttribute::Hpc,
-    foundation_asset::FsAttribute::Ai,
-    foundation_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
+    fdn_asset::FsAttribute::Client,
+    fdn_asset::FsAttribute::Distributed,
+    fdn_asset::FsAttribute::Posix,
+    fdn_asset::FsAttribute::Xattrs,
+    fdn_asset::FsAttribute::Hpc,
+    fdn_asset::FsAttribute::Ai,
+    fdn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

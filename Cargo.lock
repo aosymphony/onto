@@ -101,13 +101,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "find-msvc-tools"
-version = "0.1.9"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
-
-[[package]]
-name = "foundation-asset"
+name = "fdn-asset"
 version = "0.2.3"
 dependencies = [
  "blake3",
@@ -117,6 +111,12 @@ dependencies = [
  "serde_json",
  "thiserror",
 ]
+
+[[package]]
+name = "find-msvc-tools"
+version = "0.1.9"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 
 [[package]]
 name = "futures-core"
@@ -346,7 +346,7 @@ dependencies = [
 name = "systems-bpms-activiti"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -355,7 +355,7 @@ dependencies = [
 name = "systems-bpms-appian"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -364,7 +364,7 @@ dependencies = [
 name = "systems-bpms-bizagi"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -373,7 +373,7 @@ dependencies = [
 name = "systems-bpms-bonita"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -382,7 +382,7 @@ dependencies = [
 name = "systems-bpms-camunda"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -391,7 +391,7 @@ dependencies = [
 name = "systems-bpms-flowable"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -400,7 +400,7 @@ dependencies = [
 name = "systems-bpms-ibm-baw"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -409,7 +409,7 @@ dependencies = [
 name = "systems-bpms-jbpm"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -418,7 +418,7 @@ dependencies = [
 name = "systems-bpms-nintex"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -427,7 +427,7 @@ dependencies = [
 name = "systems-bpms-oracle-bpm"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -436,7 +436,7 @@ dependencies = [
 name = "systems-bpms-pega"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -445,7 +445,7 @@ dependencies = [
 name = "systems-bpms-sap-bpa"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -454,7 +454,7 @@ dependencies = [
 name = "systems-bpms-tibco-bpm"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -599,7 +599,7 @@ dependencies = [
 name = "systems-cm-ansible"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -608,7 +608,7 @@ dependencies = [
 name = "systems-cm-chef"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -617,7 +617,7 @@ dependencies = [
 name = "systems-cm-puppet"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -626,7 +626,7 @@ dependencies = [
 name = "systems-cm-salt"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -651,7 +651,7 @@ dependencies = [
 name = "systems-db-db2"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -668,7 +668,7 @@ dependencies = [
 name = "systems-db-edb-epas"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -701,7 +701,7 @@ dependencies = [
 name = "systems-db-mariadb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -726,7 +726,7 @@ dependencies = [
 name = "systems-db-mongodb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -743,7 +743,7 @@ dependencies = [
 name = "systems-db-mssql"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -776,7 +776,7 @@ dependencies = [
 name = "systems-db-mysql"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -841,7 +841,7 @@ dependencies = [
 name = "systems-db-oracle"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -882,7 +882,7 @@ dependencies = [
 name = "systems-db-postgres"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -955,7 +955,7 @@ dependencies = [
 name = "systems-fs-ddn-clt-lustre"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -964,7 +964,7 @@ dependencies = [
 name = "systems-fs-ddn-srv-lustre"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -973,7 +973,7 @@ dependencies = [
 name = "systems-fs-hpe-clt-lustre"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -982,7 +982,7 @@ dependencies = [
 name = "systems-fs-hpe-srv-lustre"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -991,7 +991,7 @@ dependencies = [
 name = "systems-fs-lnx-btrfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1000,7 +1000,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-9p"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1009,7 +1009,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-beegfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1018,7 +1018,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-ceph"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1027,7 +1027,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-ceph-fuse"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1036,7 +1036,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-gpfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1045,7 +1045,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-lustre"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1054,7 +1054,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1063,7 +1063,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-nss-ncp"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1072,7 +1072,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-rclone-mount"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1081,7 +1081,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-smb-kcifs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1090,7 +1090,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-smb-smbc"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1099,7 +1099,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-sshfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1108,7 +1108,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-vast"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1117,7 +1117,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-vdura"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1126,7 +1126,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-webdav"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1135,7 +1135,7 @@ dependencies = [
 name = "systems-fs-lnx-clt-wekafs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1144,7 +1144,7 @@ dependencies = [
 name = "systems-fs-lnx-ext4"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1153,7 +1153,7 @@ dependencies = [
 name = "systems-fs-lnx-f2fs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1162,7 +1162,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-9p"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1171,7 +1171,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-beegfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1180,7 +1180,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-ceph-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1189,7 +1189,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-ceph-smb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1198,7 +1198,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-gpfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1207,7 +1207,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-lustre"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1216,7 +1216,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-nfs-ganesha"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1225,7 +1225,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-nfs-kernel"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1234,7 +1234,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-nss"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1243,7 +1243,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-smb-ksmbd"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1252,7 +1252,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-smb-samba"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1261,7 +1261,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-vast-mp-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1270,7 +1270,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-vast-mp-smb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1279,7 +1279,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-vdura-mp-directflow"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1288,7 +1288,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-vdura-mp-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1297,7 +1297,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-vdura-mp-smb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1306,7 +1306,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-webdav-apache-mod-dav"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1315,7 +1315,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-webdav-lighttpd-dav"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1324,7 +1324,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-webdav-nginx-dav"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1333,7 +1333,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-wekafs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1342,7 +1342,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-wekafs-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1351,7 +1351,7 @@ dependencies = [
 name = "systems-fs-lnx-srv-wekafs-smb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1360,7 +1360,7 @@ dependencies = [
 name = "systems-fs-lnx-tmpfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1369,7 +1369,7 @@ dependencies = [
 name = "systems-fs-lnx-vxcfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1378,7 +1378,7 @@ dependencies = [
 name = "systems-fs-lnx-vxfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1387,7 +1387,7 @@ dependencies = [
 name = "systems-fs-lnx-xfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1396,7 +1396,7 @@ dependencies = [
 name = "systems-fs-lnx-zfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1405,7 +1405,7 @@ dependencies = [
 name = "systems-fs-mac-apfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1414,7 +1414,7 @@ dependencies = [
 name = "systems-fs-mac-hfs-plus"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1423,7 +1423,7 @@ dependencies = [
 name = "systems-fs-sol-zfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1432,7 +1432,7 @@ dependencies = [
 name = "systems-fs-srv-onefs-mp-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1441,7 +1441,7 @@ dependencies = [
 name = "systems-fs-srv-onefs-mp-smb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1450,7 +1450,7 @@ dependencies = [
 name = "systems-fs-srv-qumulo-mp-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1459,7 +1459,7 @@ dependencies = [
 name = "systems-fs-srv-qumulo-mp-smb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1468,7 +1468,7 @@ dependencies = [
 name = "systems-fs-srv-weka-appliance-fs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1477,7 +1477,7 @@ dependencies = [
 name = "systems-fs-srv-weka-appliance-nfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1486,7 +1486,7 @@ dependencies = [
 name = "systems-fs-srv-weka-appliance-smb"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1495,7 +1495,7 @@ dependencies = [
 name = "systems-fs-win-exfat"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1504,7 +1504,7 @@ dependencies = [
 name = "systems-fs-win-ntfs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1513,7 +1513,7 @@ dependencies = [
 name = "systems-fs-win-refs"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1522,7 +1522,7 @@ dependencies = [
 name = "systems-iac-bicep"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1531,7 +1531,7 @@ dependencies = [
 name = "systems-iac-cloudformation"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1540,7 +1540,7 @@ dependencies = [
 name = "systems-iac-opentofu"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1549,7 +1549,7 @@ dependencies = [
 name = "systems-iac-pulumi"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1558,7 +1558,7 @@ dependencies = [
 name = "systems-iac-terraform"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1631,7 +1631,7 @@ dependencies = [
 name = "systems-ipaas-make"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1640,7 +1640,7 @@ dependencies = [
 name = "systems-ipaas-n8n"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1649,7 +1649,7 @@ dependencies = [
 name = "systems-ipaas-opentext-ac"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1658,7 +1658,7 @@ dependencies = [
 name = "systems-ipaas-power-automate"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1667,7 +1667,7 @@ dependencies = [
 name = "systems-ipaas-servicenow-flow"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1676,7 +1676,7 @@ dependencies = [
 name = "systems-ipaas-zapier"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1685,7 +1685,7 @@ dependencies = [
 name = "systems-mft-axway"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1694,7 +1694,7 @@ dependencies = [
 name = "systems-mft-bmc"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1703,7 +1703,7 @@ dependencies = [
 name = "systems-mft-cleo"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1712,7 +1712,7 @@ dependencies = [
 name = "systems-mft-coviant"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1721,7 +1721,7 @@ dependencies = [
 name = "systems-mft-globalscape"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1730,7 +1730,7 @@ dependencies = [
 name = "systems-mft-ibm-sfg"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1739,7 +1739,7 @@ dependencies = [
 name = "systems-mft-jscape"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1748,7 +1748,7 @@ dependencies = [
 name = "systems-mft-solarwinds"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1757,7 +1757,7 @@ dependencies = [
 name = "systems-mft-stonebranch"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1870,7 +1870,7 @@ dependencies = [
 name = "systems-msg-rabbitmq"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1957,7 +1957,7 @@ dependencies = [
 name = "systems-objstor-lnx-srv-ceph-rgw"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1966,7 +1966,7 @@ dependencies = [
 name = "systems-objstor-lnx-srv-vast-mp-s3"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1975,7 +1975,7 @@ dependencies = [
 name = "systems-objstor-lnx-srv-vdura-mp-s3"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -1984,7 +1984,7 @@ dependencies = [
 name = "systems-objstor-lnx-srv-wekafs-s3"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2002,7 +2002,7 @@ dependencies = [
 name = "systems-objstor-srv-hcp-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2011,7 +2011,7 @@ dependencies = [
 name = "systems-objstor-srv-hcp-cloud"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2020,7 +2020,7 @@ dependencies = [
 name = "systems-objstor-srv-hcp-ucp"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2029,7 +2029,7 @@ dependencies = [
 name = "systems-objstor-srv-hcp-vm"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2038,7 +2038,7 @@ dependencies = [
 name = "systems-objstor-srv-onefs-mp-s3"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2047,7 +2047,7 @@ dependencies = [
 name = "systems-objstor-srv-qumulo-mp-s3"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2056,7 +2056,7 @@ dependencies = [
 name = "systems-objstor-srv-weka-s3"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2065,7 +2065,7 @@ dependencies = [
 name = "systems-obs-datadog"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2074,7 +2074,7 @@ dependencies = [
 name = "systems-obs-grafana"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2083,7 +2083,7 @@ dependencies = [
 name = "systems-obs-kibana"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2092,7 +2092,7 @@ dependencies = [
 name = "systems-obs-perses"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2101,7 +2101,7 @@ dependencies = [
 name = "systems-obs-splunk"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2110,7 +2110,7 @@ dependencies = [
 name = "systems-orc-aks"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2119,7 +2119,7 @@ dependencies = [
 name = "systems-orc-eks"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2128,7 +2128,7 @@ dependencies = [
 name = "systems-orc-gke"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2137,7 +2137,7 @@ dependencies = [
 name = "systems-orc-k3s"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2146,7 +2146,7 @@ dependencies = [
 name = "systems-orc-kubernetes"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2155,7 +2155,7 @@ dependencies = [
 name = "systems-orc-nomad"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2164,7 +2164,7 @@ dependencies = [
 name = "systems-orc-oke"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2173,7 +2173,7 @@ dependencies = [
 name = "systems-orc-openshift"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2182,7 +2182,7 @@ dependencies = [
 name = "systems-orc-rancher"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2191,7 +2191,7 @@ dependencies = [
 name = "systems-pct-acronis"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2200,7 +2200,7 @@ dependencies = [
 name = "systems-pct-arcserve"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2209,7 +2209,7 @@ dependencies = [
 name = "systems-pct-avamar"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2226,7 +2226,7 @@ dependencies = [
 name = "systems-pct-cohesity"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2243,7 +2243,7 @@ dependencies = [
 name = "systems-pct-commvault"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2260,7 +2260,7 @@ dependencies = [
 name = "systems-pct-datto"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2277,7 +2277,7 @@ dependencies = [
 name = "systems-pct-networker"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2286,7 +2286,7 @@ dependencies = [
 name = "systems-pct-rubrik"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2303,7 +2303,7 @@ dependencies = [
 name = "systems-pct-spectrum-protect"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2312,7 +2312,7 @@ dependencies = [
 name = "systems-pct-veeam"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2321,7 +2321,7 @@ dependencies = [
 name = "systems-pct-veritas-netbackup"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2338,7 +2338,7 @@ dependencies = [
 name = "systems-rpa-automation-anywhere"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2347,7 +2347,7 @@ dependencies = [
 name = "systems-rpa-blue-prism"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2356,7 +2356,7 @@ dependencies = [
 name = "systems-rpa-ibm-rpa"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2365,7 +2365,7 @@ dependencies = [
 name = "systems-rpa-nice-apa"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2374,7 +2374,7 @@ dependencies = [
 name = "systems-rpa-pega-rpa"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2383,7 +2383,7 @@ dependencies = [
 name = "systems-rpa-power-automate-desktop"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2392,7 +2392,7 @@ dependencies = [
 name = "systems-rpa-tungsten"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2401,7 +2401,7 @@ dependencies = [
 name = "systems-rpa-uipath"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2410,7 +2410,7 @@ dependencies = [
 name = "systems-rpa-workfusion"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2419,7 +2419,7 @@ dependencies = [
 name = "systems-saas-confluence"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2428,7 +2428,7 @@ dependencies = [
 name = "systems-saas-google-workspace"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2437,7 +2437,7 @@ dependencies = [
 name = "systems-saas-jira"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2446,7 +2446,7 @@ dependencies = [
 name = "systems-saas-m365"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2455,7 +2455,7 @@ dependencies = [
 name = "systems-saas-salesforce"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2464,7 +2464,7 @@ dependencies = [
 name = "systems-saas-slack"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2473,7 +2473,7 @@ dependencies = [
 name = "systems-stor-centera"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "serde_json",
  "thiserror",
@@ -2483,7 +2483,7 @@ dependencies = [
 name = "systems-stor-ceph"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "serde_json",
 ]
@@ -2492,7 +2492,7 @@ dependencies = [
 name = "systems-stor-ddn-lustre-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2501,7 +2501,7 @@ dependencies = [
 name = "systems-stor-eternus"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "serde_json",
  "thiserror",
@@ -2511,7 +2511,7 @@ dependencies = [
 name = "systems-stor-flasharray"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2520,7 +2520,7 @@ dependencies = [
 name = "systems-stor-flashblade"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2529,7 +2529,7 @@ dependencies = [
 name = "systems-stor-gpfs-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2538,7 +2538,7 @@ dependencies = [
 name = "systems-stor-hnas"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "serde_json",
  "thiserror",
@@ -2548,7 +2548,7 @@ dependencies = [
 name = "systems-stor-hpe-lustre-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2573,7 +2573,7 @@ dependencies = [
 name = "systems-stor-oceanstor-dorado"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "serde_json",
  "thiserror",
@@ -2583,7 +2583,7 @@ dependencies = [
 name = "systems-stor-oceanstor-pacific"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "serde_json",
  "thiserror",
@@ -2593,7 +2593,7 @@ dependencies = [
 name = "systems-stor-onefs-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2602,7 +2602,7 @@ dependencies = [
 name = "systems-stor-ontap"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2611,7 +2611,7 @@ dependencies = [
 name = "systems-stor-qumulo-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2620,7 +2620,7 @@ dependencies = [
 name = "systems-stor-vast-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2629,7 +2629,7 @@ dependencies = [
 name = "systems-stor-vdura-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2638,7 +2638,7 @@ dependencies = [
 name = "systems-stor-weka-appliance"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2647,7 +2647,7 @@ dependencies = [
 name = "systems-vm-hyperv"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2656,7 +2656,7 @@ dependencies = [
 name = "systems-vm-kubevirt"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2665,7 +2665,7 @@ dependencies = [
 name = "systems-vm-libvirt"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2674,7 +2674,7 @@ dependencies = [
 name = "systems-vm-nutanix"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2683,7 +2683,7 @@ dependencies = [
 name = "systems-vm-proxmox"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2692,7 +2692,7 @@ dependencies = [
 name = "systems-vm-vsphere"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2701,7 +2701,7 @@ dependencies = [
 name = "systems-wf-cicd-github-actions"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2710,7 +2710,7 @@ dependencies = [
 name = "systems-wf-cicd-gitlab"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2719,7 +2719,7 @@ dependencies = [
 name = "systems-wf-cicd-jenkins"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2728,7 +2728,7 @@ dependencies = [
 name = "systems-wf-dag-airflow"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2737,7 +2737,7 @@ dependencies = [
 name = "systems-wf-dag-astro"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2746,7 +2746,7 @@ dependencies = [
 name = "systems-wf-dag-aws-mwaa"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2755,7 +2755,7 @@ dependencies = [
 name = "systems-wf-dag-azure-data-factory"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2764,7 +2764,7 @@ dependencies = [
 name = "systems-wf-dag-dagster"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2773,7 +2773,7 @@ dependencies = [
 name = "systems-wf-dag-dolphinscheduler"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2782,7 +2782,7 @@ dependencies = [
 name = "systems-wf-dag-gcp-cloud-composer"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2791,7 +2791,7 @@ dependencies = [
 name = "systems-wf-dag-kestra"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2800,7 +2800,7 @@ dependencies = [
 name = "systems-wf-dag-prefect"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2809,7 +2809,7 @@ dependencies = [
 name = "systems-wf-itom-opentext-oo"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2818,7 +2818,7 @@ dependencies = [
 name = "systems-wf-job-activebatch"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2827,7 +2827,7 @@ dependencies = [
 name = "systems-wf-job-anow"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2836,7 +2836,7 @@ dependencies = [
 name = "systems-wf-job-automic"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2845,7 +2845,7 @@ dependencies = [
 name = "systems-wf-job-autosys"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2854,7 +2854,7 @@ dependencies = [
 name = "systems-wf-job-ca-wla"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "serde_json",
  "thiserror",
@@ -2864,7 +2864,7 @@ dependencies = [
 name = "systems-wf-job-controlm"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2873,7 +2873,7 @@ dependencies = [
 name = "systems-wf-job-flux"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2882,7 +2882,7 @@ dependencies = [
 name = "systems-wf-job-hcl"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2891,7 +2891,7 @@ dependencies = [
 name = "systems-wf-job-iwa"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2900,7 +2900,7 @@ dependencies = [
 name = "systems-wf-job-redwood"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2909,7 +2909,7 @@ dependencies = [
 name = "systems-wf-job-stonebranch"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]
@@ -2918,7 +2918,7 @@ dependencies = [
 name = "systems-wf-job-tidal"
 version = "0.2.3"
 dependencies = [
- "foundation-asset",
+ "fdn-asset",
  "serde",
  "thiserror",
 ]

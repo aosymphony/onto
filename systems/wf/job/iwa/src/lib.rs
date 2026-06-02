@@ -13,7 +13,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use foundation_asset::HttpServiceAuth as Auth;
+pub use fdn_asset::HttpServiceAuth as Auth;
 
 /// IWA connection parameters.
 #[derive(Debug, Clone, Serialize, Deserialize)]

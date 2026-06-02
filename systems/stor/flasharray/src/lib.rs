@@ -40,10 +40,10 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`foundation_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[foundation_asset::StorAttribute] = &[
-    foundation_asset::StorAttribute::Block,
-    foundation_asset::StorAttribute::Appliance,
-    foundation_asset::StorAttribute::Enterprise,
-    foundation_asset::StorAttribute::AllFlash,
+/// [`fdn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
+    fdn_asset::StorAttribute::Block,
+    fdn_asset::StorAttribute::Appliance,
+    fdn_asset::StorAttribute::Enterprise,
+    fdn_asset::StorAttribute::AllFlash,
 ];

@@ -3,7 +3,7 @@
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
-pub use foundation_asset::HttpServiceAuth as Auth;
+pub use fdn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

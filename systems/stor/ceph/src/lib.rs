@@ -188,14 +188,14 @@ mod tests {
 }
 
 /// Storage-product characteristics — see
-/// [`foundation_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[foundation_asset::StorAttribute] = &[
-    foundation_asset::StorAttribute::Block,
-    foundation_asset::StorAttribute::File,
-    foundation_asset::StorAttribute::Object,
-    foundation_asset::StorAttribute::Multiprotocol,
-    foundation_asset::StorAttribute::Distributed,
-    foundation_asset::StorAttribute::SoftwareDefined,
-    foundation_asset::StorAttribute::Enterprise,
-    foundation_asset::StorAttribute::Hpc,
+/// [`fdn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
+    fdn_asset::StorAttribute::Block,
+    fdn_asset::StorAttribute::File,
+    fdn_asset::StorAttribute::Object,
+    fdn_asset::StorAttribute::Multiprotocol,
+    fdn_asset::StorAttribute::Distributed,
+    fdn_asset::StorAttribute::SoftwareDefined,
+    fdn_asset::StorAttribute::Enterprise,
+    fdn_asset::StorAttribute::Hpc,
 ];

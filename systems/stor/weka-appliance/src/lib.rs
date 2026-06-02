@@ -54,14 +54,14 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`foundation_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[foundation_asset::StorAttribute] = &[
-    foundation_asset::StorAttribute::File,
-    foundation_asset::StorAttribute::Object,
-    foundation_asset::StorAttribute::Multiprotocol,
-    foundation_asset::StorAttribute::Distributed,
-    foundation_asset::StorAttribute::Appliance,
-    foundation_asset::StorAttribute::Ai,
-    foundation_asset::StorAttribute::Hpc,
-    foundation_asset::StorAttribute::AllFlash,
+/// [`fdn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
+    fdn_asset::StorAttribute::File,
+    fdn_asset::StorAttribute::Object,
+    fdn_asset::StorAttribute::Multiprotocol,
+    fdn_asset::StorAttribute::Distributed,
+    fdn_asset::StorAttribute::Appliance,
+    fdn_asset::StorAttribute::Ai,
+    fdn_asset::StorAttribute::Hpc,
+    fdn_asset::StorAttribute::AllFlash,
 ];
