@@ -5,6 +5,8 @@ integrates with (~304 crates under `systems/<cat>/<id>/`). These crates ship
 *vocabulary only* — discoverers/extractors/emitters that consume them live in
 dsc / etr / emt / mft. Split out of ao-base so the floor stays lean.
 
+> **Foundation library** (per-product vocabulary catalog) · surfaces: **library**
+
 ## Layout
 
 ```
