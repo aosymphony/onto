@@ -1,5 +1,6 @@
 [package]
 name = "systems-bpms-activiti"
+readme.workspace = true
 version      = { workspace = true }
 edition      = { workspace = true }
 description  = "AO Platform — Activiti BPMN engine: product-foundation crate (Config, Auth alias, Error)."
