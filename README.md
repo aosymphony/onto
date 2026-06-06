@@ -26,11 +26,17 @@ foundation floor stays lean.
 
 ```
 ao-sys/
-└── systems/<cat>/<id>/   one product-foundation crate per external product,
-                          e.g. systems/db/oracle, systems/wf/cicd/gitlab —
-                          each exposes Config + Auth (asset::HttpServiceAuth)
-                          + Error for that product
+├── systems/<cat>/<id>/   one product-foundation crate per external product,
+│                         e.g. systems/db/oracle, systems/wf/cicd/gitlab —
+│                         each exposes Config + Auth (asset::HttpServiceAuth)
+│                         + Error for that product
+├── scripts/              gen-docs.sh — cargo doc
+├── Makefile              build / test / doc / fmt / clippy
+└── Cargo.toml            workspace
 ```
+
+Layout follows [`../ao/LAYOUT-conventions.md`](../ao/LAYOUT-conventions.md)
+(a Library: no `cli/`, `deploy/`, or man pages).
 
 The ~304 crates are grouped into product categories under `systems/`:
 
