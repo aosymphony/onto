@@ -1,6 +1,6 @@
 //! # product-vsphere
 //!
-//! Vendor: Broadcom (formerly VMware). Product-foundation crate
+//! Vendor: Broadcom (formerly VMware). Product-fdn crate
 //! for VMware vSphere / vCenter — REST API at `/api/vcenter/*`.
 //! Native auth is Basic for session creation, then bearer session
 //! token; `Auth::Basic` is the most common starting state.

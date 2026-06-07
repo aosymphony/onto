@@ -8,7 +8,7 @@
 //!
 //! **License history matters for backup vendors targeting
 //! Redis** — Redis Inc. relicensed Redis 7.4+ under the dual
-//! RSALv2 + SSPLv1 model in March 2024. Linux Foundation
+//! RSALv2 + SSPLv1 model in March 2024. Linux Fdn
 //! responded with the **Valkey** fork (BSD-licensed
 //! community continuation). Redis Inc. then re-added an
 //! AGPLv3 option for Redis 8.0 in May 2025. The wire

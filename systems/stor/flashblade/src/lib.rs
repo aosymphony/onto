@@ -1,6 +1,6 @@
 //! # product-flashblade
 //!
-//! Vendor: Pure Storage Inc. Product-foundation crate for
+//! Vendor: Pure Storage Inc. Product-fdn crate for
 //! **FlashBlade** (file via NFS / SMB + object via S3). Sister to
 //! [`product-flasharray`] (block).
 //!

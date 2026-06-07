@@ -1,6 +1,6 @@
 //! # product-eternus
 //!
-//! Vendor: Fujitsu. Product-foundation crate for **ETERNUS** SAN
+//! Vendor: Fujitsu. Product-fdn crate for **ETERNUS** SAN
 //! arrays (DX/AF/HX series). Discovery uses the ETERNUS SF REST
 //! API (DeviceManager). Connection profile is the standard
 //! host/port/user/password shape; vendor-specific knobs ride in

@@ -1,6 +1,6 @@
 //! # product-proxmox
 //!
-//! Vendor: Proxmox Server Solutions GmbH. Product-foundation crate
+//! Vendor: Proxmox Server Solutions GmbH. Product-fdn crate
 //! for **Proxmox VE** — discovered via `pvesh` (shell). The
 //! Proxmox REST API is also available (uses pveum API tokens via
 //! `Auth::Custom { kind_id: "proxmox-token", … }`); REST-via-

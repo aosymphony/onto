@@ -1,6 +1,6 @@
 //! # product-lnx-srv-ceph-nfs
 //!
-//! Vendor: Ceph Foundation / Red Hat. **CephFS NFS
+//! Vendor: Ceph Fdn / Red Hat. **CephFS NFS
 //! gateway** — NFS-Ganesha userspace server with the
 //! `FSAL_CEPH` plug-in, exposing a CephFS filesystem to
 //! NFSv3 + NFSv4.x clients without going through the

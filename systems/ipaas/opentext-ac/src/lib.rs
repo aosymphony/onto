@@ -1,6 +1,6 @@
 //! # vendor-opentext-ac
 //!
-//! Vendor-foundation crate for **OpenText Application Center (AC)** —
+//! Vendor-fdn crate for **OpenText Application Center (AC)** —
 //! the content-management companion to OpenText Operations
 //! Orchestration. Operators publish reusable content packs to AC;
 //! OO Central pulls them down for execution.

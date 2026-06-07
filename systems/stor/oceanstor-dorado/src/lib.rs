@@ -1,6 +1,6 @@
 //! # product-oceanstor-dorado
 //!
-//! Vendor: Huawei. Product-foundation crate for **OceanStor
+//! Vendor: Huawei. Product-fdn crate for **OceanStor
 //! Dorado** — all-flash enterprise SAN / NAS appliance line
 //! (Dorado V6, Dorado 18000 / 8000 / 6000 / 5000 / 3000). Sister
 //! product line to the distributed [`product-oceanstor-pacific`];

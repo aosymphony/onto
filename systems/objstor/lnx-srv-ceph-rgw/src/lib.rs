@@ -1,6 +1,6 @@
 //! # product-lnx-srv-ceph-rgw
 //!
-//! Vendor: Ceph Foundation / Red Hat. **Ceph RADOS
+//! Vendor: Ceph Fdn / Red Hat. **Ceph RADOS
 //! Gateway (RGW)** — the S3- and Swift-compatible object
 //! endpoint on top of a Ceph RADOS cluster. The canonical
 //! Ceph object surface; deployed as one or more `radosgw`

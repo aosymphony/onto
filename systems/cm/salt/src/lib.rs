@@ -1,6 +1,6 @@
 //! # product-salt
 //!
-//! Product-foundation crate for **VMware/Broadcom SaltStack**.
+//! Product-fdn crate for **VMware/Broadcom SaltStack**.
 //! Discovery operates against the `salt-api` REST surface at
 //! `<base>/`, `/login`, `/run`, `/jobs` (cherrypy or `rest_cherrypy`
 //! module).

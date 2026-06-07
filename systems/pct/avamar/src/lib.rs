@@ -1,6 +1,6 @@
 //! # product-avamar
 //!
-//! Vendor: Dell Technologies (formerly EMC). Product-foundation
+//! Vendor: Dell Technologies (formerly EMC). Product-fdn
 //! crate for Dell EMC Avamar — variable-length deduplication
 //! backup. Native auth is Basic.
 

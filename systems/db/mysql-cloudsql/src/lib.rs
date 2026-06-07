@@ -1,6 +1,6 @@
 //! # product-mysql-cloudsql
 //!
-//! Vendor: Google Cloud (hosting MySQL). Product-foundation crate
+//! Vendor: Google Cloud (hosting MySQL). Product-fdn crate
 //! for **GCP Cloud SQL for MySQL**. Distinct product line from
 //! on-prem [`product-mysql`] and from sibling cloud-hosted MySQL
 //! flavours ([`product-mysql-aurora`], [`product-mysql-azureflex`],

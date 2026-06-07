@@ -1,4 +1,4 @@
-//! # product-solarwinds — SolarWinds Serv-U MFT product-foundation.
+//! # product-solarwinds — SolarWinds Serv-U MFT product-fdn.
 
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};

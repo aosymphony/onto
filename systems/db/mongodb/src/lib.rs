@@ -1,6 +1,6 @@
 //! # product-mongodb
 //!
-//! Vendor: MongoDB Inc. Product-foundation crate for **MongoDB** —
+//! Vendor: MongoDB Inc. Product-fdn crate for **MongoDB** —
 //! discovered via `mongosh` / `mongodump`. Connection URI is the
 //! MongoDB-native form (`mongodb://...` or `mongodb+srv://...`).
 

@@ -1,6 +1,6 @@
 //! # vendor-opentext-oo
 //!
-//! Vendor-foundation crate for **OpenText Operations Orchestration
+//! Vendor-fdn crate for **OpenText Operations Orchestration
 //! (OO)** — workflow / runbook automation product (formerly HP OO →
 //! Micro Focus OO → OpenText OO). Flows are authored in Studio,
 //! published to a Central server, and executed by RAS workers.

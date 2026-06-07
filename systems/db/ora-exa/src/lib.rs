@@ -1,6 +1,6 @@
 //! # product-ora-exa
 //!
-//! Vendor: Oracle. Product-foundation crate for **Oracle
+//! Vendor: Oracle. Product-fdn crate for **Oracle
 //! Exadata** — the engineered-system appliance running Oracle
 //! Database on dedicated storage cells with Smart Scan offload,
 //! Smart Flash Cache, and Hybrid Columnar Compression. Distinct

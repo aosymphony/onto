@@ -1,6 +1,6 @@
 //! # product-azure-data-factory
 //!
-//! Vendor-foundation crate for **Microsoft Azure Data Factory (ADF)** —
+//! Vendor-fdn crate for **Microsoft Azure Data Factory (ADF)** —
 //! hybrid ETL + orchestration platform. Big footprint in DACH
 //! enterprises (often the de-facto orchestrator alongside Synapse).
 //!

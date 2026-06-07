@@ -2,7 +2,7 @@
 name = "systems-objstor-azure-blob"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Azure Blob Storage: product-foundation crate (Config, Container, Result)."
+description  = "AO Platform — Azure Blob Storage: product-fdn crate (Config, Container, Result)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

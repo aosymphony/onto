@@ -1,4 +1,4 @@
-//! # product-ibm-sfg — IBM Sterling File Gateway product-foundation.
+//! # product-ibm-sfg — IBM Sterling File Gateway product-fdn.
 
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};

@@ -2,7 +2,7 @@
 name = "systems-db-mariadb-galera"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — MariaDB Galera Cluster: product-foundation crate (Config + ReleaseTrack + Error)."
+description  = "AO Platform — MariaDB Galera Cluster: product-fdn crate (Config + ReleaseTrack + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

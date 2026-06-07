@@ -2,7 +2,7 @@
 name = "systems-cm-salt"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — SaltStack product-foundation crate. REST surface is salt-api at <base>/, /login, /run, /jobs (cherrypy or rest_cherrypy module)."
+description  = "AO Platform — SaltStack product-fdn crate. REST surface is salt-api at <base>/, /login, /run, /jobs (cherrypy or rest_cherrypy module)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_cm_salt"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

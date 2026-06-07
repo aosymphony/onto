@@ -1,6 +1,6 @@
 //! # product-edb-epas
 //!
-//! Vendor: EnterpriseDB. Product-foundation crate for **EDB
+//! Vendor: EnterpriseDB. Product-fdn crate for **EDB
 //! Postgres Advanced Server (EPAS)** — Oracle-compatible
 //! Postgres distribution. Discovered via `psql` / `pg_dump`
 //! (Postgres-compatible) plus EDB-specific package introspection.

@@ -2,7 +2,7 @@
 name = "systems-iac-opentofu"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — OpenTofu product-foundation crate (Config, ObjectType, Auth alias, Error). OpenTofu has no managed control-plane (Linux Foundation OSS), so discovery operates on the local working tree + the remote-state HTTP backend (per the RFC) or terraform-compatible storage backends."
+description  = "AO Platform — OpenTofu product-fdn crate (Config, ObjectType, Auth alias, Error). OpenTofu has no managed control-plane (Linux Fdn OSS), so discovery operates on the local working tree + the remote-state HTTP backend (per the RFC) or terraform-compatible storage backends."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_iac_opentofu"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

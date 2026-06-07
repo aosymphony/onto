@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-clt-wekafs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — WekaFS client (the WEKA DPDK / RDMA / userspace driver mounting WekaFS at zero-copy speed): product-foundation crate (Config + Error). Sister to product-lnx-srv-wekafs."
+description  = "AO Platform — WekaFS client (the WEKA DPDK / RDMA / userspace driver mounting WekaFS at zero-copy speed): product-fdn crate (Config + Error). Sister to product-lnx-srv-wekafs."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

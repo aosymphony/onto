@@ -1,6 +1,6 @@
 //! # product-mariadb
 //!
-//! Vendor: MariaDB Foundation. Product-foundation crate for
+//! Vendor: MariaDB Fdn. Product-fdn crate for
 //! **MariaDB** — discovered via the `mariadb` / `mariadb-dump`
 //! CLI tools (or `mysql`-compat shims).
 

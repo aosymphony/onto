@@ -2,7 +2,7 @@
 name = "systems-objstor-s3"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — generic S3-compatible object store: product-foundation crate (Profile registry, parsers, response types). Shared between AWS S3, MinIO, Ceph RGW, AIStore, and the long tail of S3-compatible providers."
+description  = "AO Platform — generic S3-compatible object store: product-fdn crate (Profile registry, parsers, response types). Shared between AWS S3, MinIO, Ceph RGW, AIStore, and the long tail of S3-compatible providers."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

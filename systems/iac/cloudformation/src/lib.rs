@@ -1,6 +1,6 @@
 //! # product-cloudformation
 //!
-//! Product-foundation crate for **AWS CloudFormation**. Discovery
+//! Product-fdn crate for **AWS CloudFormation**. Discovery
 //! operates against the regional CloudFormation API endpoints
 //! (`cloudformation.<region>.amazonaws.com`).
 //!

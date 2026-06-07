@@ -1,11 +1,11 @@
 //! # vendor-iwa
 //!
-//! Vendor-foundation crate for **IBM Workload Automation (IWA)** —
+//! Vendor-fdn crate for **IBM Workload Automation (IWA)** —
 //! formerly Tivoli Workload Scheduler (TWS). REST API V2 (IWA 10.2+)
 //! served by the Master Domain Manager (MDM) on HTTPS port 31116.
 //!
 //! Note: response-model structs (JobStreamSummary, PlanSummary, etc.)
-//! remain in the discoverer crate — this foundation crate only
+//! remain in the discoverer crate — this fdn crate only
 //! ships the configuration / auth / error vocabulary.
 
 #![forbid(unsafe_code)]

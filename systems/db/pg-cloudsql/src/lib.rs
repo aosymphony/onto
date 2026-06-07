@@ -1,6 +1,6 @@
 //! # product-pg-cloudsql
 //!
-//! Vendor: Google Cloud (hosting Postgres). Product-foundation
+//! Vendor: Google Cloud (hosting Postgres). Product-fdn
 //! crate for **GCP Cloud SQL for Postgres**. Distinct product
 //! line from on-prem [`product-postgres`] and from sibling
 //! cloud-hosted Postgres flavours ([`product-pg-aurora`],

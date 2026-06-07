@@ -1,4 +1,4 @@
-//! # product-stonebranch-mft — Stonebranch UDM MFT product-foundation.
+//! # product-stonebranch-mft — Stonebranch UDM MFT product-fdn.
 //!
 //! Distinct from `systems-wf-job-stonebranch` (UAC workflows). This
 //! crate covers the file-transfer arm of the Stonebranch portfolio:

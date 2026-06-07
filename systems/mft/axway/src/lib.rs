@@ -1,4 +1,4 @@
-//! # product-axway — Axway SecureTransport / MFT product-foundation.
+//! # product-axway — Axway SecureTransport / MFT product-fdn.
 
 #![forbid(unsafe_code)]
 

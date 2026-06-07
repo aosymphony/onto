@@ -2,7 +2,7 @@
 name = "systems-mft-axway"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Axway SecureTransport / MFT product-foundation crate. REST is at <base>/api/v2/ on Central Governance + the SecureTransport admin API."
+description  = "AO Platform — Axway SecureTransport / MFT product-fdn crate. REST is at <base>/api/v2/ on Central Governance + the SecureTransport admin API."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_mft_axway"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

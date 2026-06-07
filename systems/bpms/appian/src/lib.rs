@@ -1,6 +1,6 @@
 //! # product-appian
 //!
-//! Vendor: Appian Corporation. Product-foundation crate for the
+//! Vendor: Appian Corporation. Product-fdn crate for the
 //! Appian BPM Suite — low-code BPM platform with REST API at
 //! `/suite/webapi/*`. Native auth is API-key based (use
 //! `Auth::ApiKey`).

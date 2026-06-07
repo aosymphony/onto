@@ -1,6 +1,6 @@
 //! # product-nutanix
 //!
-//! Vendor: Nutanix Inc. Product-foundation crate for Nutanix
+//! Vendor: Nutanix Inc. Product-fdn crate for Nutanix
 //! Prism Central / Element — `base_url` is the Prism URL.
 //! Native auth is Basic.
 

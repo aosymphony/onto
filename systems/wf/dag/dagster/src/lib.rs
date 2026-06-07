@@ -1,6 +1,6 @@
 //! # product-dagster
 //!
-//! Vendor-foundation crate for **Dagster** (Dagster Labs) — Python
+//! Vendor-fdn crate for **Dagster** (Dagster Labs) — Python
 //! data orchestrator with an asset-centric model that's grown fast
 //! in data-platform deployments.
 //!

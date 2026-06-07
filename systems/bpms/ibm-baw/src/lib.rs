@@ -1,6 +1,6 @@
 //! # product-ibm-baw
 //!
-//! Vendor: IBM. Product-foundation crate for IBM Business
+//! Vendor: IBM. Product-fdn crate for IBM Business
 //! Automation Workflow (BAW) — formerly IBM Business Process
 //! Manager. REST API at `/rest/bpm/wle/v1/*`.
 

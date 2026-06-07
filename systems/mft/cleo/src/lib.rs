@@ -1,4 +1,4 @@
-//! # product-cleo — Cleo Harmony / VLTrader product-foundation.
+//! # product-cleo — Cleo Harmony / VLTrader product-fdn.
 
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};

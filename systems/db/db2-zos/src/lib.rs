@@ -1,6 +1,6 @@
 //! # product-db2-zos
 //!
-//! Vendor: IBM. Product-foundation crate for **Db2 for z/OS** —
+//! Vendor: IBM. Product-fdn crate for **Db2 for z/OS** —
 //! distinct fabric from [`product-db2`] (LUW). Same name and SQL
 //! dialect, very different backup surface:
 //!

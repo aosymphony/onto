@@ -1,6 +1,6 @@
 //! # product-ontap
 //!
-//! Vendor: NetApp Inc. Product-foundation crate for **ONTAP** —
+//! Vendor: NetApp Inc. Product-fdn crate for **ONTAP** —
 //! REST 2.x at `/api/...`. Native auth is HTTP Basic against the
 //! cluster management URL; `svm_filter` scopes extraction to a
 //! single SVM.

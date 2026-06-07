@@ -1,6 +1,6 @@
 //! # vendor-airflow
 //!
-//! Vendor-foundation crate for **Apache Airflow** — DAG-oriented
+//! Vendor-fdn crate for **Apache Airflow** — DAG-oriented
 //! workflow scheduler with REST API at `/api/v1/*` (Airflow 2.x) or
 //! `/api/v2/*` (Airflow 3.x). DAG/Task/DagRun/Connection map to AO
 //! WorkflowKinds Definition / Task / Run / Connection.

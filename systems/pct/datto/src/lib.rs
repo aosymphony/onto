@@ -1,6 +1,6 @@
 //! # product-datto
 //!
-//! Vendor: Datto / Kaseya. Product-foundation crate for the Datto
+//! Vendor: Datto / Kaseya. Product-fdn crate for the Datto
 //! SIRIS / ALTO platform — REST API auth uses key + secret, mapped
 //! onto canonical `Auth::OAuth2` via client_id=key, client_secret=
 //! secret (the API uses HMAC over the same pair).

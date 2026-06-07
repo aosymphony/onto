@@ -2,7 +2,7 @@
 name = "systems-ipaas-servicenow-flow"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — ServiceNow Flow Designer (citizen-automation): product-foundation crate (Config, Auth alias, Error)."
+description  = "AO Platform — ServiceNow Flow Designer (citizen-automation): product-fdn crate (Config, Auth alias, Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_ipaas_servicenow_flow"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

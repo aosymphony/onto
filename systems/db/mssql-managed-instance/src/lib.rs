@@ -1,6 +1,6 @@
 //! # product-mssql-managed-instance
 //!
-//! Vendor: Microsoft. Product-foundation crate for **Azure SQL
+//! Vendor: Microsoft. Product-fdn crate for **Azure SQL
 //! Managed Instance** — single-tenant fully-managed SQL Server.
 //! Distinct product line from on-prem [`product-mssql`] (different
 //! deployment model, ARM control plane), from

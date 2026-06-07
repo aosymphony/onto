@@ -1,6 +1,6 @@
 //! # product-camunda
 //!
-//! Vendor: Camunda Services GmbH. Product-foundation crate
+//! Vendor: Camunda Services GmbH. Product-fdn crate
 //! covering both **Camunda Platform 7** (REST API at
 //! `/engine-rest/*`) and **Camunda 8 / Zeebe** (gRPC + REST,
 //! optional `zeebe_gateway` URL).

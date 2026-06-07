@@ -1,6 +1,6 @@
 //! # product-mssql
 //!
-//! Vendor: Microsoft. Product-foundation crate for **Microsoft
+//! Vendor: Microsoft. Product-fdn crate for **Microsoft
 //! SQL Server** — discovered via `sqlcmd` / `bcp`.
 
 #![forbid(unsafe_code)]

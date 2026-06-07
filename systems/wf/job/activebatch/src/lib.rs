@@ -1,6 +1,6 @@
 //! # vendor-activebatch
 //!
-//! Vendor-foundation crate for **HelpSystems / Fortra ActiveBatch** —
+//! Vendor-fdn crate for **HelpSystems / Fortra ActiveBatch** —
 //! a Windows-centric workload automation platform. REST API at
 //! `/api/v1/*`.
 

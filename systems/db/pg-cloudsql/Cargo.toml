@@ -2,7 +2,7 @@
 name = "systems-db-pg-cloudsql"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — GCP Cloud SQL for Postgres: product-foundation crate (Config + Error)."
+description  = "AO Platform — GCP Cloud SQL for Postgres: product-fdn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

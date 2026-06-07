@@ -1,6 +1,6 @@
 //! # product-sol-zfs
 //!
-//! Vendor: Oracle Corporation. Product-foundation crate for
+//! Vendor: Oracle Corporation. Product-fdn crate for
 //! **Oracle Solaris ZFS** — Oracle's closed-source continuation
 //! of the original Sun ZFS lineage. Ships only on Oracle
 //! Solaris 11 (kernel-bundled). Sister product to

@@ -2,7 +2,7 @@
 name = "systems-cloud-alibaba-cloud"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Alibaba Cloud account — Asia-dominant public cloud; ECS / OSS / RDS / VPC / RAM-based identity. APIs at <region>.aliyuncs.com.: product-foundation crate (Config + Auth + Error)."
+description  = "AO Platform — Alibaba Cloud account — Asia-dominant public cloud; ECS / OSS / RDS / VPC / RAM-based identity. APIs at <region>.aliyuncs.com.: product-fdn crate (Config + Auth + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

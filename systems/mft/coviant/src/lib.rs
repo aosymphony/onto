@@ -1,4 +1,4 @@
-//! # product-coviant — Coviant Diplomat MFT product-foundation.
+//! # product-coviant — Coviant Diplomat MFT product-fdn.
 
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};

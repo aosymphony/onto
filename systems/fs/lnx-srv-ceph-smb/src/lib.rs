@@ -1,6 +1,6 @@
 //! # product-lnx-srv-ceph-smb
 //!
-//! Vendor: Ceph Foundation / Red Hat. **CephFS SMB
+//! Vendor: Ceph Fdn / Red Hat. **CephFS SMB
 //! gateway** — Samba `smbd` running with the `vfs_ceph`
 //! VFS module on top of a CephFS filesystem, exposing
 //! the CephFS namespace to SMB2 / SMB3 clients without

@@ -2,7 +2,7 @@
 name = "systems-db-edb-epas-biganimal"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — EDB BigAnimal (managed EPAS DBaaS): product-foundation crate (Config + Error)."
+description  = "AO Platform — EDB BigAnimal (managed EPAS DBaaS): product-fdn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

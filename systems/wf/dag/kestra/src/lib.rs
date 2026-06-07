@@ -1,6 +1,6 @@
 //! # product-kestra
 //!
-//! Vendor-foundation crate for **Kestra** — open-source YAML-based
+//! Vendor-fdn crate for **Kestra** — open-source YAML-based
 //! workflow orchestrator from Kestra (France-headquartered;
 //! DACH-relevant in the EU data-platform landscape).
 //!

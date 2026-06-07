@@ -2,7 +2,7 @@
 name = "systems-stor-hnas"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Hitachi NAS (HNAS / BlueArc): product-foundation crate (Config + DiscoveryResult vocabulary)."
+description  = "AO Platform — Hitachi NAS (HNAS / BlueArc): product-fdn crate (Config + DiscoveryResult vocabulary)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,7 +12,7 @@ name = "systems_stor_hnas"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 serde_json.workspace = true
 thiserror.workspace = true

@@ -1,6 +1,6 @@
 //! # product-grafana
 //!
-//! Product-foundation crate for **Grafana Labs Grafana** (OSS, Cloud,
+//! Product-fdn crate for **Grafana Labs Grafana** (OSS, Cloud,
 //! Enterprise). REST is at `<base>/api/`. Auth is Bearer token (API
 //! key or service-account token) or Basic.
 

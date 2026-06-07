@@ -1,6 +1,6 @@
 //! # product-mysql-azureflex
 //!
-//! Vendor: Microsoft (hosting MySQL). Product-foundation crate
+//! Vendor: Microsoft (hosting MySQL). Product-fdn crate
 //! for **Azure Database for MySQL Flexible Server** — Microsoft's
 //! second-generation managed-MySQL offering (replaces the older
 //! Single Server). Distinct product line from on-prem

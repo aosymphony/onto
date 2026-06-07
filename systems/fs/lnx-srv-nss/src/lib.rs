@@ -1,7 +1,7 @@
 //! # product-lnx-srv-nss
 //!
 //! Vendor: OpenText (acquired Micro Focus, which acquired Novell).
-//! Product-foundation crate for **Novell Storage Services (NSS)** —
+//! Product-fdn crate for **Novell Storage Services (NSS)** —
 //! the filesystem on Novell **Open Enterprise Server (OES)**, the
 //! modern Linux-based successor to NetWare. Distinct from POSIX
 //! filesystems because of:

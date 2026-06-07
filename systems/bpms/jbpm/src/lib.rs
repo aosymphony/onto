@@ -1,6 +1,6 @@
 //! # product-jbpm
 //!
-//! Vendor: Red Hat. Product-foundation crate for jBPM — open-source
+//! Vendor: Red Hat. Product-fdn crate for jBPM — open-source
 //! BPM platform served via the KIE Server REST API at
 //! `/kie-server/services/rest/server/*`. `base_url` is the KIE
 //! Server URL.

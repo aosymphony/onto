@@ -1,6 +1,6 @@
 //! # product-pega
 //!
-//! Vendor: Pegasystems. Product-foundation crate for the Pega
+//! Vendor: Pegasystems. Product-fdn crate for the Pega
 //! Platform — low-code BPM/CRM platform with REST API at
 //! `/prweb/api/v1/*`.
 

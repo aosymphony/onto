@@ -2,7 +2,7 @@
 name = "systems-cm-ansible"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Red Hat Ansible Automation Platform (AAP) product-foundation crate. REST surface is AAP at <base>/api/v2/ covering organizations / inventories / hosts / groups / projects / job-templates / jobs / schedules / credentials / teams."
+description  = "AO Platform — Red Hat Ansible Automation Platform (AAP) product-fdn crate. REST surface is AAP at <base>/api/v2/ covering organizations / inventories / hosts / groups / projects / job-templates / jobs / schedules / credentials / teams."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_cm_ansible"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

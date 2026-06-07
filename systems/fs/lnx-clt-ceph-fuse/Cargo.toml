@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-clt-ceph-fuse"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — userspace ceph-fuse CephFS client (FUSE driver linking libcephfs; used when the kernel client lacks newer features or when running outside the kernel `ceph.ko` support window): product-foundation crate (Config + Error). Sister to product-lnx-clt-ceph (kernel) + product-lnx-srv-ceph-{smb,nfs} + product-ceph."
+description  = "AO Platform — userspace ceph-fuse CephFS client (FUSE driver linking libcephfs; used when the kernel client lacks newer features or when running outside the kernel `ceph.ko` support window): product-fdn crate (Config + Error). Sister to product-lnx-clt-ceph (kernel) + product-lnx-srv-ceph-{smb,nfs} + product-ceph."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

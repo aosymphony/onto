@@ -1,6 +1,6 @@
 //! # product-jenkins
 //!
-//! Vendor-foundation crate for **Jenkins** — the open-source CI/CD
+//! Vendor-fdn crate for **Jenkins** — the open-source CI/CD
 //! automation server (with commercial distribution by CloudBees).
 //! Jenkins exposes a JSON REST API at every level of its UI tree:
 //! `<base>/api/json` for the controller, `<base>/job/<name>/api/json`

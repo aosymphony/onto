@@ -1,6 +1,6 @@
 //! # product-flowable
 //!
-//! Vendor: Flowable Group. Product-foundation crate for the
+//! Vendor: Flowable Group. Product-fdn crate for the
 //! Flowable BPM platform (Activiti fork) — REST API at
 //! `/flowable-rest/service/*`.
 

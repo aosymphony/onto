@@ -1,6 +1,6 @@
 //! # product-automation-anywhere
 //!
-//! Vendor: Automation Anywhere Inc. Product-foundation crate for
+//! Vendor: Automation Anywhere Inc. Product-fdn crate for
 //! Automation Anywhere Control Room (A360). Native auth is the
 //! v2 username + API-key combination — packaged here as
 //! `Auth::Basic { user, password = api_key }`.

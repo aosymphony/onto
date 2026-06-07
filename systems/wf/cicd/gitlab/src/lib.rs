@@ -1,6 +1,6 @@
 //! # product-gitlab
 //!
-//! Product-foundation crate for **GitLab CI/CD** — GitLab Inc.'s
+//! Product-fdn crate for **GitLab CI/CD** — GitLab Inc.'s
 //! built-in continuous-integration system. Pipelines, jobs and
 //! schedules are first-class API resources; the pipeline grammar
 //! lives in the project repository as `.gitlab-ci.yml` (one or more

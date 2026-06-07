@@ -1,6 +1,6 @@
 //! # product-veeam
 //!
-//! Vendor: Veeam Software. Product-foundation crate for Veeam
+//! Vendor: Veeam Software. Product-fdn crate for Veeam
 //! Backup & Replication (VBR) — REST API at `/api/v1/*`. Native
 //! auth is OAuth2 token at `POST /api/oauth2/token`; common
 //! integrations also use Basic.

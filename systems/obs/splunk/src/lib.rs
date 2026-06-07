@@ -1,6 +1,6 @@
 //! # product-splunk
 //!
-//! Product-foundation crate for **Cisco Splunk**. Discovery operates
+//! Product-fdn crate for **Cisco Splunk**. Discovery operates
 //! against the Splunk REST API at `<base>/servicesNS/{user}/{app}/...`.
 
 #![forbid(unsafe_code)]

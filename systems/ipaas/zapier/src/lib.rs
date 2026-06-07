@@ -1,6 +1,6 @@
 //! # product-zapier
 //!
-//! Vendor: Zapier Inc. Product-foundation crate for Zapier — SaaS
+//! Vendor: Zapier Inc. Product-fdn crate for Zapier — SaaS
 //! iPaaS platform. Native auth is API-key based (use `Auth::ApiKey`).
 
 #![forbid(unsafe_code)]

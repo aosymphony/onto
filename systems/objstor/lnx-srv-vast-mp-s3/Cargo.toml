@@ -2,7 +2,7 @@
 name = "systems-objstor-lnx-srv-vast-mp-s3"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — VAST Data Platform S3-server surface (CNode-served S3-compatible bucket access against the same DASE namespace exposed via SMB / NFS / proprietary VAST client; lives in objstor/ since the surface is object-shaped): product-foundation crate (Config + Error). Sister to product-lnx-srv-vast-mp-{smb,nfs} (in fs/) + product-lnx-clt-vast."
+description  = "AO Platform — VAST Data Platform S3-server surface (CNode-served S3-compatible bucket access against the same DASE namespace exposed via SMB / NFS / proprietary VAST client; lives in objstor/ since the surface is object-shaped): product-fdn crate (Config + Error). Sister to product-lnx-srv-vast-mp-{smb,nfs} (in fs/) + product-lnx-clt-vast."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

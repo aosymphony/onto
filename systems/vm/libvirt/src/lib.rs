@@ -1,6 +1,6 @@
 //! # product-libvirt
 //!
-//! Vendor: libvirt project (Red Hat / community). Product-foundation
+//! Vendor: libvirt project (Red Hat / community). Product-fdn
 //! crate for **libvirt** — covers KVM, QEMU, Xen, LXC, and other
 //! libvirt-managed hypervisors. Discovered via `virsh`. `uri` is
 //! the libvirt connection URI (`qemu:///system`,

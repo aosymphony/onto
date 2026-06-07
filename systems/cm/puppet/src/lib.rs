@@ -1,6 +1,6 @@
 //! # product-puppet
 //!
-//! Product-foundation crate for **Perforce Puppet Enterprise**.
+//! Product-fdn crate for **Perforce Puppet Enterprise**.
 //! Discovery spans three distinct API surfaces on the PE host:
 //! Classifier (`/classifier-api/v1/`), PuppetDB (`/pdb/query/v4/`),
 //! and Orchestrator (`/orchestrator/v1/`).

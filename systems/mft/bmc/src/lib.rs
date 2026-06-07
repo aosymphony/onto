@@ -1,4 +1,4 @@
-//! # product-bmc — BMC Control-M MFT product-foundation.
+//! # product-bmc — BMC Control-M MFT product-fdn.
 
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};

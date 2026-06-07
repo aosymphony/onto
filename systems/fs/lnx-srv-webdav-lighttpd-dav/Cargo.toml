@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-srv-webdav-lighttpd-dav"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — lighttpd `mod_webdav` WebDAV server (DAV class 1 + class 2 with SQLite property/lock store): product-foundation crate (Config + Error). Sister to product-lnx-srv-webdav-{apache-mod-dav,nginx-dav}."
+description  = "AO Platform — lighttpd `mod_webdav` WebDAV server (DAV class 1 + class 2 with SQLite property/lock store): product-fdn crate (Config + Error). Sister to product-lnx-srv-webdav-{apache-mod-dav,nginx-dav}."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

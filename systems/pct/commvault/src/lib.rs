@@ -1,6 +1,6 @@
 //! # product-commvault
 //!
-//! Vendor: Commvault Systems. Product-foundation crate for the
+//! Vendor: Commvault Systems. Product-fdn crate for the
 //! Commvault platform — REST API at `/SearchSvc/CVWebService.svc/*`.
 //! Native auth is bearer token (use `Auth::Bearer`).
 

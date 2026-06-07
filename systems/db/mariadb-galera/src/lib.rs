@@ -1,7 +1,7 @@
 //! # product-mariadb-galera
 //!
-//! Vendor: MariaDB Foundation (engine) + Codership (Galera
-//! replication library). Product-foundation crate for **MariaDB
+//! Vendor: MariaDB Fdn (engine) + Codership (Galera
+//! replication library). Product-fdn crate for **MariaDB
 //! Galera Cluster** — synchronous multi-master replication
 //! topology. Distinct fabric from on-prem [`product-mariadb`]:
 //! same wire protocol, but the cluster-aware backup tooling

@@ -1,6 +1,6 @@
 //! # product-pulumi
 //!
-//! Product-foundation crate for **Pulumi** (Pulumi Cloud SaaS or
+//! Product-fdn crate for **Pulumi** (Pulumi Cloud SaaS or
 //! self-hosted Pulumi Enterprise). REST is at
 //! `<base>/api/...` — typically `api.pulumi.com`.
 //!

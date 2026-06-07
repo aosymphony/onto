@@ -1,6 +1,6 @@
 //! # product-perses
 //!
-//! Product-foundation crate for **CNCF Perses** — the CNCF dashboard-
+//! Product-fdn crate for **CNCF Perses** — the CNCF dashboard-
 //! as-code standard. REST at `<base>/api/v1/`.
 
 #![forbid(unsafe_code)]

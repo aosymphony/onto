@@ -2,7 +2,7 @@
 //!
 //! Vendor: Hitachi (originally BlueArc, acquired by Hitachi Data
 //! Systems in 2011 and folded into Hitachi Vantara). Product-
-//! foundation crate for **Hitachi NAS** (HNAS / BlueArc Titan / Mercury
+//! fdn crate for **Hitachi NAS** (HNAS / BlueArc Titan / Mercury
 //! / SiliconFS). Discovery uses the SSC CLI. Connection profile is
 //! the standard host/port/user/password shape; vendor-specific knobs
 //! ride in `options`.

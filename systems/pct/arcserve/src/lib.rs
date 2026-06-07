@@ -1,6 +1,6 @@
 //! # product-arcserve
 //!
-//! Vendor: Arcserve LLC. Product-foundation crate for Arcserve
+//! Vendor: Arcserve LLC. Product-fdn crate for Arcserve
 //! UDP — `base_url` is the UDP Console URL. Native auth is Basic.
 
 #![forbid(unsafe_code)]

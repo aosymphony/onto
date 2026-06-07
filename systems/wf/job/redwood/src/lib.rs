@@ -1,6 +1,6 @@
 //! # vendor-redwood
 //!
-//! Vendor-foundation crate for **Redwood Software RunMyJobs**
+//! Vendor-fdn crate for **Redwood Software RunMyJobs**
 //! (formerly Redwood Scheduler) — SaaS-native (redwood.com) but also
 //! deployable on-prem.
 

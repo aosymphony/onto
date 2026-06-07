@@ -1,6 +1,6 @@
 //! # product-activiti
 //!
-//! Vendor: Activiti Foundation. Product-foundation crate for the
+//! Vendor: Activiti Fdn. Product-fdn crate for the
 //! Activiti BPMN engine — Java BPMN runtime with REST API at
 //! `/activiti-rest/service/*`.
 

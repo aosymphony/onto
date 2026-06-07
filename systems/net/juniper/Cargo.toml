@@ -2,7 +2,7 @@
 name = "systems-net-juniper"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Juniper Networks — Junos OS family (MX routers, EX/QFX switches, SRX firewalls); NETCONF + REST API + Apstra orchestration.: product-foundation crate (Config + Auth + Error)."
+description  = "AO Platform — Juniper Networks — Junos OS family (MX routers, EX/QFX switches, SRX firewalls); NETCONF + REST API + Apstra orchestration.: product-fdn crate (Config + Auth + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

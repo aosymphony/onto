@@ -2,7 +2,7 @@
 
 **Supplies the typed `Config` / `Auth` / `Error` vocabulary for every
 external product the AO platform integrates with.** One small
-`product-foundation` crate per vendor/product (~304 crates under
+`product-fdn` crate per vendor/product (~304 crates under
 `systems/<cat>/<id>/`) exposes a serde `Config` describing how to address
 that product, an `Auth` type (commonly the canonical
 `asset::HttpServiceAuth` alias), and a product-specific `Error`. These
@@ -10,7 +10,7 @@ crates are **vocabulary only** — the discoverers, extractors, and
 emitters that consume them live in `ao-dsc` / `ao-etr` / `ao-emt` /
 `ao-mft` / `ao-pct`. Split out of `ao-base` (it was ~86% of that repo, a
 distinct concern from vendor-independent canonical types) so the
-foundation floor stays lean.
+fdn floor stays lean.
 
 > **Library** · surfaces: **library**
 
@@ -26,7 +26,7 @@ foundation floor stays lean.
 
 ```
 ao-sys/
-├── systems/<cat>/<id>/   one product-foundation crate per external product,
+├── systems/<cat>/<id>/   one product-fdn crate per external product,
 │                         e.g. systems/db/oracle, systems/wf/cicd/gitlab —
 │                         each exposes Config + Auth (asset::HttpServiceAuth)
 │                         + Error for that product

@@ -1,6 +1,6 @@
 //! # product-mssql-rds
 //!
-//! Vendor: AWS (hosting Microsoft SQL Server). Product-foundation
+//! Vendor: AWS (hosting Microsoft SQL Server). Product-fdn
 //! crate for **AWS RDS for SQL Server**. Distinct product line from
 //! on-prem [`product-mssql`] and from Azure-hosted SQL flavours
 //! ([`product-mssql-azure`], [`product-mssql-managed-instance`]).

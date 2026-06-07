@@ -1,6 +1,6 @@
 //! # product-lnx-clt-ceph
 //!
-//! Vendor: Ceph Foundation. The Linux **kernel CephFS
+//! Vendor: Ceph Fdn. The Linux **kernel CephFS
 //! client** — `ceph.ko` module + `mount.ceph` userspace
 //! helper (`mount -t ceph`). The dominant production
 //! CephFS client; lower-latency than the FUSE alternative

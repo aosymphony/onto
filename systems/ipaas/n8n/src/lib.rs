@@ -1,6 +1,6 @@
 //! # product-n8n
 //!
-//! Vendor: n8n GmbH. Product-foundation crate for n8n —
+//! Vendor: n8n GmbH. Product-fdn crate for n8n —
 //! self-hosted or cloud workflow automation. REST API at
 //! `/api/v1/*`. Native auth is API-key based (use `Auth::ApiKey`).
 

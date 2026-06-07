@@ -1,6 +1,6 @@
 //! # product-s3
 //!
-//! Vendor: AWS (canonical S3 API). Product-foundation crate for the
+//! Vendor: AWS (canonical S3 API). Product-fdn crate for the
 //! **generic S3 object-store protocol** — covers AWS S3, MinIO,
 //! Ceph RGW, AIStore, SeaweedFS, Garage, OpenIO, Zenko, Storj,
 //! Riak CS, LeoFS, Cloudian, and the long tail of S3-compatible

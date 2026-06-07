@@ -2,7 +2,7 @@
 name = "systems-msg-activemq"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Apache ActiveMQ (Classic 5.x + Artemis): product-foundation crate (Config + Auth + Edition + Error)."
+description  = "AO Platform — Apache ActiveMQ (Classic 5.x + Artemis): product-fdn crate (Config + Auth + Edition + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

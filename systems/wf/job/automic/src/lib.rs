@@ -1,6 +1,6 @@
 //! # vendor-automic
 //!
-//! Vendor-foundation crate for **Broadcom Automic Workload Automation**
+//! Vendor-fdn crate for **Broadcom Automic Workload Automation**
 //! (formerly CA Automic Automation, historical UC4) — workflows, jobs,
 //! calendars, resources, events, variables, agents, login objects,
 //! queue objects, and ASL script bodies.

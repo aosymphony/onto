@@ -1,6 +1,6 @@
 //! # product-datadog
 //!
-//! Product-foundation crate for **Datadog**. REST at
+//! Product-fdn crate for **Datadog**. REST at
 //! `https://api.<site>/api/` where `<site>` is one of
 //! `datadoghq.com` / `datadoghq.eu` / `us3.datadoghq.com` /
 //! `us5.datadoghq.com` / `ddog-gov.com`.

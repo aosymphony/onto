@@ -2,7 +2,7 @@
 name = "systems-cm-puppet"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Perforce Puppet Enterprise product-foundation crate. Surface spans the Classifier API (/classifier-api/v1/), PuppetDB query API (/pdb/query/v4/), and Orchestrator API (/orchestrator/v1/)."
+description  = "AO Platform — Perforce Puppet Enterprise product-fdn crate. Surface spans the Classifier API (/classifier-api/v1/), PuppetDB query API (/pdb/query/v4/), and Orchestrator API (/orchestrator/v1/)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_cm_puppet"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

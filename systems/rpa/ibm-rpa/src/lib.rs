@@ -2,7 +2,7 @@
 //!
 //! Vendor: IBM. IBM Robotic Process Automation is the rebrand of
 //! WDG Automation, a Brazilian RPA vendor IBM acquired in mid-2020.
-//! Marketed as part of IBM's "automation foundation" alongside IBM
+//! Marketed as part of IBM's "automation fdn" alongside IBM
 //! Cloud Pak for Business Automation.
 //!
 //! REST API: IBM RPA Server at `<base>/v1.0/...`. Auth: Bearer token

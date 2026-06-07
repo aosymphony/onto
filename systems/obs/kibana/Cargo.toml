@@ -2,7 +2,7 @@
 name = "systems-obs-kibana"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Elastic Kibana product-foundation crate. REST surface is the Saved Objects API at <base>/api/saved_objects/ + ancillary surfaces for spaces / alerts / index-patterns. Covers OpenSearch Dashboards via shape compatibility."
+description  = "AO Platform — Elastic Kibana product-fdn crate. REST surface is the Saved Objects API at <base>/api/saved_objects/ + ancillary surfaces for spaces / alerts / index-patterns. Covers OpenSearch Dashboards via shape compatibility."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_obs_kibana"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

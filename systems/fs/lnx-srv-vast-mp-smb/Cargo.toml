@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-srv-vast-mp-smb"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — VAST Data Platform SMB-server surface (CNode-served SMB view of the same DASE namespace exposed via NFS / S3 / proprietary VAST client): product-foundation crate (Config + Error). Sister to product-lnx-srv-vast-mp-{nfs,s3} + product-lnx-clt-vast."
+description  = "AO Platform — VAST Data Platform SMB-server surface (CNode-served SMB view of the same DASE namespace exposed via NFS / S3 / proprietary VAST client): product-fdn crate (Config + Error). Sister to product-lnx-srv-vast-mp-{nfs,s3} + product-lnx-clt-vast."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

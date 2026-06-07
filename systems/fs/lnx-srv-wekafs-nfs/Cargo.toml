@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-srv-wekafs-nfs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — WekaFS NFS-protocol gateway (NFSv3 / NFSv4.x server view of the same WekaFS namespace exposed via SMB / S3 / native WEKA client): product-foundation crate (Config + Error). Sister to product-lnx-srv-wekafs-{smb,s3} + product-lnx-srv-wekafs."
+description  = "AO Platform — WekaFS NFS-protocol gateway (NFSv3 / NFSv4.x server view of the same WekaFS namespace exposed via SMB / S3 / native WEKA client): product-fdn crate (Config + Error). Sister to product-lnx-srv-wekafs-{smb,s3} + product-lnx-srv-wekafs."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

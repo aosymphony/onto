@@ -1,6 +1,6 @@
 //! # product-lnx-srv-webdav-apache-mod-dav
 //!
-//! Vendor: Apache Software Foundation. **Apache `mod_dav`**
+//! Vendor: Apache Software Fdn. **Apache `mod_dav`**
 //! + `mod_dav_fs` — the original WebDAV server (RFC 2518
 //! co-author Greg Stein). Ships with `httpd`. Sister to
 //! [`product-lnx-srv-webdav-nginx-dav`] and

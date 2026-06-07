@@ -1,6 +1,6 @@
 //! # product-lnx-clt-ceph-fuse
 //!
-//! Vendor: Ceph Foundation. The userspace **ceph-fuse**
+//! Vendor: Ceph Fdn. The userspace **ceph-fuse**
 //! CephFS client — FUSE driver that links libcephfs.
 //! Sister to [`product-lnx-clt-ceph`] (kernel `ceph.ko`).
 //!

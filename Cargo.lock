@@ -3122,3 +3122,127 @@ name = "zmij"
 version = "1.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa"
+
+[[patch.unused]]
+name = "fdn-asset-graph"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-catalog"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-compress"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-crypto"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-http-runner"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-http-runner-reqwest"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-kv-embedded"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-kv-store"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-kv-tikv"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-manifest"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-ndmp"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-objstor-uploader-azure-blob"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-objstor-uploader-s3"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-obs"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-obs-metrics"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-rbac"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-request-store"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-snap"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-snap-diff"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-time"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "fdn-transfer-quic"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walker-files-content-of-files-dtype"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walker-files-content-stream-of-files-dtype"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walker-files-dtype-of-filesystem"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walker-files-metadata-of-files-dtype"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walker-filesystems-of-server"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walker-filesystems-of-storage"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walker-objects-of-object-storage"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walkers-fs-acl"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walkers-fs-core"
+version = "0.2.3"
+
+[[patch.unused]]
+name = "walkers-fs-fsmeta"
+version = "0.2.3"

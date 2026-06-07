@@ -1,6 +1,6 @@
 //! # product-cohesity
 //!
-//! Vendor: Cohesity Inc. Product-foundation crate for Cohesity
+//! Vendor: Cohesity Inc. Product-fdn crate for Cohesity
 //! DataProtect. Native auth is API key; `domain` scopes the
 //! authentication to a specific tenant/domain.
 

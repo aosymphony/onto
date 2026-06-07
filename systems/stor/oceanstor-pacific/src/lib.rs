@@ -1,6 +1,6 @@
 //! # product-oceanstor-pacific
 //!
-//! Vendor: Huawei. Product-foundation crate for **OceanStor
+//! Vendor: Huawei. Product-fdn crate for **OceanStor
 //! Pacific** — distributed scale-out storage (file / object /
 //! HDFS / block) running on Huawei's distributed software stack.
 //! Distinct product line from the all-flash [`product-oceanstor-dorado`];

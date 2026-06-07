@@ -2,7 +2,7 @@
 name = "systems-cache-redis"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Redis (in-memory data structure store): product-foundation crate (Config + Auth + Edition + Error)."
+description  = "AO Platform — Redis (in-memory data structure store): product-fdn crate (Config + Auth + Edition + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

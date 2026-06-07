@@ -1,6 +1,6 @@
 //! # product-mysql-rds
 //!
-//! Vendor: AWS (hosting MySQL). Product-foundation crate for
+//! Vendor: AWS (hosting MySQL). Product-fdn crate for
 //! **AWS RDS for MySQL** — single-instance managed MySQL on the
 //! RDS control plane (NOT Aurora MySQL — that's a separately-
 //! engineered cluster product, see [`product-mysql-aurora`]).

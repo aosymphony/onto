@@ -1,6 +1,6 @@
 //! # product-servicenow-flow
 //!
-//! Vendor: ServiceNow Inc. Product-foundation crate for the
+//! Vendor: ServiceNow Inc. Product-fdn crate for the
 //! ServiceNow Flow Designer — the citizen-automation entry point on
 //! the ServiceNow Now Platform. Native auth is Basic over the
 //! ServiceNow Table API.

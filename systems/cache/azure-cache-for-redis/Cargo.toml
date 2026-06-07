@@ -2,7 +2,7 @@
 name = "systems-cache-azure-cache-for-redis"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Azure Cache for Redis (managed Redis OSS / Enterprise on Azure): product-foundation crate (Config + Auth + Tier + Error)."
+description  = "AO Platform — Azure Cache for Redis (managed Redis OSS / Enterprise on Azure): product-fdn crate (Config + Auth + Tier + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

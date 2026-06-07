@@ -2,7 +2,7 @@
 name = "systems-stor-ceph"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Ceph: product-foundation crate (Config + AccessPattern + cluster topology vocabulary). Shared across the 4 sub-discoverers (cluster/rados/rbd/rgw)."
+description  = "AO Platform — Ceph: product-fdn crate (Config + AccessPattern + cluster topology vocabulary). Shared across the 4 sub-discoverers (cluster/rados/rbd/rgw)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,7 +12,7 @@ name = "systems_stor_ceph"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 
 [dev-dependencies]

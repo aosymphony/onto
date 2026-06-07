@@ -1,6 +1,6 @@
 //! # product-spectrum-protect
 //!
-//! Vendor: IBM. Product-foundation crate for IBM Spectrum Protect
+//! Vendor: IBM. Product-fdn crate for IBM Spectrum Protect
 //! (formerly Tivoli Storage Manager / TSM). `base_url` is the
 //! Operations Center (OC) URL. Native auth is Basic; the
 //! `dsmadmc_path` field optionally configures a local

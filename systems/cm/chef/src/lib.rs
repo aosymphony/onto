@@ -1,6 +1,6 @@
 //! # product-chef
 //!
-//! Product-foundation crate for **Progress Chef Infra Server** + the
+//! Product-fdn crate for **Progress Chef Infra Server** + the
 //! sibling **Chef Automate** service. Auth is the Chef API client
 //! protocol (signed requests with the user's private key) or a Bearer
 //! token to Chef Automate's API surface.

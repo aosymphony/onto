@@ -5,7 +5,7 @@
 //! journaling FS originally from VERITAS Software Corp.
 //! (1991, on Solaris); ported to AIX, HP-UX, Linux, Windows.
 //! Sold today as part of **Veritas InfoScale** (the umbrella
-//! brand covering VxFS + VxVM + Storage Foundation + Cluster
+//! brand covering VxFS + VxVM + Storage Fdn + Cluster
 //! Server).
 //!
 //! Notable VxFS vocabulary that backup tooling needs:

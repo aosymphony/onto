@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-clt-9p"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Plan 9 protocol client (Linux kernel `9p.ko` — used by KVM/QEMU virtio-9p host-share, WSL1 mounts, /usr/lib/9pfs in BSD): product-foundation crate (Config + Error). Sister to product-lnx-srv-9p."
+description  = "AO Platform — Plan 9 protocol client (Linux kernel `9p.ko` — used by KVM/QEMU virtio-9p host-share, WSL1 mounts, /usr/lib/9pfs in BSD): product-fdn crate (Config + Error). Sister to product-lnx-srv-9p."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

@@ -1,6 +1,6 @@
 //! # product-bicep
 //!
-//! Product-foundation crate for **Azure Bicep** (and the underlying
+//! Product-fdn crate for **Azure Bicep** (and the underlying
 //! **ARM** templates Bicep compiles to). Discovery operates against
 //! Azure Resource Manager at `management.azure.com/...`.
 //!

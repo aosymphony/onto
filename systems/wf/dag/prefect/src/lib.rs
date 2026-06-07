@@ -1,6 +1,6 @@
 //! # product-prefect
 //!
-//! Vendor-foundation crate for **Prefect** (Prefect Technologies) —
+//! Vendor-fdn crate for **Prefect** (Prefect Technologies) —
 //! Python-native workflow orchestrator. Major Airflow alternative.
 //!
 //! REST API base: `<api-url>/api/...`. Prefect Cloud uses

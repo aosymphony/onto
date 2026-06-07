@@ -1,6 +1,6 @@
 //! # product-flasharray
 //!
-//! Vendor: Pure Storage Inc. Product-foundation crate for
+//! Vendor: Pure Storage Inc. Product-fdn crate for
 //! **FlashArray** (block — iSCSI / FC / NVMe-oF). Sister to
 //! [`product-flashblade`] (file + object).
 //!

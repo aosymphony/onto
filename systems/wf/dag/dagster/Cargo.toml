@@ -2,7 +2,7 @@
 name = "systems-wf-dag-dagster"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Dagster (Dagster Labs) asset-centric data orchestrator: product-foundation crate. GraphQL API at <base>/graphql; resources: assets, asset-checks, jobs, runs, schedules, sensors, code-locations."
+description  = "AO Platform — Dagster (Dagster Labs) asset-centric data orchestrator: product-fdn crate. GraphQL API at <base>/graphql; resources: assets, asset-checks, jobs, runs, schedules, sensors, code-locations."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_wf_dag_dagster"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

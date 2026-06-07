@@ -1,6 +1,6 @@
 //! # product-kafka
 //!
-//! Vendor: Apache Software Foundation. The dominant
+//! Vendor: Apache Software Fdn. The dominant
 //! distributed event-streaming platform — log-structured
 //! pub/sub with strong ordering + replay semantics.
 //! Commercial steward / managed-service: **Confluent**.

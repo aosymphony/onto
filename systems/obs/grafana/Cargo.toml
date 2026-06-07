@@ -2,7 +2,7 @@
 name = "systems-obs-grafana"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Grafana Labs Grafana product-foundation crate. REST surface is <base>/api/ covering organisations / folders / dashboards / datasources / alert-rules / contact-points / teams / annotations."
+description  = "AO Platform — Grafana Labs Grafana product-fdn crate. REST surface is <base>/api/ covering organisations / folders / dashboards / datasources / alert-rules / contact-points / teams / annotations."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_obs_grafana"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

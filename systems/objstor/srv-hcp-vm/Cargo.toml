@@ -2,7 +2,7 @@
 name = "systems-objstor-srv-hcp-vm"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Hitachi Content Platform virtual appliance (HCP VM — same HCP software as the appliance, deployed on customer hypervisors: VMware vSphere / Hyper-V / KVM): product-foundation crate (Config + Error). Sister to product-hcp-{appliance,ucp,cloud}."
+description  = "AO Platform — Hitachi Content Platform virtual appliance (HCP VM — same HCP software as the appliance, deployed on customer hypervisors: VMware vSphere / Hyper-V / KVM): product-fdn crate (Config + Error). Sister to product-hcp-{appliance,ucp,cloud}."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

@@ -1,6 +1,6 @@
 //! # product-uipath
 //!
-//! Vendor: UiPath Inc. Product-foundation crate for UiPath
+//! Vendor: UiPath Inc. Product-fdn crate for UiPath
 //! Orchestrator (cloud + on-prem) — RPA management plane. Native
 //! auth is OAuth2 client-credentials (use `Auth::OAuth2`);
 //! `tenant_name` selects the orchestrator tenant.

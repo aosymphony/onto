@@ -1,6 +1,6 @@
 //! # product-m365
 //!
-//! Vendor: Microsoft. Product-foundation crate for Microsoft 365 —
+//! Vendor: Microsoft. Product-fdn crate for Microsoft 365 —
 //! the SaaS workloads (Exchange Online, OneDrive, SharePoint, Teams)
 //! accessed via the Microsoft Graph API. Native auth is Azure AD
 //! application (OAuth2 client-credentials with `tenant_id` for the

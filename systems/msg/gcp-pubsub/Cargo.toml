@@ -2,7 +2,7 @@
 name = "systems-msg-gcp-pubsub"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — GCP Pub/Sub (global managed pub/sub messaging): product-foundation crate (Config + Auth + Error)."
+description  = "AO Platform — GCP Pub/Sub (global managed pub/sub messaging): product-fdn crate (Config + Auth + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

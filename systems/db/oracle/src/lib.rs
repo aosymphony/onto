@@ -1,6 +1,6 @@
 //! # product-oracle
 //!
-//! Vendor: Oracle Corporation. Product-foundation crate for
+//! Vendor: Oracle Corporation. Product-fdn crate for
 //! **Oracle Database** — discovered via `sqlplus` / `expdp`.
 //! DSN form `oracle://user[:pass]@host:port/SID` (or `/SERVICE`
 //! for service-name-style addresses).

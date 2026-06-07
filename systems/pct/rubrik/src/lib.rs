@@ -1,6 +1,6 @@
 //! # product-rubrik
 //!
-//! Vendor: Rubrik Inc. Product-foundation crate for Rubrik CDM /
+//! Vendor: Rubrik Inc. Product-fdn crate for Rubrik CDM /
 //! Security Cloud. Native auth is bearer API token.
 
 #![forbid(unsafe_code)]

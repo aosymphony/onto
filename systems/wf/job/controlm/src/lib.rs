@@ -1,6 +1,6 @@
 //! # vendor-controlm
 //!
-//! Vendor-foundation crate for **BMC Control-M** — folders, smart
+//! Vendor-fdn crate for **BMC Control-M** — folders, smart
 //! folders, jobs, calendars, static + quantitative resources, hosts,
 //! events, connection profiles, AutoEdit variables, sites, and
 //! application groups via the Control-M/Automation API.

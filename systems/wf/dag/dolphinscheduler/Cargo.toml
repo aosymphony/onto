@@ -2,7 +2,7 @@
 name = "systems-wf-dag-dolphinscheduler"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Apache DolphinScheduler (ASF; major in China, growing EU): product-foundation crate. REST API at <base>/dolphinscheduler covering projects, process-definitions, schedules, task-definitions, worker-groups."
+description  = "AO Platform — Apache DolphinScheduler (ASF; major in China, growing EU): product-fdn crate. REST API at <base>/dolphinscheduler covering projects, process-definitions, schedules, task-definitions, worker-groups."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_wf_dag_dolphinscheduler"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

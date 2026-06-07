@@ -1,6 +1,6 @@
 //! # vendor-stonebranch
 //!
-//! Vendor-foundation crate for **Stonebranch Universal Automation
+//! Vendor-fdn crate for **Stonebranch Universal Automation
 //! Center (UAC)** — covers all UAC object types via the REST API
 //! (`/uc/resources/<type>`).
 

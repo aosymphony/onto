@@ -1,7 +1,7 @@
 //! # product-make
 //!
 //! Vendor: Celonis (Make.com, formerly Integromat). Product-
-//! foundation crate. Native auth is bearer-token based (use
+//! fdn crate. Native auth is bearer-token based (use
 //! `Auth::Bearer`); `team_id` scopes the API to a specific team.
 
 #![forbid(unsafe_code)]

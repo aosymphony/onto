@@ -1,6 +1,6 @@
 //! # product-mysql
 //!
-//! Vendor: Oracle Corporation. Product-foundation crate for
+//! Vendor: Oracle Corporation. Product-fdn crate for
 //! **MySQL** — discovered via the `mysql` / `mysqldump` CLI
 //! tools. Auth lives in the DSN per MySQL convention; CLI
 //! credentials can also come from `~/.my.cnf`.

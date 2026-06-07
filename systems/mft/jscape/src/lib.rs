@@ -1,4 +1,4 @@
-//! # product-jscape — Redwood JSCAPE MFT Server product-foundation.
+//! # product-jscape — Redwood JSCAPE MFT Server product-fdn.
 
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};

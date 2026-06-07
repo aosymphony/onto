@@ -1,7 +1,7 @@
 //! # product-mysql-aurora
 //!
 //! Vendor: AWS (hosting an AWS-engineered MySQL-compatible engine).
-//! Product-foundation crate for **AWS Aurora MySQL** — wire-
+//! Product-fdn crate for **AWS Aurora MySQL** — wire-
 //! compatible with MySQL but storage-decoupled (6-way replicated
 //! Aurora storage layer). Distinct product line from on-prem
 //! [`product-mysql`] and from sibling cloud-hosted MySQL flavours

@@ -1,6 +1,6 @@
 //! # product-aws-mwaa
 //!
-//! Vendor-foundation crate for **Amazon Managed Workflows for Apache
+//! Vendor-fdn crate for **Amazon Managed Workflows for Apache
 //! Airflow (MWAA)** — AWS's managed Airflow service. Same two-layer
 //! pattern as Astro / Cloud Composer:
 //!

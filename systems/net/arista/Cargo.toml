@@ -2,7 +2,7 @@
 name = "systems-net-arista"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Arista Networks — EOS-based datacenter switching (7000/7300/7500/7800 series); CloudVision controller; eAPI (JSON-RPC over HTTPS) + SSH CLI.: product-foundation crate (Config + Auth + Error)."
+description  = "AO Platform — Arista Networks — EOS-based datacenter switching (7000/7300/7500/7800 series); CloudVision controller; eAPI (JSON-RPC over HTTPS) + SSH CLI.: product-fdn crate (Config + Auth + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

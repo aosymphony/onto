@@ -1,7 +1,7 @@
 //! # product-veritas-netbackup
 //!
 //! Vendor: Veritas Technologies / Cohesity (post-2024 acquisition).
-//! Product-foundation crate for Veritas NetBackup — `base_url` is
+//! Product-fdn crate for Veritas NetBackup — `base_url` is
 //! the Master Server URL. Native auth is API key.
 
 #![forbid(unsafe_code)]

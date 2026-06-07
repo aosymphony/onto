@@ -1,6 +1,6 @@
 //! # product-terraform
 //!
-//! Product-foundation crate for **HashiCorp Terraform** / **HCP
+//! Product-fdn crate for **HashiCorp Terraform** / **HCP
 //! Terraform** (formerly Terraform Cloud / Terraform Enterprise).
 //! Discovery operates on the HCP Terraform v2 REST API at
 //! `<base>/api/v2/...` for managed deployments, or the local CLI

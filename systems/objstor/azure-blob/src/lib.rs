@@ -1,6 +1,6 @@
 //! # product-azure-blob
 //!
-//! Vendor: Microsoft. Product-foundation crate for **Azure Blob
+//! Vendor: Microsoft. Product-fdn crate for **Azure Blob
 //! Storage**. The discoverer shells out to `az storage container
 //! list`; SAS tokens are scoped to the storage account (`account`).
 //!

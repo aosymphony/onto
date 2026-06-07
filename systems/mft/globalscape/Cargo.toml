@@ -2,7 +2,7 @@
 name = "systems-mft-globalscape"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Fortra GlobalScape EFT product-foundation crate. REST is at <base>/admin/api/ covering sites / event-rules / users / groups / audit-events."
+description  = "AO Platform — Fortra GlobalScape EFT product-fdn crate. REST is at <base>/admin/api/ covering sites / event-rules / users / groups / audit-events."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_mft_globalscape"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

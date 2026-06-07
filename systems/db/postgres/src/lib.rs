@@ -1,7 +1,7 @@
 //! # product-postgres
 //!
 //! Vendor: PostgreSQL Global Development Group (community).
-//! Product-foundation crate for **PostgreSQL** — discovered via
+//! Product-fdn crate for **PostgreSQL** — discovered via
 //! the `psql` / `pg_dump` CLI tools (not REST). Auth lives in
 //! the DSN per Postgres convention; `executor: ExecutorKind`
 //! says where to run the CLI.

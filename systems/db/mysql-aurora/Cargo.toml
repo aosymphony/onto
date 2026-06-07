@@ -2,7 +2,7 @@
 name = "systems-db-mysql-aurora"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — AWS Aurora MySQL: product-foundation crate (Config + Error)."
+description  = "AO Platform — AWS Aurora MySQL: product-fdn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

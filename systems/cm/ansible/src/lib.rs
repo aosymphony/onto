@@ -1,6 +1,6 @@
 //! # product-ansible
 //!
-//! Product-foundation crate for **Red Hat Ansible Automation Platform**
+//! Product-fdn crate for **Red Hat Ansible Automation Platform**
 //! (formerly Ansible Tower / AWX). Discovery operates against
 //! `<base>/api/v2/...`. Auth is HTTP Basic or Bearer (OAuth2 token).
 

@@ -1,6 +1,6 @@
 //! # product-blue-prism
 //!
-//! Vendor: SS&C Blue Prism. Product-foundation crate for the Blue
+//! Vendor: SS&C Blue Prism. Product-fdn crate for the Blue
 //! Prism RPA platform. Native auth is OAuth2 client-credentials
 //! (use `Auth::OAuth2`).
 

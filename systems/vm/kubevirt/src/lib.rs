@@ -1,7 +1,7 @@
 //! # product-kubevirt
 //!
 //! Vendor: KubeVirt project (Red Hat / community). Product-
-//! foundation crate for **KubeVirt** — VMs running as Kubernetes
+//! fdn crate for **KubeVirt** — VMs running as Kubernetes
 //! custom resources. Discovered via `kubectl`. `kubeconfig` and
 //! `context` follow standard kubectl conventions; both None =
 //! kubectl defaults.

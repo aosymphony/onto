@@ -1,6 +1,6 @@
 //! # product-dolphinscheduler
 //!
-//! Vendor-foundation crate for **Apache DolphinScheduler** — ASF
+//! Vendor-fdn crate for **Apache DolphinScheduler** — ASF
 //! distributed visual workflow scheduler. Major presence in China;
 //! growing in EU data platforms.
 //!

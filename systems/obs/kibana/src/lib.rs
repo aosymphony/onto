@@ -1,6 +1,6 @@
 //! # product-kibana
 //!
-//! Product-foundation crate for **Elastic Kibana** (also targets
+//! Product-fdn crate for **Elastic Kibana** (also targets
 //! OpenSearch Dashboards via shape compatibility). REST is at
 //! `<base>/api/saved_objects/` and ancillary surfaces.
 

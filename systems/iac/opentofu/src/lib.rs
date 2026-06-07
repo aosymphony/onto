@@ -1,6 +1,6 @@
 //! # product-opentofu
 //!
-//! Product-foundation crate for **OpenTofu** — the Linux-Foundation
+//! Product-fdn crate for **OpenTofu** — the Linux-Fdn
 //! fork of Terraform. No vendor-managed control plane; discovery
 //! operates against the local working tree, plus the remote-state
 //! HTTP backend (per the OpenTofu RFC) or any terraform-compatible

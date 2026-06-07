@@ -1,4 +1,4 @@
-//! # product-globalscape — Fortra GlobalScape EFT product-foundation.
+//! # product-globalscape — Fortra GlobalScape EFT product-fdn.
 
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};

@@ -2,7 +2,7 @@
 name = "systems-cache-gcp-memorystore"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — GCP Memorystore (managed Redis / Valkey / Memcached): product-foundation crate (Config + Auth + Engine + Tier + Error)."
+description  = "AO Platform — GCP Memorystore (managed Redis / Valkey / Memcached): product-fdn crate (Config + Auth + Engine + Tier + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

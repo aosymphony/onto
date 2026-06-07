@@ -1,6 +1,6 @@
 //! # product-ceph
 //!
-//! Vendor: Ceph Foundation / Red Hat / IBM. Product-foundation
+//! Vendor: Ceph Fdn / Red Hat / IBM. Product-fdn
 //! crate covering the Ceph distributed storage product across all
 //! three access subsystems:
 //!

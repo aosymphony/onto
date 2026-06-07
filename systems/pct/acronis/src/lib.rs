@@ -1,6 +1,6 @@
 //! # product-acronis
 //!
-//! Vendor: Acronis. Product-foundation crate for Acronis Cyber
+//! Vendor: Acronis. Product-fdn crate for Acronis Cyber
 //! Protect Cloud — multi-tenant cloud backup. Native auth is
 //! OAuth2 client-credentials (use `Auth::OAuth2`).
 

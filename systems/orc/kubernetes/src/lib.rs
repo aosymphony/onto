@@ -1,6 +1,6 @@
 //! # product-kubernetes
 //!
-//! Vendor: CNCF / Linux Foundation. Product-foundation crate for
+//! Vendor: CNCF / Linux Fdn. Product-fdn crate for
 //! **Kubernetes** — discovered via `kubectl`. `kubeconfig` and
 //! `context` follow standard kubectl conventions; both `None` =
 //! kubectl defaults (KUBECONFIG env, then `~/.kube/config`,

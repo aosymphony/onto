@@ -1,6 +1,6 @@
 //! # vendor-autosys
 //!
-//! Vendor-foundation crate for **CA / Broadcom AutoSys Workload
+//! Vendor-fdn crate for **CA / Broadcom AutoSys Workload
 //! Automation (AWA)** — JIL-based job-scheduling platform with a
 //! Workload Automation Edge REST API.
 

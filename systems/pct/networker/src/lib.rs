@@ -1,6 +1,6 @@
 //! # product-networker
 //!
-//! Vendor: Dell Technologies (formerly EMC). Product-foundation
+//! Vendor: Dell Technologies (formerly EMC). Product-fdn
 //! crate for Dell EMC NetWorker — `base_url` is the NetWorker
 //! Management Console (NMC) URL. Native auth is Basic.
 

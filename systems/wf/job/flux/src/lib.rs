@@ -1,6 +1,6 @@
 //! # vendor-flux
 //!
-//! Vendor-foundation crate for **Flux Scheduler** (Flux Corporation) —
+//! Vendor-fdn crate for **Flux Scheduler** (Flux Corporation) —
 //! Java-based file-transfer and workflow scheduler. REST API at
 //! `/flux/rest/v1/*`.
 

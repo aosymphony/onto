@@ -1,6 +1,6 @@
 //! # product-github-actions
 //!
-//! Vendor-foundation crate for **GitHub Actions** — GitHub's native
+//! Vendor-fdn crate for **GitHub Actions** — GitHub's native
 //! CI/CD orchestrator. Workflows are YAML files under
 //! `.github/workflows/` in a repo; runs are triggered by repo events
 //! (push, PR, schedule, manual dispatch, repository_dispatch, etc.).

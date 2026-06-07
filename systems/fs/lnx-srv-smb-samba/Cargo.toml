@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-srv-smb-samba"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Samba `smbd` userspace SMB server (the dominant Linux / BSD / macOS SMB implementation): product-foundation crate (Config + Error). Sister to product-lnx-srv-smb-ksmbd (kernel-mode) + product-lnx-clt-smb."
+description  = "AO Platform — Samba `smbd` userspace SMB server (the dominant Linux / BSD / macOS SMB implementation): product-fdn crate (Config + Error). Sister to product-lnx-srv-smb-ksmbd (kernel-mode) + product-lnx-clt-smb."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

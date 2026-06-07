@@ -2,7 +2,7 @@
 name = "systems-fs-ddn-srv-lustre"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — DDN EXAScaler cluster server side (DDN's commercial Lustre server stack + Insight / DASH telemetry overlay): product-foundation crate (Config + Error). Sister to product-ddn-clt-lustre."
+description  = "AO Platform — DDN EXAScaler cluster server side (DDN's commercial Lustre server stack + Insight / DASH telemetry overlay): product-fdn crate (Config + Error). Sister to product-ddn-clt-lustre."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

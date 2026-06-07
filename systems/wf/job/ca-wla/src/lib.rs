@@ -1,6 +1,6 @@
 //! # vendor-ca-wla
 //!
-//! Vendor-foundation crate for **Broadcom / CA Workload Automation
+//! Vendor-fdn crate for **Broadcom / CA Workload Automation
 //! (CA WLA)** — the non-AutoSys Broadcom WLA family covering CA ESP
 //! Workload Automation, CA Jobtrac, dSeries, Workload Automation
 //! Edge, and CA Workload Control Center. REST API at

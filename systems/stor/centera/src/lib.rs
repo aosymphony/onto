@@ -1,6 +1,6 @@
 //! # product-centera
 //!
-//! Vendor: Dell EMC. Product-foundation crate for **Centera CAS**
+//! Vendor: Dell EMC. Product-fdn crate for **Centera CAS**
 //! (Content-Addressed Storage). Discovery uses the CentraStar CLI
 //! plus the CAS SDK (java -jar caspoolinfo.jar). Connection profile
 //! follows the standard host/port/user/password shape; vendor-

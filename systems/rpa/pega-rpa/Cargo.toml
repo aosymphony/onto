@@ -2,7 +2,7 @@
 name = "systems-rpa-pega-rpa"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Pegasystems Pega Robotic Automation (RPA component of Pega Platform, formerly OpenSpan): product-foundation crate (Config, ObjectType, Auth alias, Error). Distinct from `bpms/pega` (Pega's BPM/case-management surface)."
+description  = "AO Platform — Pegasystems Pega Robotic Automation (RPA component of Pega Platform, formerly OpenSpan): product-fdn crate (Config, ObjectType, Auth alias, Error). Distinct from `bpms/pega` (Pega's BPM/case-management surface)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_rpa_pega_rpa"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

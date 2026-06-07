@@ -1,6 +1,6 @@
 //! # product-pulsar
 //!
-//! Vendor: Apache Software Foundation. Originated at
+//! Vendor: Apache Software Fdn. Originated at
 //! Yahoo, donated to ASF in 2016. Commercial steward /
 //! managed-service: **StreamNative**. Multi-tenant
 //! pub/sub + streaming with a separation between brokers

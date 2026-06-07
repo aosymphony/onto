@@ -1,7 +1,7 @@
 //! # product-greenplum
 //!
 //! Vendor: Broadcom (originally Pivotal, then VMware Tanzu).
-//! Product-foundation crate for **Greenplum** — MPP analytics
+//! Product-fdn crate for **Greenplum** — MPP analytics
 //! database derived from Postgres. Distinct product from
 //! [`product-postgres`] because backup is `gpbackup` (parallel
 //! per-segment), not `pg_dump`; segment topology and parallelism

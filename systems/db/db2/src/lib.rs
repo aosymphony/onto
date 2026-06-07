@@ -1,6 +1,6 @@
 //! # product-db2
 //!
-//! Vendor: IBM. Product-foundation crate for **IBM Db2** —
+//! Vendor: IBM. Product-fdn crate for **IBM Db2** —
 //! discovered via the `db2` Command Line Processor (CLP).
 
 #![forbid(unsafe_code)]

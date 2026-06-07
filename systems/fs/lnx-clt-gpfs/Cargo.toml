@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-clt-gpfs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — IBM Storage Scale (GPFS) client (mmfs kernel module + mmfsd daemon, NSD-protocol client of an existing cluster): product-foundation crate (Config + Error). Sister to product-lnx-srv-gpfs."
+description  = "AO Platform — IBM Storage Scale (GPFS) client (mmfs kernel module + mmfsd daemon, NSD-protocol client of an existing cluster): product-fdn crate (Config + Error). Sister to product-lnx-srv-gpfs."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

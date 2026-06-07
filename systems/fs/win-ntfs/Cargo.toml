@@ -2,7 +2,7 @@
 name = "systems-fs-win-ntfs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — NTFS (NT File System, primary Windows FS): product-foundation crate (Config + Error)."
+description  = "AO Platform — NTFS (NT File System, primary Windows FS): product-fdn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }

@@ -1,8 +1,8 @@
 # Standalone workspace for ao-sys — the per-external-product vocabulary
 # catalog (Config/Auth/Error per vendor across bpms/cm/db/fs/wf/vm/stor/...).
 # Split out of ao-base: it was 86% of that repo and is a distinct concern
-# from `foundation` (vendor-independent canonical types). Edges down into
-# ao-base/foundation only; consumed by ao-dsc / ao-emt / ao-etr.
+# from `fdn` (vendor-independent canonical types). Edges down into
+# ao-base/fdn only; consumed by ao-dsc / ao-emt / ao-etr.
 [workspace]
 resolver = "2"
 members = [

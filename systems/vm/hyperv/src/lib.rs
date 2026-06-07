@@ -1,6 +1,6 @@
 //! # product-hyperv
 //!
-//! Vendor: Microsoft. Product-foundation crate for **Hyper-V** —
+//! Vendor: Microsoft. Product-fdn crate for **Hyper-V** —
 //! discovered via PowerShell (`pwsh` / `Get-VM`). `executor` says
 //! whether to run the PowerShell locally, via PSRemoting (set
 //! `executor` to `Ssh` or `Custom { kind_id: "winrm", … }`), or

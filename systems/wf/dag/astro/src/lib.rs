@@ -1,6 +1,6 @@
 //! # product-astro
 //!
-//! Vendor-foundation crate for **Astronomer Astro** — Astronomer's
+//! Vendor-fdn crate for **Astronomer Astro** — Astronomer's
 //! enterprise-grade managed Airflow service. Discovery is two-layer:
 //!
 //! 1. **Astro control plane** (`api.astronomer.io`) — enumerates

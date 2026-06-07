@@ -1,6 +1,6 @@
 //! # vendor-tidal
 //!
-//! Vendor-foundation crate for **Tidal Enterprise Scheduler**
+//! Vendor-fdn crate for **Tidal Enterprise Scheduler**
 //! (Redwood / HelpSystems / Fortra) — Java-based scheduler. REST
 //! API at `/api/services/v1/*`.
 

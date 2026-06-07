@@ -2,7 +2,7 @@
 name = "systems-cloud-ibm-cloud"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — IBM Cloud account — IBM's public cloud (formerly SoftLayer + IBM Bluemix); IaaS + PaaS + Watson AI services.: product-foundation crate (Config + Auth + Error)."
+description  = "AO Platform — IBM Cloud account — IBM's public cloud (formerly SoftLayer + IBM Bluemix); IaaS + PaaS + Watson AI services.: product-fdn crate (Config + Auth + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

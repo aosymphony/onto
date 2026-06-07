@@ -1,6 +1,6 @@
 //! # product-power-automate
 //!
-//! Vendor: Microsoft. Product-foundation crate for Power Automate
+//! Vendor: Microsoft. Product-fdn crate for Power Automate
 //! (cloud + desktop). Native auth is Azure AD OAuth2 client-
 //! credentials (use `Auth::OAuth2`); `tenant_id` is the Azure AD
 //! tenant for the token endpoint.

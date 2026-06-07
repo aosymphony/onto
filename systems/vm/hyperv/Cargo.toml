@@ -2,7 +2,7 @@
 name = "systems-vm-hyperv"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Microsoft Hyper-V: product-foundation crate (Config, Error). Shell-based via PowerShell."
+description  = "AO Platform — Microsoft Hyper-V: product-fdn crate (Config, Error). Shell-based via PowerShell."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_vm_hyperv"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-foundation.git", tag = "v0.2.3" }
+fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

@@ -1,6 +1,6 @@
 //! # product-gcp-cloud-composer
 //!
-//! Vendor-foundation crate for **Google Cloud Composer** — GCP's
+//! Vendor-fdn crate for **Google Cloud Composer** — GCP's
 //! managed Apache Airflow service. Same two-layer pattern as Astro:
 //!
 //! 1. **Composer control plane** at

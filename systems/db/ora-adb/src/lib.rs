@@ -1,6 +1,6 @@
 //! # product-ora-adb
 //!
-//! Vendor: Oracle. Product-foundation crate for **Oracle
+//! Vendor: Oracle. Product-fdn crate for **Oracle
 //! Autonomous Database** — the fully-managed cloud DBaaS
 //! offering on Oracle Cloud Infrastructure. Distinct product
 //! line from on-prem [`product-oracle`] and from the Oracle
