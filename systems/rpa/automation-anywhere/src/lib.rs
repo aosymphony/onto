@@ -1,6 +1,6 @@
 //! # product-automation-anywhere
 //!
-//! Vendor: Automation Anywhere Inc. Product-fdn crate for
+//! Vendor: Automation Anywhere Inc. Product-fndn crate for
 //! Automation Anywhere Control Room (A360). Native auth is the
 //! v2 username + API-key combination — packaged here as
 //! `Auth::Basic { user, password = api_key }`.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

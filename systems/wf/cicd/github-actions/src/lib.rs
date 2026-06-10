@@ -1,6 +1,6 @@
 //! # product-github-actions
 //!
-//! Vendor-fdn crate for **GitHub Actions** — GitHub's native
+//! Vendor-fndn crate for **GitHub Actions** — GitHub's native
 //! CI/CD orchestrator. Workflows are YAML files under
 //! `.github/workflows/` in a repo; runs are triggered by repo events
 //! (push, PR, schedule, manual dispatch, repository_dispatch, etc.).
@@ -27,7 +27,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

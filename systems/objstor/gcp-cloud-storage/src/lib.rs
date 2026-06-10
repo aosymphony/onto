@@ -1,6 +1,6 @@
 //! # product-gcp-cloud-storage
 //!
-//! Vendor: Google. Product-fdn crate for **Google Cloud
+//! Vendor: Google. Product-fndn crate for **Google Cloud
 //! Storage (GCS)**. The discoverer shells out to `gcloud storage
 //! buckets list`; auth comes from the active gcloud profile or
 //! `GOOGLE_APPLICATION_CREDENTIALS`.

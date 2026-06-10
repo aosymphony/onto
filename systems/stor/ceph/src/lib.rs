@@ -1,15 +1,15 @@
 //! # product-ceph
 //!
-//! Vendor: Ceph Fdn / Red Hat / IBM. Product-fdn
+//! Vendor: Ceph Fndn / Red Hat / IBM. Product-fndn
 //! crate covering the Ceph distributed storage product across all
 //! three access subsystems:
 //!
 //! | Subsystem | Discoverer crate                   | Purpose                  |
 //! |-----------|------------------------------------|--------------------------|
-//! | Cluster   | `dsc-intn-fs-ceph-cluster`    | Topology, mons, OSDs     |
-//! | RADOS     | `dsc-intn-fs-ceph-rados`      | Object pools             |
-//! | RBD       | `dsc-intn-fs-ceph-rbd`        | Block-device images      |
-//! | RGW       | `dsc-intn-fs-ceph-rgw`        | S3-compatible gateway    |
+//! | Cluster   | `disc-intn-fs-ceph-cluster`    | Topology, mons, OSDs     |
+//! | RADOS     | `disc-intn-fs-ceph-rados`      | Object pools             |
+//! | RBD       | `disc-intn-fs-ceph-rbd`        | Block-device images      |
+//! | RGW       | `disc-intn-fs-ceph-rgw`        | S3-compatible gateway    |
 //!
 //! All four sub-discoverers share [`AccessPattern`] and [`Config`];
 //! cluster topology types ([`Topology`], [`MonMap`], [`OsdMap`],
@@ -188,14 +188,14 @@ mod tests {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::Block,
-    fdn_asset::StorAttribute::File,
-    fdn_asset::StorAttribute::Object,
-    fdn_asset::StorAttribute::Multiprotocol,
-    fdn_asset::StorAttribute::Distributed,
-    fdn_asset::StorAttribute::SoftwareDefined,
-    fdn_asset::StorAttribute::Enterprise,
-    fdn_asset::StorAttribute::Hpc,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::Block,
+    fndn_asset::StorAttribute::File,
+    fndn_asset::StorAttribute::Object,
+    fndn_asset::StorAttribute::Multiprotocol,
+    fndn_asset::StorAttribute::Distributed,
+    fndn_asset::StorAttribute::SoftwareDefined,
+    fndn_asset::StorAttribute::Enterprise,
+    fndn_asset::StorAttribute::Hpc,
 ];

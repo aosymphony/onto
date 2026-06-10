@@ -1,6 +1,6 @@
 //! # vendor-activebatch
 //!
-//! Vendor-fdn crate for **HelpSystems / Fortra ActiveBatch** —
+//! Vendor-fndn crate for **HelpSystems / Fortra ActiveBatch** —
 //! a Windows-centric workload automation platform. REST API at
 //! `/api/v1/*`.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

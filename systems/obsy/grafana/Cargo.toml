@@ -1,0 +1,17 @@
+[package]
+name = "systems-obsy-grafana"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Grafana Labs Grafana product-fndn crate. REST surface is <base>/api/ covering organisations / folders / dashboards / datasources / alert-rules / contact-points / teams / annotations."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_obsy_grafana"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

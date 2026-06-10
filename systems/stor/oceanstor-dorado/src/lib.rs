@@ -1,6 +1,6 @@
 //! # product-oceanstor-dorado
 //!
-//! Vendor: Huawei. Product-fdn crate for **OceanStor
+//! Vendor: Huawei. Product-fndn crate for **OceanStor
 //! Dorado** — all-flash enterprise SAN / NAS appliance line
 //! (Dorado V6, Dorado 18000 / 8000 / 6000 / 5000 / 3000). Sister
 //! product line to the distributed [`product-oceanstor-pacific`];
@@ -67,10 +67,10 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::Block,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Enterprise,
-    fdn_asset::StorAttribute::AllFlash,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::Block,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Enterprise,
+    fndn_asset::StorAttribute::AllFlash,
 ];

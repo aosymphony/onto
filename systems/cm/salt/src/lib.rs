@@ -1,6 +1,6 @@
 //! # product-salt
 //!
-//! Product-fdn crate for **VMware/Broadcom SaltStack**.
+//! Product-fndn crate for **VMware/Broadcom SaltStack**.
 //! Discovery operates against the `salt-api` REST surface at
 //! `<base>/`, `/login`, `/run`, `/jobs` (cherrypy or `rest_cherrypy`
 //! module).
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

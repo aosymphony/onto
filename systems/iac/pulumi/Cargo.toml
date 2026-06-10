@@ -2,7 +2,7 @@
 name = "systems-iac-pulumi"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Pulumi product-fdn crate (Config, ObjectType, Auth alias, Error). REST surface is the Pulumi Cloud API at api.pulumi.com (or a self-hosted Pulumi Enterprise host) covering organizations / projects / stacks / resources / schedules / webhooks / policies."
+description  = "AO Platform — Pulumi product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface is the Pulumi Cloud API at api.pulumi.com (or a self-hosted Pulumi Enterprise host) covering organizations / projects / stacks / resources / schedules / webhooks / policies."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_iac_pulumi"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

@@ -1,6 +1,6 @@
 //! # vendor-ca-wla
 //!
-//! Vendor-fdn crate for **Broadcom / CA Workload Automation
+//! Vendor-fndn crate for **Broadcom / CA Workload Automation
 //! (CA WLA)** — the non-AutoSys Broadcom WLA family covering CA ESP
 //! Workload Automation, CA Jobtrac, dSeries, Workload Automation
 //! Edge, and CA Workload Control Center. REST API at
@@ -13,10 +13,10 @@
 //! * [`ObjectType`] — the closed taxonomy of CA WLA object kinds
 //!   the discoverer can enumerate.
 //! * [`Auth`] — re-export of the canonical
-//!   [`fdn_asset::HttpServiceAuth`]; CA WLA natively uses Basic + Bearer
+//!   [`fndn_asset::HttpServiceAuth`]; CA WLA natively uses Basic + Bearer
 //!   but operators are free to plug in any canonical variant.
 //! * [`Error`] — vendor-scoped error type, convertible into
-//!   [`fdn_asset::CredentialKind`]-agnostic generic discovery errors at
+//!   [`fndn_asset::CredentialKind`]-agnostic generic discovery errors at
 //!   the discoverer boundary.
 //!
 //! ## Why a dedicated vendor crate
@@ -46,7 +46,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -2,7 +2,7 @@
 name = "systems-saas-jira"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Atlassian Jira (Cloud / Data Center / Server) — projects / issues / sprints / boards via REST API: product-fdn crate (Config, Auth, Edition, Error)."
+description  = "AO Platform — Atlassian Jira (Cloud / Data Center / Server) — projects / issues / sprints / boards via REST API: product-fndn crate (Config, Auth, Edition, Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_saas_jira"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

@@ -2,7 +2,7 @@
 name = "systems-db-ora-exa"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Oracle Exadata (engineered system): product-fdn crate (Config + Error)."
+description  = "AO Platform — Oracle Exadata (engineered system): product-fndn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

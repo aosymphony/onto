@@ -1,6 +1,6 @@
 //! # product-gcp-cloud-composer
 //!
-//! Vendor-fdn crate for **Google Cloud Composer** — GCP's
+//! Vendor-fndn crate for **Google Cloud Composer** — GCP's
 //! managed Apache Airflow service. Same two-layer pattern as Astro:
 //!
 //! 1. **Composer control plane** at
@@ -8,7 +8,7 @@
 //!    — enumerates environments + their config.
 //! 2. **Per-environment Airflow REST** — each environment exposes a
 //!    standard Airflow webserver URL (`airflowUri` field). Delegate
-//!    to `dsc-lib-systems-wf-dag-airflow`.
+//!    to `disc-lib-systems-wf-dag-airflow`.
 //!
 //! Auth: GCP OAuth2 with a service-account access token —
 //! `HttpServiceAuth::OAuth2 { access_token, … }`.
@@ -18,7 +18,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

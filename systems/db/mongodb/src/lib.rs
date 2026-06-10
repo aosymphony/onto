@@ -1,6 +1,6 @@
 //! # product-mongodb
 //!
-//! Vendor: MongoDB Inc. Product-fdn crate for **MongoDB** —
+//! Vendor: MongoDB Inc. Product-fndn crate for **MongoDB** —
 //! discovered via `mongosh` / `mongodump`. Connection URI is the
 //! MongoDB-native form (`mongodb://...` or `mongodb+srv://...`).
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

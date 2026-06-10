@@ -1,6 +1,6 @@
 //! # product-cloudformation
 //!
-//! Product-fdn crate for **AWS CloudFormation**. Discovery
+//! Product-fndn crate for **AWS CloudFormation**. Discovery
 //! operates against the regional CloudFormation API endpoints
 //! (`cloudformation.<region>.amazonaws.com`).
 //!
@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

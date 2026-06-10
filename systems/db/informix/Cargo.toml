@@ -2,7 +2,7 @@
 name = "systems-db-informix"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — IBM Informix: product-fdn crate (Config + Error)."
+description  = "AO Platform — IBM Informix: product-fndn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

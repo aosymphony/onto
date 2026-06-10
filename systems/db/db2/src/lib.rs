@@ -1,6 +1,6 @@
 //! # product-db2
 //!
-//! Vendor: IBM. Product-fdn crate for **IBM Db2** —
+//! Vendor: IBM. Product-fndn crate for **IBM Db2** —
 //! discovered via the `db2` Command Line Processor (CLP).
 
 #![forbid(unsafe_code)]
@@ -8,7 +8,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

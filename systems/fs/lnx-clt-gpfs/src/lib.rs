@@ -39,19 +39,19 @@ pub struct Config {
     pub remote_cluster: bool,
 }
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Client,
-    fdn_asset::FsAttribute::Distributed,
-    fdn_asset::FsAttribute::Posix,
-    fdn_asset::FsAttribute::PosixAcls,
-    fdn_asset::FsAttribute::NtAcls,
-    fdn_asset::FsAttribute::Xattrs,
-    fdn_asset::FsAttribute::Quotas,
-    fdn_asset::FsAttribute::Hpc,
-    fdn_asset::FsAttribute::Ai,
-    fdn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Client,
+    fndn_asset::FsAttribute::Distributed,
+    fndn_asset::FsAttribute::Posix,
+    fndn_asset::FsAttribute::PosixAcls,
+    fndn_asset::FsAttribute::NtAcls,
+    fndn_asset::FsAttribute::Xattrs,
+    fndn_asset::FsAttribute::Quotas,
+    fndn_asset::FsAttribute::Hpc,
+    fndn_asset::FsAttribute::Ai,
+    fndn_asset::FsAttribute::Lnx,
     // GPFS / Storage Scale ships a Windows client (mmwinclient).
-    fdn_asset::FsAttribute::Win,
+    fndn_asset::FsAttribute::Win,
 ];
 
 #[derive(Debug, Error)]

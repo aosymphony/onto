@@ -45,18 +45,18 @@ pub struct Config {
     pub buckets: Vec<String>,
 }
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Server,
-    fdn_asset::FsAttribute::Distributed,
-    fdn_asset::FsAttribute::NonPosix,
-    fdn_asset::FsAttribute::Snapshot,
-    fdn_asset::FsAttribute::Replication,
-    fdn_asset::FsAttribute::Compression,
-    fdn_asset::FsAttribute::Deduplication,
-    fdn_asset::FsAttribute::Quotas,
-    fdn_asset::FsAttribute::Ai,
-    fdn_asset::FsAttribute::Enterprise,
-    fdn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Server,
+    fndn_asset::FsAttribute::Distributed,
+    fndn_asset::FsAttribute::NonPosix,
+    fndn_asset::FsAttribute::Snapshot,
+    fndn_asset::FsAttribute::Replication,
+    fndn_asset::FsAttribute::Compression,
+    fndn_asset::FsAttribute::Deduplication,
+    fndn_asset::FsAttribute::Quotas,
+    fndn_asset::FsAttribute::Ai,
+    fndn_asset::FsAttribute::Enterprise,
+    fndn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

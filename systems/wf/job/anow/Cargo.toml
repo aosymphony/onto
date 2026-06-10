@@ -2,7 +2,7 @@
 name = "systems-wf-job-anow"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Beta Systems ANOW! workload-automation: product-fdn crate (Config, ObjectType, Auth alias, Error). RPC-style REST surface on top of SmartGWT RestDataSource, served from /automatenow/api/."
+description  = "AO Platform — Beta Systems ANOW! workload-automation: product-fndn crate (Config, ObjectType, Auth alias, Error). RPC-style REST surface on top of SmartGWT RestDataSource, served from /automatenow/api/."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_wf_job_anow"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

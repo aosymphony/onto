@@ -2,7 +2,7 @@
 name = "systems-objstor-srv-hcp-cloud"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — HCP for Cloud Scale (multi-cloud HCP variant — S3-compatible endpoints in AWS / Azure / on-prem, designed for cloud-native + hybrid object workloads): product-fdn crate (Config + Error). Sister to product-hcp-{appliance,vm,ucp}."
+description  = "AO Platform — HCP for Cloud Scale (multi-cloud HCP variant — S3-compatible endpoints in AWS / Azure / on-prem, designed for cloud-native + hybrid object workloads): product-fndn crate (Config + Error). Sister to product-hcp-{appliance,vm,ucp}."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

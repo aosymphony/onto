@@ -1,6 +1,6 @@
 //! # product-ora-oda
 //!
-//! Vendor: Oracle. Product-fdn crate for **Oracle
+//! Vendor: Oracle. Product-fndn crate for **Oracle
 //! Database Appliance (ODA)** — entry-level engineered system
 //! with Oracle Database pre-installed and managed via the
 //! `odacli` CLI. Distinct product line from on-prem

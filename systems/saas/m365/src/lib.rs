@@ -1,6 +1,6 @@
 //! # product-m365
 //!
-//! Vendor: Microsoft. Product-fdn crate for Microsoft 365 —
+//! Vendor: Microsoft. Product-fndn crate for Microsoft 365 —
 //! the SaaS workloads (Exchange Online, OneDrive, SharePoint, Teams)
 //! accessed via the Microsoft Graph API. Native auth is Azure AD
 //! application (OAuth2 client-credentials with `tenant_id` for the
@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 /// Microsoft 365 connection / Graph-API config.
 #[derive(Debug, Clone, Serialize, Deserialize)]

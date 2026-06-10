@@ -1,6 +1,6 @@
 //! # product-uipath
 //!
-//! Vendor: UiPath Inc. Product-fdn crate for UiPath
+//! Vendor: UiPath Inc. Product-fndn crate for UiPath
 //! Orchestrator (cloud + on-prem) — RPA management plane. Native
 //! auth is OAuth2 client-credentials (use `Auth::OAuth2`);
 //! `tenant_name` selects the orchestrator tenant.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

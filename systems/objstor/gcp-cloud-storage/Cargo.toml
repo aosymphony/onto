@@ -2,7 +2,7 @@
 name = "systems-objstor-gcp-cloud-storage"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Google Cloud Storage (GCS): product-fdn crate (Config, Bucket, Result)."
+description  = "AO Platform — Google Cloud Storage (GCS): product-fndn crate (Config, Bucket, Result)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

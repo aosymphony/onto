@@ -1,7 +1,7 @@
 //! # product-postgres
 //!
 //! Vendor: PostgreSQL Global Development Group (community).
-//! Product-fdn crate for **PostgreSQL** — discovered via
+//! Product-fndn crate for **PostgreSQL** — discovered via
 //! the `psql` / `pg_dump` CLI tools (not REST). Auth lives in
 //! the DSN per Postgres convention; `executor: ExecutorKind`
 //! says where to run the CLI.
@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

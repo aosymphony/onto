@@ -1,11 +1,11 @@
 //! # vendor-iwa
 //!
-//! Vendor-fdn crate for **IBM Workload Automation (IWA)** —
+//! Vendor-fndn crate for **IBM Workload Automation (IWA)** —
 //! formerly Tivoli Workload Scheduler (TWS). REST API V2 (IWA 10.2+)
 //! served by the Master Domain Manager (MDM) on HTTPS port 31116.
 //!
 //! Note: response-model structs (JobStreamSummary, PlanSummary, etc.)
-//! remain in the discoverer crate — this fdn crate only
+//! remain in the discoverer crate — this fndn crate only
 //! ships the configuration / auth / error vocabulary.
 
 #![forbid(unsafe_code)]
@@ -13,7 +13,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 /// IWA connection parameters.
 #[derive(Debug, Clone, Serialize, Deserialize)]

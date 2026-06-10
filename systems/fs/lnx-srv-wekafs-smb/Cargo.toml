@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-srv-wekafs-smb"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — WekaFS SMB-protocol gateway (SMB-server view of the same WekaFS namespace exposed via NFS / S3 / native WEKA client): product-fdn crate (Config + Error). Sister to product-lnx-srv-wekafs-{nfs,s3} + product-lnx-srv-wekafs (cluster-side native)."
+description  = "AO Platform — WekaFS SMB-protocol gateway (SMB-server view of the same WekaFS namespace exposed via NFS / S3 / native WEKA client): product-fndn crate (Config + Error). Sister to product-lnx-srv-wekafs-{nfs,s3} + product-lnx-srv-wekafs (cluster-side native)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

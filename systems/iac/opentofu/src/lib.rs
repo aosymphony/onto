@@ -1,6 +1,6 @@
 //! # product-opentofu
 //!
-//! Product-fdn crate for **OpenTofu** — the Linux-Fdn
+//! Product-fndn crate for **OpenTofu** — the Linux-Fndn
 //! fork of Terraform. No vendor-managed control plane; discovery
 //! operates against the local working tree, plus the remote-state
 //! HTTP backend (per the OpenTofu RFC) or any terraform-compatible
@@ -15,7 +15,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

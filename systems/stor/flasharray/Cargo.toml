@@ -2,7 +2,7 @@
 name = "systems-stor-flasharray"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Pure Storage FlashArray (block): product-fdn crate (Config, Error)."
+description  = "AO Platform — Pure Storage FlashArray (block): product-fndn crate (Config, Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_stor_flasharray"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

@@ -1,6 +1,6 @@
 //! # product-azure-data-factory
 //!
-//! Vendor-fdn crate for **Microsoft Azure Data Factory (ADF)** —
+//! Vendor-fndn crate for **Microsoft Azure Data Factory (ADF)** —
 //! hybrid ETL + orchestration platform. Big footprint in DACH
 //! enterprises (often the de-facto orchestrator alongside Synapse).
 //!
@@ -15,7 +15,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

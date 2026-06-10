@@ -1,7 +1,7 @@
 //! # product-informix
 //!
 //! Vendor: IBM (originally Informix Software, acquired 2001).
-//! Product-fdn crate for **IBM Informix** — distinct from
+//! Product-fndn crate for **IBM Informix** — distinct from
 //! IBM Db2 (separate engine, separate tooling). Wire interface
 //! is the Informix protocol via `dbaccess`/`onbar`.
 //!

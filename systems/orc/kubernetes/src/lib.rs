@@ -1,6 +1,6 @@
 //! # product-kubernetes
 //!
-//! Vendor: CNCF / Linux Fdn. Product-fdn crate for
+//! Vendor: CNCF / Linux Fndn. Product-fndn crate for
 //! **Kubernetes** — discovered via `kubectl`. `kubeconfig` and
 //! `context` follow standard kubectl conventions; both `None` =
 //! kubectl defaults (KUBECONFIG env, then `~/.kube/config`,
@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 /// Default list of resource kinds enumerated when the caller
 /// doesn't supply one. Backup-relevant only — excludes Secrets

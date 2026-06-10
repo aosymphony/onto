@@ -1,0 +1,17 @@
+[package]
+name = "systems-obsy-datadog"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Datadog product-fndn crate. REST is at https://api.<site>/api/ (datadoghq.com / eu / us3 / us5 / gov) covering dashboards / monitors / SLOs / notebooks / synthetics / events / metrics."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_obsy_datadog"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

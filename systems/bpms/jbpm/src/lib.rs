@@ -1,6 +1,6 @@
 //! # product-jbpm
 //!
-//! Vendor: Red Hat. Product-fdn crate for jBPM — open-source
+//! Vendor: Red Hat. Product-fndn crate for jBPM — open-source
 //! BPM platform served via the KIE Server REST API at
 //! `/kie-server/services/rest/server/*`. `base_url` is the KIE
 //! Server URL.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

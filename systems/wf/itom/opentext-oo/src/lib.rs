@@ -1,6 +1,6 @@
 //! # vendor-opentext-oo
 //!
-//! Vendor-fdn crate for **OpenText Operations Orchestration
+//! Vendor-fndn crate for **OpenText Operations Orchestration
 //! (OO)** — workflow / runbook automation product (formerly HP OO →
 //! Micro Focus OO → OpenText OO). Flows are authored in Studio,
 //! published to a Central server, and executed by RAS workers.
@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

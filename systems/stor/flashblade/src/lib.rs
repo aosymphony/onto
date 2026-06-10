@@ -1,6 +1,6 @@
 //! # product-flashblade
 //!
-//! Vendor: Pure Storage Inc. Product-fdn crate for
+//! Vendor: Pure Storage Inc. Product-fndn crate for
 //! **FlashBlade** (file via NFS / SMB + object via S3). Sister to
 //! [`product-flasharray`] (block).
 //!
@@ -38,13 +38,13 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::File,
-    fdn_asset::StorAttribute::Object,
-    fdn_asset::StorAttribute::Multiprotocol,
-    fdn_asset::StorAttribute::Distributed,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Enterprise,
-    fdn_asset::StorAttribute::AllFlash,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::File,
+    fndn_asset::StorAttribute::Object,
+    fndn_asset::StorAttribute::Multiprotocol,
+    fndn_asset::StorAttribute::Distributed,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Enterprise,
+    fndn_asset::StorAttribute::AllFlash,
 ];

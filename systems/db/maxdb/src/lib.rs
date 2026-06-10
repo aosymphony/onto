@@ -1,6 +1,6 @@
 //! # product-maxdb
 //!
-//! Vendor: SAP. Product-fdn crate for **SAP MaxDB** —
+//! Vendor: SAP. Product-fndn crate for **SAP MaxDB** —
 //! distinct from SAP HANA (different engine, different tooling).
 //! Origin: SAP DB → MySQL MaxDB (briefly during the MySQL AB
 //! period) → back to SAP. Still used for SAP Content Server and

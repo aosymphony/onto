@@ -1,7 +1,7 @@
 //! # product-make
 //!
 //! Vendor: Celonis (Make.com, formerly Integromat). Product-
-//! fdn crate. Native auth is bearer-token based (use
+//! fndn crate. Native auth is bearer-token based (use
 //! `Auth::Bearer`); `team_id` scopes the API to a specific team.
 
 #![forbid(unsafe_code)]
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-mssql
 //!
-//! Vendor: Microsoft. Product-fdn crate for **Microsoft
+//! Vendor: Microsoft. Product-fndn crate for **Microsoft
 //! SQL Server** — discovered via `sqlcmd` / `bcp`.
 
 #![forbid(unsafe_code)]
@@ -8,7 +8,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

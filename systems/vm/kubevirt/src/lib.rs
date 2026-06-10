@@ -1,7 +1,7 @@
 //! # product-kubevirt
 //!
 //! Vendor: KubeVirt project (Red Hat / community). Product-
-//! fdn crate for **KubeVirt** — VMs running as Kubernetes
+//! fndn crate for **KubeVirt** — VMs running as Kubernetes
 //! custom resources. Discovered via `kubectl`. `kubeconfig` and
 //! `context` follow standard kubectl conventions; both None =
 //! kubectl defaults.
@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Config {

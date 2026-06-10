@@ -2,7 +2,7 @@
 name = "systems-rpa-nice-apa"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — NICE Advanced Process Automation (APA) / NICE Automation Studio + NEVA (NICE Employee Virtual Attendant): product-fdn crate (Config, ObjectType, Auth alias, Error)."
+description  = "AO Platform — NICE Advanced Process Automation (APA) / NICE Automation Studio + NEVA (NICE Employee Virtual Attendant): product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_rpa_nice_apa"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

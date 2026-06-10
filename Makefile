@@ -1,4 +1,4 @@
-# ao-sys — library workspace (no CLI/deploy). See ../ao/LAYOUT-conventions.md.
+# ao-syst — library workspace (no CLI/deploy). See ../ao/LAYOUT-conventions.md.
 .PHONY: build test doc fmt clippy
 
 build:    ## cargo build the workspace

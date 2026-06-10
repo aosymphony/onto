@@ -2,7 +2,7 @@
 name = "systems-db-greenplum"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Greenplum (MPP analytics, Postgres-derived): product-fdn crate (Config + Error)."
+description  = "AO Platform — Greenplum (MPP analytics, Postgres-derived): product-fndn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

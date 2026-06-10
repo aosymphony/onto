@@ -1,0 +1,86 @@
+//! # product-perses
+//!
+//! Product-fndn crate for **CNCF Perses** — the CNCF dashboard-
+//! as-code standard. REST at `<base>/api/v1/`.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use fndn_asset::HttpServiceAuth as Auth;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    pub base_url: String,
+    #[serde(default = "default_timeout_secs")]
+    pub timeout_secs: u64,
+    pub auth: Auth,
+    #[serde(default)]
+    pub include_object_types: Vec<ObjectType>,
+    #[serde(default)]
+    pub project: Option<String>,
+}
+
+fn default_timeout_secs() -> u64 { 30 }
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectType {
+    Project, Dashboard, Datasource, Variable, EphemeralDashboard,
+    GlobalDatasource, GlobalVariable, Role, RoleBinding,
+}
+
+impl ObjectType {
+    pub const ALL: &'static [Self] = &[
+        Self::Project, Self::Dashboard, Self::Datasource, Self::Variable,
+        Self::EphemeralDashboard, Self::GlobalDatasource, Self::GlobalVariable,
+        Self::Role, Self::RoleBinding,
+    ];
+
+    pub fn rest_path(&self) -> &'static str {
+        match self {
+            Self::Project            => "api/v1/projects",
+            Self::Dashboard          => "api/v1/projects/{project}/dashboards",
+            Self::Datasource         => "api/v1/projects/{project}/datasources",
+            Self::Variable           => "api/v1/projects/{project}/variables",
+            Self::EphemeralDashboard => "api/v1/projects/{project}/ephemeraldashboards",
+            Self::GlobalDatasource   => "api/v1/globaldatasources",
+            Self::GlobalVariable     => "api/v1/globalvariables",
+            Self::Role               => "api/v1/projects/{project}/roles",
+            Self::RoleBinding        => "api/v1/projects/{project}/rolebindings",
+        }
+    }
+
+    pub fn asset_kind(&self) -> Option<&'static str> {
+        match self {
+            Self::Project            => Some("Project"),
+            Self::Dashboard          => Some("Dashboard"),
+            Self::Datasource         => Some("Connection"),
+            Self::Variable           => Some("Parameter"),
+            Self::EphemeralDashboard => Some("Dashboard"),
+            Self::GlobalDatasource   => Some("Connection"),
+            Self::GlobalVariable     => Some("Parameter"),
+            Self::Role               => Some("Role"),
+            Self::RoleBinding        => Some("Grant"),
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("perses transport: {0}")]
+    Transport(String),
+    #[error("perses http {status}: {message}")]
+    HttpStatus { status: u16, message: String },
+    #[error("perses auth rejected: {0}")]
+    AuthRejected(String),
+    #[error("perses payload decode: {0}")]
+    DecodeFailed(String),
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test] fn all_covers_9() { assert_eq!(ObjectType::ALL.len(), 9); }
+}

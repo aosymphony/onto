@@ -1,6 +1,6 @@
 //! # product-s3
 //!
-//! Vendor: AWS (canonical S3 API). Product-fdn crate for the
+//! Vendor: AWS (canonical S3 API). Product-fndn crate for the
 //! **generic S3 object-store protocol** — covers AWS S3, MinIO,
 //! Ceph RGW, AIStore, SeaweedFS, Garage, OpenIO, Zenko, Storj,
 //! Riak CS, LeoFS, Cloudian, and the long tail of S3-compatible
@@ -18,12 +18,12 @@
 //! ## What lives elsewhere
 //!
 //! * The `S3CompatibleExtractor` (the [`FilesystemExtractor`] impl)
-//!   stays in `dsc-intn-objstor-s3` because it depends on
-//!   `dsc-intn-fs-core`'s `FilesystemExtractor` trait + the
+//!   stays in `disc-intn-objstor-s3` because it depends on
+//!   `disc-intn-fs-core`'s `FilesystemExtractor` trait + the
 //!   `asset::ObjectFilesystemMeta` shape. Once a `s3-extractor` /
 //!   `s3-runtime` crate emerges to host the wire layer, both can
 //!   move.
-//! * `CredentialsRef` lives in `dsc-intn-fs-core` (shared
+//! * `CredentialsRef` lives in `disc-intn-fs-core` (shared
 //!   with WebDAV); this crate intentionally doesn't take that dep.
 
 #![forbid(unsafe_code)]

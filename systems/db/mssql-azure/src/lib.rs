@@ -1,6 +1,6 @@
 //! # product-mssql-azure
 //!
-//! Vendor: Microsoft. Product-fdn crate for **Azure SQL
+//! Vendor: Microsoft. Product-fndn crate for **Azure SQL
 //! Database** — the multi-tenant DBaaS variant of SQL Server
 //! (`<server>.database.windows.net`). Distinct product line from
 //! on-prem [`product-mssql`] and from [`product-mssql-managed-instance`]

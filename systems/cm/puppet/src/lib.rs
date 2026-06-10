@@ -1,6 +1,6 @@
 //! # product-puppet
 //!
-//! Product-fdn crate for **Perforce Puppet Enterprise**.
+//! Product-fndn crate for **Perforce Puppet Enterprise**.
 //! Discovery spans three distinct API surfaces on the PE host:
 //! Classifier (`/classifier-api/v1/`), PuppetDB (`/pdb/query/v4/`),
 //! and Orchestrator (`/orchestrator/v1/`).
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

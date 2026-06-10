@@ -1,0 +1,16 @@
+[package]
+name = "systems-prot-datto-appliance"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Datto SIRIS / ALTO / NAS appliances — purpose-built backup boxes for the MSP channel; primarily appliance-sold. Sister to product-datto (the software)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_prot_datto_appliance"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

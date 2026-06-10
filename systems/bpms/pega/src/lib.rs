@@ -1,6 +1,6 @@
 //! # product-pega
 //!
-//! Vendor: Pegasystems. Product-fdn crate for the Pega
+//! Vendor: Pegasystems. Product-fndn crate for the Pega
 //! Platform — low-code BPM/CRM platform with REST API at
 //! `/prweb/api/v1/*`.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

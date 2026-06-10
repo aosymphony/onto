@@ -1,6 +1,6 @@
 //! # product-centera
 //!
-//! Vendor: Dell EMC. Product-fdn crate for **Centera CAS**
+//! Vendor: Dell EMC. Product-fndn crate for **Centera CAS**
 //! (Content-Addressed Storage). Discovery uses the CentraStar CLI
 //! plus the CAS SDK (java -jar caspoolinfo.jar). Connection profile
 //! follows the standard host/port/user/password shape; vendor-
@@ -67,12 +67,12 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::Object,
-    fdn_asset::StorAttribute::ContentAddressed,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Archive,
-    fdn_asset::StorAttribute::Enterprise,
-    fdn_asset::StorAttribute::Hdd,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::Object,
+    fndn_asset::StorAttribute::ContentAddressed,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Archive,
+    fndn_asset::StorAttribute::Enterprise,
+    fndn_asset::StorAttribute::Hdd,
 ];

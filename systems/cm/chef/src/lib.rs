@@ -1,6 +1,6 @@
 //! # product-chef
 //!
-//! Product-fdn crate for **Progress Chef Infra Server** + the
+//! Product-fndn crate for **Progress Chef Infra Server** + the
 //! sibling **Chef Automate** service. Auth is the Chef API client
 //! protocol (signed requests with the user's private key) or a Bearer
 //! token to Chef Automate's API surface.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

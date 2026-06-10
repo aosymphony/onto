@@ -50,15 +50,15 @@ pub enum NfsVersion {
 fn default_sec() -> String { "sys".to_string() }
 fn default_proto() -> String { "tcp".to_string() }
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Client,
-    fdn_asset::FsAttribute::Posix,
-    fdn_asset::FsAttribute::PosixAcls,
-    fdn_asset::FsAttribute::Quotas,
-    fdn_asset::FsAttribute::General,
-    fdn_asset::FsAttribute::Lnx,
-    fdn_asset::FsAttribute::Mac,
-    fdn_asset::FsAttribute::Win,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Client,
+    fndn_asset::FsAttribute::Posix,
+    fndn_asset::FsAttribute::PosixAcls,
+    fndn_asset::FsAttribute::Quotas,
+    fndn_asset::FsAttribute::General,
+    fndn_asset::FsAttribute::Lnx,
+    fndn_asset::FsAttribute::Mac,
+    fndn_asset::FsAttribute::Win,
 ];
 
 #[derive(Debug, Error)]

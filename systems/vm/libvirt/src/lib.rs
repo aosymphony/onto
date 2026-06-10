@@ -1,6 +1,6 @@
 //! # product-libvirt
 //!
-//! Vendor: libvirt project (Red Hat / community). Product-fdn
+//! Vendor: libvirt project (Red Hat / community). Product-fndn
 //! crate for **libvirt** — covers KVM, QEMU, Xen, LXC, and other
 //! libvirt-managed hypervisors. Discovered via `virsh`. `uri` is
 //! the libvirt connection URI (`qemu:///system`,
@@ -12,7 +12,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-activemq
 //!
-//! Vendor: Apache Software Fdn. **ActiveMQ** —
+//! Vendor: Apache Software Fndn. **ActiveMQ** —
 //! Java-based message broker with two distinct codebases:
 //!
 //!   - **ActiveMQ Classic (5.x)** — the original (since

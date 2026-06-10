@@ -1,6 +1,6 @@
 //! # product-ibm-baw
 //!
-//! Vendor: IBM. Product-fdn crate for IBM Business
+//! Vendor: IBM. Product-fndn crate for IBM Business
 //! Automation Workflow (BAW) — formerly IBM Business Process
 //! Manager. REST API at `/rest/bpm/wle/v1/*`.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

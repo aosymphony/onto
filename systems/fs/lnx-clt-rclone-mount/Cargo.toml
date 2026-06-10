@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-clt-rclone-mount"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — `rclone mount` FUSE client (mounts any of rclone's 70+ supported backends — S3 / GCS / Azure Blob / B2 / Dropbox / OneDrive / SFTP / WebDAV / SMB / etc. — as a local POSIX filesystem): product-fdn crate (Config + Error)."
+description  = "AO Platform — `rclone mount` FUSE client (mounts any of rclone's 70+ supported backends — S3 / GCS / Azure Blob / B2 / Dropbox / OneDrive / SFTP / WebDAV / SMB / etc. — as a local POSIX filesystem): product-fndn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

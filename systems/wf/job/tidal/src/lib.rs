@@ -1,6 +1,6 @@
 //! # vendor-tidal
 //!
-//! Vendor-fdn crate for **Tidal Enterprise Scheduler**
+//! Vendor-fndn crate for **Tidal Enterprise Scheduler**
 //! (Redwood / HelpSystems / Fortra) — Java-based scheduler. REST
 //! API at `/api/services/v1/*`.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -2,7 +2,7 @@
 name = "systems-db-mssql-azure"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Azure SQL Database (DBaaS): product-fdn crate (Config + Auth + Error)."
+description  = "AO Platform — Azure SQL Database (DBaaS): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

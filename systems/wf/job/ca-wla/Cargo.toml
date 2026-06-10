@@ -2,7 +2,7 @@
 name = "systems-wf-job-ca-wla"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Broadcom CA Workload Automation: product-fdn crate (Config, ObjectType, Auth alias, Error). Consumed by the discoverer/extractor/emitter adapters; depends only on canonical fdn crates."
+description  = "AO Platform — Broadcom CA Workload Automation: product-fndn crate (Config, ObjectType, Auth alias, Error). Consumed by the discoverer/extractor/emitter adapters; depends only on canonical fndn crates."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,7 +12,7 @@ name = "systems_wf_job_ca_wla"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
 

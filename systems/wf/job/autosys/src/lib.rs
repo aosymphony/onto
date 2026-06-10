@@ -1,6 +1,6 @@
 //! # vendor-autosys
 //!
-//! Vendor-fdn crate for **CA / Broadcom AutoSys Workload
+//! Vendor-fndn crate for **CA / Broadcom AutoSys Workload
 //! Automation (AWA)** — JIL-based job-scheduling platform with a
 //! Workload Automation Edge REST API.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

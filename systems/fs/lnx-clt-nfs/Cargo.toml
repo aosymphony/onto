@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-clt-nfs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — NFS client (NFSv3 / NFSv4.x — kernel `nfs.ko` on Linux, `mount_nfs` on macOS, Services for NFS on Windows): product-fdn crate (Config + Error). Sister to product-lnx-srv-nfs."
+description  = "AO Platform — NFS client (NFSv3 / NFSv4.x — kernel `nfs.ko` on Linux, `mount_nfs` on macOS, Services for NFS on Windows): product-fndn crate (Config + Error). Sister to product-lnx-srv-nfs."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

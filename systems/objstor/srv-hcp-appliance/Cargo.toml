@@ -2,7 +2,7 @@
 name = "systems-objstor-srv-hcp-appliance"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Hitachi Content Platform appliance (pre-integrated S/G-series HCP nodes — the typical enterprise object-store deployment, S3 + HS3 + HS-REST + HSwift + NFS/SMB gateways): product-fdn crate (Config + Error). Sister to product-hcp-{vm,ucp,cloud}."
+description  = "AO Platform — Hitachi Content Platform appliance (pre-integrated S/G-series HCP nodes — the typical enterprise object-store deployment, S3 + HS3 + HS-REST + HSwift + NFS/SMB gateways): product-fndn crate (Config + Error). Sister to product-hcp-{vm,ucp,cloud}."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

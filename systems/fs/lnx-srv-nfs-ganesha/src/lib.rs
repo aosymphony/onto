@@ -76,13 +76,13 @@ pub enum Fsal {
     Mem,
 }
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Server,
-    fdn_asset::FsAttribute::Posix,
-    fdn_asset::FsAttribute::PosixAcls,
-    fdn_asset::FsAttribute::Quotas,
-    fdn_asset::FsAttribute::General,
-    fdn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Server,
+    fndn_asset::FsAttribute::Posix,
+    fndn_asset::FsAttribute::PosixAcls,
+    fndn_asset::FsAttribute::Quotas,
+    fndn_asset::FsAttribute::General,
+    fndn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

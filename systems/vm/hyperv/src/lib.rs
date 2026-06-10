@@ -1,6 +1,6 @@
 //! # product-hyperv
 //!
-//! Vendor: Microsoft. Product-fdn crate for **Hyper-V** —
+//! Vendor: Microsoft. Product-fndn crate for **Hyper-V** —
 //! discovered via PowerShell (`pwsh` / `Get-VM`). `executor` says
 //! whether to run the PowerShell locally, via PSRemoting (set
 //! `executor` to `Ssh` or `Custom { kind_id: "winrm", … }`), or
@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Config {

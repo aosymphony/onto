@@ -1,6 +1,6 @@
 //! # product-aws-mwaa
 //!
-//! Vendor-fdn crate for **Amazon Managed Workflows for Apache
+//! Vendor-fndn crate for **Amazon Managed Workflows for Apache
 //! Airflow (MWAA)** — AWS's managed Airflow service. Same two-layer
 //! pattern as Astro / Cloud Composer:
 //!
@@ -9,7 +9,7 @@
 //!    environments + tags + their `WebserverUrl`.
 //! 2. **Per-environment Airflow REST** — every MWAA env runs the
 //!    standard Airflow webserver under a CLI-issued web token.
-//!    Delegate to `dsc-lib-systems-wf-dag-airflow`.
+//!    Delegate to `disc-lib-systems-wf-dag-airflow`.
 //!
 //! Auth: AWS SigV4 with IAM credentials. `HttpServiceAuth` doesn't
 //! natively model SigV4 yet — the discoverer adapter is expected to
@@ -23,7 +23,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -2,7 +2,7 @@
 name = "systems-saas-google-workspace"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Google Workspace (Gmail / Drive / Calendar / Chat / Meet via Admin SDK + Drive + Gmail APIs): product-fdn crate (Config, Workload, Auth, Error)."
+description  = "AO Platform — Google Workspace (Gmail / Drive / Calendar / Chat / Meet via Admin SDK + Drive + Gmail APIs): product-fndn crate (Config, Workload, Auth, Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_saas_google_workspace"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

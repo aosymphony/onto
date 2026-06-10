@@ -1,0 +1,17 @@
+[package]
+name = "systems-mftr-jscape"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Redwood JSCAPE MFTR Server product-fndn crate. REST is at <base>/rest/api/v1/ covering triggers / transfer-actions / domains / users / services / audit."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_mftr_jscape"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

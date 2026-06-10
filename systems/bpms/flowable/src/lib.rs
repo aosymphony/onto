@@ -1,6 +1,6 @@
 //! # product-flowable
 //!
-//! Vendor: Flowable Group. Product-fdn crate for the
+//! Vendor: Flowable Group. Product-fndn crate for the
 //! Flowable BPM platform (Activiti fork) — REST API at
 //! `/flowable-rest/service/*`.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-zapier
 //!
-//! Vendor: Zapier Inc. Product-fdn crate for Zapier — SaaS
+//! Vendor: Zapier Inc. Product-fndn crate for Zapier — SaaS
 //! iPaaS platform. Native auth is API-key based (use `Auth::ApiKey`).
 
 #![forbid(unsafe_code)]
@@ -8,7 +8,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

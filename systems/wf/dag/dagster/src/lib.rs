@@ -1,6 +1,6 @@
 //! # product-dagster
 //!
-//! Vendor-fdn crate for **Dagster** (Dagster Labs) — Python
+//! Vendor-fndn crate for **Dagster** (Dagster Labs) — Python
 //! data orchestrator with an asset-centric model that's grown fast
 //! in data-platform deployments.
 //!
@@ -18,7 +18,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

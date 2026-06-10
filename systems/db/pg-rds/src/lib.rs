@@ -1,6 +1,6 @@
 //! # product-pg-rds
 //!
-//! Vendor: AWS (hosting Postgres). Product-fdn crate for
+//! Vendor: AWS (hosting Postgres). Product-fndn crate for
 //! **AWS RDS for Postgres** — single-instance managed Postgres
 //! on the RDS control plane (NOT Aurora Postgres — that's a
 //! separately-engineered cluster product, see

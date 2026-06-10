@@ -2,7 +2,7 @@
 name = "systems-db-db2-zos"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — IBM Db2 for z/OS: product-fdn crate (Config + Error)."
+description  = "AO Platform — IBM Db2 for z/OS: product-fndn crate (Config + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

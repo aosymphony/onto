@@ -62,15 +62,15 @@ pub struct Config {
 }
 
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Local,
-    fdn_asset::FsAttribute::SingleHost,
-    fdn_asset::FsAttribute::NonPosix,
-    fdn_asset::FsAttribute::Removable,
-    fdn_asset::FsAttribute::General,
-    fdn_asset::FsAttribute::Lnx,
-    fdn_asset::FsAttribute::Mac,
-    fdn_asset::FsAttribute::Win,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Local,
+    fndn_asset::FsAttribute::SingleHost,
+    fndn_asset::FsAttribute::NonPosix,
+    fndn_asset::FsAttribute::Removable,
+    fndn_asset::FsAttribute::General,
+    fndn_asset::FsAttribute::Lnx,
+    fndn_asset::FsAttribute::Mac,
+    fndn_asset::FsAttribute::Win,
 ];
 
 #[derive(Debug, Error)]

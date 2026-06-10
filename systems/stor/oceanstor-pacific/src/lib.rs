@@ -1,6 +1,6 @@
 //! # product-oceanstor-pacific
 //!
-//! Vendor: Huawei. Product-fdn crate for **OceanStor
+//! Vendor: Huawei. Product-fndn crate for **OceanStor
 //! Pacific** — distributed scale-out storage (file / object /
 //! HDFS / block) running on Huawei's distributed software stack.
 //! Distinct product line from the all-flash [`product-oceanstor-dorado`];
@@ -67,14 +67,14 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::Block,
-    fdn_asset::StorAttribute::File,
-    fdn_asset::StorAttribute::Object,
-    fdn_asset::StorAttribute::Multiprotocol,
-    fdn_asset::StorAttribute::Distributed,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Enterprise,
-    fdn_asset::StorAttribute::Hpc,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::Block,
+    fndn_asset::StorAttribute::File,
+    fndn_asset::StorAttribute::Object,
+    fndn_asset::StorAttribute::Multiprotocol,
+    fndn_asset::StorAttribute::Distributed,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Enterprise,
+    fndn_asset::StorAttribute::Hpc,
 ];

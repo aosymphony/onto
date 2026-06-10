@@ -1,6 +1,6 @@
 //! # product-oracle
 //!
-//! Vendor: Oracle Corporation. Product-fdn crate for
+//! Vendor: Oracle Corporation. Product-fndn crate for
 //! **Oracle Database** — discovered via `sqlplus` / `expdp`.
 //! DSN form `oracle://user[:pass]@host:port/SID` (or `/SERVICE`
 //! for service-name-style addresses).
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # vendor-flux
 //!
-//! Vendor-fdn crate for **Flux Scheduler** (Flux Corporation) —
+//! Vendor-fndn crate for **Flux Scheduler** (Flux Corporation) —
 //! Java-based file-transfer and workflow scheduler. REST API at
 //! `/flux/rest/v1/*`.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

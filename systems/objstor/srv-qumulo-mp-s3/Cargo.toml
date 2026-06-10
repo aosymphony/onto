@@ -2,7 +2,7 @@
 name = "systems-objstor-srv-qumulo-mp-s3"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Qumulo Core S3-server surface (Qumulo S3 — S3-compatible bucket access against the same Qumulo namespace exposed via SMB / NFS): product-fdn crate (Config + Error). Sister to product-srv-qumulo-mp-{smb,nfs}."
+description  = "AO Platform — Qumulo Core S3-server surface (Qumulo S3 — S3-compatible bucket access against the same Qumulo namespace exposed via SMB / NFS): product-fndn crate (Config + Error). Sister to product-srv-qumulo-mp-{smb,nfs}."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

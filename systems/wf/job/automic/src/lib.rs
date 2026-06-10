@@ -1,6 +1,6 @@
 //! # vendor-automic
 //!
-//! Vendor-fdn crate for **Broadcom Automic Workload Automation**
+//! Vendor-fndn crate for **Broadcom Automic Workload Automation**
 //! (formerly CA Automic Automation, historical UC4) — workflows, jobs,
 //! calendars, resources, events, variables, agents, login objects,
 //! queue objects, and ASL script bodies.
@@ -12,7 +12,7 @@ use thiserror::Error;
 
 // Automic uses Basic auth's `realm` field for the AE "department"
 // sub-scope that all on-prem installs require alongside user/password.
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

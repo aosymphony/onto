@@ -2,7 +2,7 @@
 //!
 //! Vendor: Hitachi (originally BlueArc, acquired by Hitachi Data
 //! Systems in 2011 and folded into Hitachi Vantara). Product-
-//! fdn crate for **Hitachi NAS** (HNAS / BlueArc Titan / Mercury
+//! fndn crate for **Hitachi NAS** (HNAS / BlueArc Titan / Mercury
 //! / SiliconFS). Discovery uses the SSC CLI. Connection profile is
 //! the standard host/port/user/password shape; vendor-specific knobs
 //! ride in `options`.
@@ -65,9 +65,9 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::File,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Enterprise,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::File,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Enterprise,
 ];

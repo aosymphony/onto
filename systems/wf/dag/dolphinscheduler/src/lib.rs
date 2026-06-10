@@ -1,6 +1,6 @@
 //! # product-dolphinscheduler
 //!
-//! Vendor-fdn crate for **Apache DolphinScheduler** — ASF
+//! Vendor-fndn crate for **Apache DolphinScheduler** — ASF
 //! distributed visual workflow scheduler. Major presence in China;
 //! growing in EU data platforms.
 //!
@@ -15,7 +15,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

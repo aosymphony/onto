@@ -1,7 +1,7 @@
 //! # product-lnx-srv-nss
 //!
 //! Vendor: OpenText (acquired Micro Focus, which acquired Novell).
-//! Product-fdn crate for **Novell Storage Services (NSS)** —
+//! Product-fndn crate for **Novell Storage Services (NSS)** —
 //! the filesystem on Novell **Open Enterprise Server (OES)**, the
 //! modern Linux-based successor to NetWare. Distinct from POSIX
 //! filesystems because of:
@@ -71,14 +71,14 @@ pub enum AccessPath {
 }
 
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Server,
-    fdn_asset::FsAttribute::Posix,
-    fdn_asset::FsAttribute::NtAcls,
-    fdn_asset::FsAttribute::Xattrs,
-    fdn_asset::FsAttribute::InheritedRightsFilters,
-    fdn_asset::FsAttribute::General,
-    fdn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Server,
+    fndn_asset::FsAttribute::Posix,
+    fndn_asset::FsAttribute::NtAcls,
+    fndn_asset::FsAttribute::Xattrs,
+    fndn_asset::FsAttribute::InheritedRightsFilters,
+    fndn_asset::FsAttribute::General,
+    fndn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

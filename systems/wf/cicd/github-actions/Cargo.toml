@@ -2,7 +2,7 @@
 name = "systems-wf-cicd-github-actions"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — GitHub Actions CI/CD orchestrator (SaaS api.github.com + GitHub Enterprise Server <host>/api/v3): product-fdn crate (Config, ObjectType, Auth alias, Error). REST surface lives under /repos/{owner}/{repo}/actions/* and /orgs/{org}/actions/*."
+description  = "AO Platform — GitHub Actions CI/CD orchestrator (SaaS api.github.com + GitHub Enterprise Server <host>/api/v3): product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface lives under /repos/{owner}/{repo}/actions/* and /orgs/{org}/actions/*."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_wf_cicd_github_actions"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

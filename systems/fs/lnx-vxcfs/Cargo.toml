@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-vxcfs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Veritas Cluster File System (CFS) — VxFS's shared-disk cluster extension under InfoScale, peer-cluster (every node both client and server): product-fdn crate (Config + Error). Sister to product-lnx-vxfs (the single-host base FS)."
+description  = "AO Platform — Veritas Cluster File System (CFS) — VxFS's shared-disk cluster extension under InfoScale, peer-cluster (every node both client and server): product-fndn crate (Config + Error). Sister to product-lnx-vxfs (the single-host base FS)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

@@ -1,6 +1,6 @@
 //! # product-astro
 //!
-//! Vendor-fdn crate for **Astronomer Astro** — Astronomer's
+//! Vendor-fndn crate for **Astronomer Astro** — Astronomer's
 //! enterprise-grade managed Airflow service. Discovery is two-layer:
 //!
 //! 1. **Astro control plane** (`api.astronomer.io`) — enumerates
@@ -12,7 +12,7 @@
 //!    plane exposes the per-deployment Airflow URL.
 //!
 //! This crate models the control-plane layer; deployment-level
-//! enumeration delegates to `dsc-lib-systems-wf-dag-airflow` keyed
+//! enumeration delegates to `disc-lib-systems-wf-dag-airflow` keyed
 //! by the per-deployment URL.
 
 #![forbid(unsafe_code)]
@@ -20,7 +20,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

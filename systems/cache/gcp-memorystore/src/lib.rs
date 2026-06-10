@@ -12,7 +12,7 @@
 //!   - **Memorystore for Redis Cluster** — newer (2023+);
 //!     cluster-mode-enabled, scales horizontally.
 //!   - **Memorystore for Valkey** — added 2024 to track
-//!     the Linux Fdn Valkey fork.
+//!     the Linux Fndn Valkey fork.
 //!   - **Memorystore for Memcached** — managed Memcached.
 //!
 //! Notable Memorystore vocabulary:

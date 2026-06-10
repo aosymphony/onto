@@ -1,6 +1,6 @@
 //! # product-mongodb-atlas
 //!
-//! Vendor: MongoDB Inc. Product-fdn crate for **MongoDB
+//! Vendor: MongoDB Inc. Product-fndn crate for **MongoDB
 //! Atlas** — the hosted DBaaS offering. Distinct product line
 //! from on-prem [`product-mongodb`]: different control plane
 //! (Atlas Admin API at `cloud.mongodb.com`), different auth

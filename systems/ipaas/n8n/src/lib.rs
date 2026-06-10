@@ -1,6 +1,6 @@
 //! # product-n8n
 //!
-//! Vendor: n8n GmbH. Product-fdn crate for n8n —
+//! Vendor: n8n GmbH. Product-fndn crate for n8n —
 //! self-hosted or cloud workflow automation. REST API at
 //! `/api/v1/*`. Native auth is API-key based (use `Auth::ApiKey`).
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

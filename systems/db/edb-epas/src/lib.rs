@@ -1,6 +1,6 @@
 //! # product-edb-epas
 //!
-//! Vendor: EnterpriseDB. Product-fdn crate for **EDB
+//! Vendor: EnterpriseDB. Product-fndn crate for **EDB
 //! Postgres Advanced Server (EPAS)** — Oracle-compatible
 //! Postgres distribution. Discovered via `psql` / `pg_dump`
 //! (Postgres-compatible) plus EDB-specific package introspection.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

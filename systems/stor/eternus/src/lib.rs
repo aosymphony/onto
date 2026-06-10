@@ -1,6 +1,6 @@
 //! # product-eternus
 //!
-//! Vendor: Fujitsu. Product-fdn crate for **ETERNUS** SAN
+//! Vendor: Fujitsu. Product-fndn crate for **ETERNUS** SAN
 //! arrays (DX/AF/HX series). Discovery uses the ETERNUS SF REST
 //! API (DeviceManager). Connection profile is the standard
 //! host/port/user/password shape; vendor-specific knobs ride in
@@ -62,9 +62,9 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::Block,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Enterprise,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::Block,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Enterprise,
 ];

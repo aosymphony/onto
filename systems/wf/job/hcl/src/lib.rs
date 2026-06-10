@@ -1,6 +1,6 @@
 //! # vendor-hcl
 //!
-//! Vendor-fdn crate for **HCL Workload Automation** — HCL
+//! Vendor-fndn crate for **HCL Workload Automation** — HCL
 //! Software's fork of the Tivoli Workload Scheduler codebase
 //! (parallel to IBM IWA), so the object taxonomy mirrors IWA. The
 //! REST API is served by the MDM on port 31116 by default.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

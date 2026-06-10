@@ -1,6 +1,6 @@
 //! # product-sol-zfs
 //!
-//! Vendor: Oracle Corporation. Product-fdn crate for
+//! Vendor: Oracle Corporation. Product-fndn crate for
 //! **Oracle Solaris ZFS** — Oracle's closed-source continuation
 //! of the original Sun ZFS lineage. Ships only on Oracle
 //! Solaris 11 (kernel-bundled). Sister product to
@@ -33,7 +33,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -50,20 +50,20 @@ pub struct Config {
 }
 
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Local,
-    fdn_asset::FsAttribute::SingleHost,
-    fdn_asset::FsAttribute::Posix,
-    fdn_asset::FsAttribute::PosixAcls,
-    fdn_asset::FsAttribute::NtAcls,
-    fdn_asset::FsAttribute::Xattrs,
-    fdn_asset::FsAttribute::Snapshot,
-    fdn_asset::FsAttribute::Replication,
-    fdn_asset::FsAttribute::Compression,
-    fdn_asset::FsAttribute::Deduplication,
-    fdn_asset::FsAttribute::Encryption,
-    fdn_asset::FsAttribute::Quotas,
-    fdn_asset::FsAttribute::General,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Local,
+    fndn_asset::FsAttribute::SingleHost,
+    fndn_asset::FsAttribute::Posix,
+    fndn_asset::FsAttribute::PosixAcls,
+    fndn_asset::FsAttribute::NtAcls,
+    fndn_asset::FsAttribute::Xattrs,
+    fndn_asset::FsAttribute::Snapshot,
+    fndn_asset::FsAttribute::Replication,
+    fndn_asset::FsAttribute::Compression,
+    fndn_asset::FsAttribute::Deduplication,
+    fndn_asset::FsAttribute::Encryption,
+    fndn_asset::FsAttribute::Quotas,
+    fndn_asset::FsAttribute::General,
 ];
 
 #[derive(Debug, Error)]

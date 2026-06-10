@@ -1,0 +1,17 @@
+[package]
+name = "systems-prot-acronis"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Acronis Cyber Protect Cloud: product-fndn crate (Config, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_prot_acronis"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

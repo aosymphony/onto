@@ -1,6 +1,6 @@
 //! # product-cassandra
 //!
-//! Vendor: Apache Software Fdn. Product-fdn crate
+//! Vendor: Apache Software Fndn. Product-fndn crate
 //! for **Apache Cassandra** — distributed wide-column NoSQL DB.
 //! Backup is per-node via `nodetool snapshot`; the JMX port (not
 //! the CQL port) is the relevant addressing for the snapshot

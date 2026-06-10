@@ -2,7 +2,7 @@
 name = "systems-cache-aws-elasticache"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — AWS ElastiCache (managed Redis OSS / Valkey + Memcached): product-fdn crate (Config + Auth + Engine + Error)."
+description  = "AO Platform — AWS ElastiCache (managed Redis OSS / Valkey + Memcached): product-fndn crate (Config + Auth + Engine + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

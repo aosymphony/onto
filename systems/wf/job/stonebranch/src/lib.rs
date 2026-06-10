@@ -1,6 +1,6 @@
 //! # vendor-stonebranch
 //!
-//! Vendor-fdn crate for **Stonebranch Universal Automation
+//! Vendor-fndn crate for **Stonebranch Universal Automation
 //! Center (UAC)** — covers all UAC object types via the REST API
 //! (`/uc/resources/<type>`).
 
@@ -11,7 +11,7 @@ use thiserror::Error;
 
 // Stonebranch natively supports Basic + Bearer + Ldap (the latter
 // uses Auth's `Ldap { user, password, domain }` variant).
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

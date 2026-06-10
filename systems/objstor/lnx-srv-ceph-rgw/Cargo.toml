@@ -2,7 +2,7 @@
 name = "systems-objstor-lnx-srv-ceph-rgw"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Ceph RADOS Gateway (RGW) — S3- and Swift-compatible object endpoint sitting on top of a Ceph RADOS cluster (the canonical Ceph object surface): product-fdn crate (Config + Error). Sister to product-lnx-srv-ceph-smb / product-lnx-srv-ceph-nfs (in fs/) + product-ceph (cluster vocabulary in stor/)."
+description  = "AO Platform — Ceph RADOS Gateway (RGW) — S3- and Swift-compatible object endpoint sitting on top of a Ceph RADOS cluster (the canonical Ceph object surface): product-fndn crate (Config + Error). Sister to product-lnx-srv-ceph-smb / product-lnx-srv-ceph-nfs (in fs/) + product-ceph (cluster vocabulary in stor/)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

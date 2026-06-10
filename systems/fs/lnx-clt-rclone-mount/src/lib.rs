@@ -61,11 +61,11 @@ pub enum VfsCacheMode {
     Full,
 }
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Client,
-    fdn_asset::FsAttribute::NonPosix,
-    fdn_asset::FsAttribute::General,
-    fdn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Client,
+    fndn_asset::FsAttribute::NonPosix,
+    fndn_asset::FsAttribute::General,
+    fndn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

@@ -1,6 +1,6 @@
 //! # product-pg-flexible
 //!
-//! Vendor: Microsoft (hosting Postgres). Product-fdn crate
+//! Vendor: Microsoft (hosting Postgres). Product-fndn crate
 //! for **Azure Database for Postgres Flexible Server** —
 //! Microsoft's second-generation managed-Postgres offering
 //! (replaces the older Single Server). Distinct product line from

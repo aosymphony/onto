@@ -1,6 +1,6 @@
 //! # vendor-opentext-ac
 //!
-//! Vendor-fdn crate for **OpenText Application Center (AC)** —
+//! Vendor-fndn crate for **OpenText Application Center (AC)** —
 //! the content-management companion to OpenText Operations
 //! Orchestration. Operators publish reusable content packs to AC;
 //! OO Central pulls them down for execution.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

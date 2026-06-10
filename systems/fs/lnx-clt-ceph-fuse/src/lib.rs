@@ -1,6 +1,6 @@
 //! # product-lnx-clt-ceph-fuse
 //!
-//! Vendor: Ceph Fdn. The userspace **ceph-fuse**
+//! Vendor: Ceph Fndn. The userspace **ceph-fuse**
 //! CephFS client — FUSE driver that links libcephfs.
 //! Sister to [`product-lnx-clt-ceph`] (kernel `ceph.ko`).
 //!
@@ -60,16 +60,16 @@ pub struct Config {
 fn default_subdir() -> String { "/".to_string() }
 fn default_user() -> String { "admin".to_string() }
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Client,
-    fdn_asset::FsAttribute::Distributed,
-    fdn_asset::FsAttribute::Posix,
-    fdn_asset::FsAttribute::PosixAcls,
-    fdn_asset::FsAttribute::Xattrs,
-    fdn_asset::FsAttribute::Snapshot,
-    fdn_asset::FsAttribute::Quotas,
-    fdn_asset::FsAttribute::Enterprise,
-    fdn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Client,
+    fndn_asset::FsAttribute::Distributed,
+    fndn_asset::FsAttribute::Posix,
+    fndn_asset::FsAttribute::PosixAcls,
+    fndn_asset::FsAttribute::Xattrs,
+    fndn_asset::FsAttribute::Snapshot,
+    fndn_asset::FsAttribute::Quotas,
+    fndn_asset::FsAttribute::Enterprise,
+    fndn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

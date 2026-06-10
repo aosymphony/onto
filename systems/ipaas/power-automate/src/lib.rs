@@ -1,6 +1,6 @@
 //! # product-power-automate
 //!
-//! Vendor: Microsoft. Product-fdn crate for Power Automate
+//! Vendor: Microsoft. Product-fndn crate for Power Automate
 //! (cloud + desktop). Native auth is Azure AD OAuth2 client-
 //! credentials (use `Auth::OAuth2`); `tenant_id` is the Azure AD
 //! tenant for the token endpoint.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

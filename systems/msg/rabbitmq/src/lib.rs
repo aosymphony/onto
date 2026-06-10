@@ -43,7 +43,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as ManagementAuth;
+pub use fndn_asset::HttpServiceAuth as ManagementAuth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-bicep
 //!
-//! Product-fdn crate for **Azure Bicep** (and the underlying
+//! Product-fndn crate for **Azure Bicep** (and the underlying
 //! **ARM** templates Bicep compiles to). Discovery operates against
 //! Azure Resource Manager at `management.azure.com/...`.
 //!
@@ -13,7 +13,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

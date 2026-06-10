@@ -2,7 +2,7 @@
 name = "systems-wf-cicd-gitlab"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — GitLab CI/CD product-fdn crate (Config, ObjectType, Auth alias, Error). REST surface is the GitLab v4 API at <base>/api/v4/... covering pipelines / jobs / runners / variables / pipeline-schedules / repository-files (.gitlab-ci.yml lives in-repo)."
+description  = "AO Platform — GitLab CI/CD product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface is the GitLab v4 API at <base>/api/v4/... covering pipelines / jobs / runners / variables / pipeline-schedules / repository-files (.gitlab-ci.yml lives in-repo)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_wf_cicd_gitlab"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

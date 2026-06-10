@@ -1,6 +1,6 @@
 //! # product-activiti
 //!
-//! Vendor: Activiti Fdn. Product-fdn crate for the
+//! Vendor: Activiti Fndn. Product-fndn crate for the
 //! Activiti BPMN engine — Java BPMN runtime with REST API at
 //! `/activiti-rest/service/*`.
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-proxmox
 //!
-//! Vendor: Proxmox Server Solutions GmbH. Product-fdn crate
+//! Vendor: Proxmox Server Solutions GmbH. Product-fndn crate
 //! for **Proxmox VE** — discovered via `pvesh` (shell). The
 //! Proxmox REST API is also available (uses pveum API tokens via
 //! `Auth::Custom { kind_id: "proxmox-token", … }`); REST-via-
@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Config {

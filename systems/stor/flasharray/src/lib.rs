@@ -1,6 +1,6 @@
 //! # product-flasharray
 //!
-//! Vendor: Pure Storage Inc. Product-fdn crate for
+//! Vendor: Pure Storage Inc. Product-fndn crate for
 //! **FlashArray** (block — iSCSI / FC / NVMe-oF). Sister to
 //! [`product-flashblade`] (file + object).
 //!
@@ -40,10 +40,10 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::Block,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Enterprise,
-    fdn_asset::StorAttribute::AllFlash,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::Block,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Enterprise,
+    fndn_asset::StorAttribute::AllFlash,
 ];

@@ -1,6 +1,6 @@
 //! # product-camunda
 //!
-//! Vendor: Camunda Services GmbH. Product-fdn crate
+//! Vendor: Camunda Services GmbH. Product-fndn crate
 //! covering both **Camunda Platform 7** (REST API at
 //! `/engine-rest/*`) and **Camunda 8 / Zeebe** (gRPC + REST,
 //! optional `zeebe_gateway` URL).
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

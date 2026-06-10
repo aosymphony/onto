@@ -1,6 +1,6 @@
 //! # product-lnx-srv-ceph-smb
 //!
-//! Vendor: Ceph Fdn / Red Hat. **CephFS SMB
+//! Vendor: Ceph Fndn / Red Hat. **CephFS SMB
 //! gateway** — Samba `smbd` running with the `vfs_ceph`
 //! VFS module on top of a CephFS filesystem, exposing
 //! the CephFS namespace to SMB2 / SMB3 clients without
@@ -52,16 +52,16 @@ pub struct Config {
     pub ctdb_clustered: bool,
 }
 
-pub const ATTRIBUTES: &[fdn_asset::FsAttribute] = &[
-    fdn_asset::FsAttribute::Server,
-    fdn_asset::FsAttribute::Distributed,
-    fdn_asset::FsAttribute::Posix,
-    fdn_asset::FsAttribute::NtAcls,
-    fdn_asset::FsAttribute::Xattrs,
-    fdn_asset::FsAttribute::Snapshot,
-    fdn_asset::FsAttribute::Quotas,
-    fdn_asset::FsAttribute::Enterprise,
-    fdn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
+    fndn_asset::FsAttribute::Server,
+    fndn_asset::FsAttribute::Distributed,
+    fndn_asset::FsAttribute::Posix,
+    fndn_asset::FsAttribute::NtAcls,
+    fndn_asset::FsAttribute::Xattrs,
+    fndn_asset::FsAttribute::Snapshot,
+    fndn_asset::FsAttribute::Quotas,
+    fndn_asset::FsAttribute::Enterprise,
+    fndn_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]

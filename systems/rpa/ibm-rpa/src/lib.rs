@@ -2,7 +2,7 @@
 //!
 //! Vendor: IBM. IBM Robotic Process Automation is the rebrand of
 //! WDG Automation, a Brazilian RPA vendor IBM acquired in mid-2020.
-//! Marketed as part of IBM's "automation fdn" alongside IBM
+//! Marketed as part of IBM's "automation fndn" alongside IBM
 //! Cloud Pak for Business Automation.
 //!
 //! REST API: IBM RPA Server at `<base>/v1.0/...`. Auth: Bearer token
@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

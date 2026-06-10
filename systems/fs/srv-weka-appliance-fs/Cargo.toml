@@ -2,7 +2,7 @@
 name = "systems-fs-srv-weka-appliance-fs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — WEKApod hardware-appliance native WekaFS protocol server (DPDK / RDMA / userspace fast-path served by the appliance to lnx-clt-wekafs DirectFS clients): product-fdn crate (Config + Error). Sister to product-srv-weka-appliance-{smb,nfs} + product-weka-appliance (hardware facet)."
+description  = "AO Platform — WEKApod hardware-appliance native WekaFS protocol server (DPDK / RDMA / userspace fast-path served by the appliance to lnx-clt-wekafs DirectFS clients): product-fndn crate (Config + Error). Sister to product-srv-weka-appliance-{smb,nfs} + product-weka-appliance (hardware facet)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

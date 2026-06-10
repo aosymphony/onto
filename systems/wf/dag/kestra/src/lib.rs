@@ -1,6 +1,6 @@
 //! # product-kestra
 //!
-//! Vendor-fdn crate for **Kestra** — open-source YAML-based
+//! Vendor-fndn crate for **Kestra** — open-source YAML-based
 //! workflow orchestrator from Kestra (France-headquartered;
 //! DACH-relevant in the EU data-platform landscape).
 //!
@@ -12,7 +12,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-prefect
 //!
-//! Vendor-fdn crate for **Prefect** (Prefect Technologies) —
+//! Vendor-fndn crate for **Prefect** (Prefect Technologies) —
 //! Python-native workflow orchestrator. Major Airflow alternative.
 //!
 //! REST API base: `<api-url>/api/...`. Prefect Cloud uses
@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

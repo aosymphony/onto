@@ -25,7 +25,7 @@
 //!     across members.
 //!   - **AMS (Advanced Message Security)** — per-message
 //!     signing + encryption.
-//!   - **MFT (Managed File Transfer)** — the file-transfer
+//!   - **MFTR (Managed File Transfer)** — the file-transfer
 //!     overlay (formerly WebSphere MQ FTE).
 //!
 //! Backup model:

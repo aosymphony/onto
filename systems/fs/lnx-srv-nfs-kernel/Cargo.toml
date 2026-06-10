@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-srv-nfs-kernel"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Linux kernel `nfsd` NFS server (in-kernel since 2.2; the dominant NFSv3 / NFSv4.x server on Linux, exports configured via `/etc/exports` + `exportfs`): product-fdn crate (Config + Error). Sister to product-lnx-srv-nfs-ganesha + product-lnx-clt-nfs."
+description  = "AO Platform — Linux kernel `nfsd` NFS server (in-kernel since 2.2; the dominant NFSv3 / NFSv4.x server on Linux, exports configured via `/etc/exports` + `exportfs`): product-fndn crate (Config + Error). Sister to product-lnx-srv-nfs-ganesha + product-lnx-clt-nfs."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

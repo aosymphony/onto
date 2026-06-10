@@ -1,6 +1,6 @@
 //! # vendor-controlm
 //!
-//! Vendor-fdn crate for **BMC Control-M** — folders, smart
+//! Vendor-fndn crate for **BMC Control-M** — folders, smart
 //! folders, jobs, calendars, static + quantitative resources, hosts,
 //! events, connection profiles, AutoEdit variables, sites, and
 //! application groups via the Control-M/Automation API.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

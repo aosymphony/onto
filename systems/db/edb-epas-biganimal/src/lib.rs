@@ -1,6 +1,6 @@
 //! # product-edb-epas-biganimal
 //!
-//! Vendor: EnterpriseDB (EDB). Product-fdn crate for
+//! Vendor: EnterpriseDB (EDB). Product-fndn crate for
 //! **EDB BigAnimal** — EDB's managed-service offering of EPAS
 //! (and community Postgres) on AWS / Azure / GCP. Distinct
 //! fabric from on-prem [`product-edb-epas`]: same engine, very

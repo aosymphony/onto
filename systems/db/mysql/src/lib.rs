@@ -1,6 +1,6 @@
 //! # product-mysql
 //!
-//! Vendor: Oracle Corporation. Product-fdn crate for
+//! Vendor: Oracle Corporation. Product-fndn crate for
 //! **MySQL** — discovered via the `mysql` / `mysqldump` CLI
 //! tools. Auth lives in the DSN per MySQL convention; CLI
 //! credentials can also come from `~/.my.cnf`.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

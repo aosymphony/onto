@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-srv-nfs-ganesha"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — NFS-Ganesha userspace NFS server (FSAL plug-ins to back exports by Ceph / GlusterFS / GPFS / Lustre / RGW / VFS — the standard NFS gateway in front of object + cluster filesystems): product-fdn crate (Config + Error). Sister to product-lnx-srv-nfs-kernel + product-lnx-clt-nfs."
+description  = "AO Platform — NFS-Ganesha userspace NFS server (FSAL plug-ins to back exports by Ceph / GlusterFS / GPFS / Lustre / RGW / VFS — the standard NFS gateway in front of object + cluster filesystems): product-fndn crate (Config + Error). Sister to product-lnx-srv-nfs-kernel + product-lnx-clt-nfs."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

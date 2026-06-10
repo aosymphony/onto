@@ -1,6 +1,6 @@
 //! # vendor-airflow
 //!
-//! Vendor-fdn crate for **Apache Airflow** — DAG-oriented
+//! Vendor-fndn crate for **Apache Airflow** — DAG-oriented
 //! workflow scheduler with REST API at `/api/v1/*` (Airflow 2.x) or
 //! `/api/v2/*` (Airflow 3.x). DAG/Task/DagRun/Connection map to AO
 //! WorkflowKinds Definition / Task / Run / Connection.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 /// Airflow connection parameters.
 #[derive(Debug, Clone, Serialize, Deserialize)]

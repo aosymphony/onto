@@ -2,7 +2,7 @@
 name = "systems-net-fortinet"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — Fortinet — FortiOS (FortiGate firewalls + FortiSwitch + FortiAP + FortiManager); REST API + CLI.: product-fdn crate (Config + Auth + Error)."
+description  = "AO Platform — Fortinet — FortiOS (FortiGate firewalls + FortiSwitch + FortiAP + FortiManager); REST API + CLI.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }

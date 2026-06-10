@@ -2,7 +2,7 @@
 name = "systems-db-mariadb"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — MariaDB: product-fdn crate (Config, ObjectKind, Error). Shell-based via mariadb/mariadb-dump; uses ExecutorKind."
+description  = "AO Platform — MariaDB: product-fndn crate (Config, ObjectKind, Error). Shell-based via mariadb/mariadb-dump; uses ExecutorKind."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -12,6 +12,6 @@ name = "systems_db_mariadb"
 path = "src/lib.rs"
 
 [dependencies]
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

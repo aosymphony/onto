@@ -1,6 +1,6 @@
 //! # product-ontap
 //!
-//! Vendor: NetApp Inc. Product-fdn crate for **ONTAP** —
+//! Vendor: NetApp Inc. Product-fndn crate for **ONTAP** —
 //! REST 2.x at `/api/...`. Native auth is HTTP Basic against the
 //! cluster management URL; `svm_filter` scopes extraction to a
 //! single SVM.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -38,13 +38,13 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fdn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fdn_asset::StorAttribute] = &[
-    fdn_asset::StorAttribute::Block,
-    fdn_asset::StorAttribute::File,
-    fdn_asset::StorAttribute::Object,
-    fdn_asset::StorAttribute::Multiprotocol,
-    fdn_asset::StorAttribute::Unified,
-    fdn_asset::StorAttribute::Appliance,
-    fdn_asset::StorAttribute::Enterprise,
+/// [`fndn_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
+    fndn_asset::StorAttribute::Block,
+    fndn_asset::StorAttribute::File,
+    fndn_asset::StorAttribute::Object,
+    fndn_asset::StorAttribute::Multiprotocol,
+    fndn_asset::StorAttribute::Unified,
+    fndn_asset::StorAttribute::Appliance,
+    fndn_asset::StorAttribute::Enterprise,
 ];

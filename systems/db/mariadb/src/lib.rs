@@ -1,6 +1,6 @@
 //! # product-mariadb
 //!
-//! Vendor: MariaDB Fdn. Product-fdn crate for
+//! Vendor: MariaDB Fndn. Product-fndn crate for
 //! **MariaDB** — discovered via the `mariadb` / `mariadb-dump`
 //! CLI tools (or `mysql`-compat shims).
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::ExecutorKind;
+pub use fndn_asset::ExecutorKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

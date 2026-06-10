@@ -1,7 +1,7 @@
 //! # product-pg-aurora
 //!
 //! Vendor: AWS (hosting an AWS-engineered Postgres-compatible
-//! engine). Product-fdn crate for **AWS Aurora Postgres** —
+//! engine). Product-fndn crate for **AWS Aurora Postgres** —
 //! wire-compatible with Postgres but storage-decoupled (6-way
 //! replicated Aurora storage layer). Distinct product line from
 //! on-prem [`product-postgres`] and from sibling cloud-hosted

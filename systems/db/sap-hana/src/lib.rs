@@ -1,6 +1,6 @@
 //! # product-sap-hana
 //!
-//! Vendor: SAP. Product-fdn crate for **SAP HANA** —
+//! Vendor: SAP. Product-fndn crate for **SAP HANA** —
 //! the in-memory column-store DB at the heart of S/4HANA. Wire
 //! interface is HANA SQL via `hdbsql`. Single-tenant systems
 //! address the SystemDB on port 30015 (`3<inst>15`); multi-tenant

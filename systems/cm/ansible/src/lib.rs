@@ -1,6 +1,6 @@
 //! # product-ansible
 //!
-//! Product-fdn crate for **Red Hat Ansible Automation Platform**
+//! Product-fndn crate for **Red Hat Ansible Automation Platform**
 //! (formerly Ansible Tower / AWX). Discovery operates against
 //! `<base>/api/v2/...`. Auth is HTTP Basic or Bearer (OAuth2 token).
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

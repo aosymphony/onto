@@ -1,6 +1,6 @@
 //! # product-servicenow-flow
 //!
-//! Vendor: ServiceNow Inc. Product-fdn crate for the
+//! Vendor: ServiceNow Inc. Product-fndn crate for the
 //! ServiceNow Flow Designer — the citizen-automation entry point on
 //! the ServiceNow Now Platform. Native auth is Basic over the
 //! ServiceNow Table API.
@@ -15,7 +15,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -2,7 +2,7 @@
 name = "systems-fs-lnx-clt-sshfs"
 version      = { workspace = true }
 edition      = { workspace = true }
-description  = "AO Platform — SSHFS client (FUSE filesystem layered over SFTP — has no separate FS server, mounts any SSH host with SFTP enabled): product-fdn crate (Config + Error). No -server sister: the server side is a stock SSH daemon (sshd), modelled outside the fs/ family."
+description  = "AO Platform — SSHFS client (FUSE filesystem layered over SFTP — has no separate FS server, mounts any SSH host with SFTP enabled): product-fndn crate (Config + Error). No -server sister: the server side is a stock SSH daemon (sshd), modelled outside the fs/ family."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fdn-asset = { git = "https://github.com/bs2910/ao-fdn.git", tag = "v0.2.3" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.2.3" }

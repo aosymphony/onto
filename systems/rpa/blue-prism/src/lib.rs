@@ -1,6 +1,6 @@
 //! # product-blue-prism
 //!
-//! Vendor: SS&C Blue Prism. Product-fdn crate for the Blue
+//! Vendor: SS&C Blue Prism. Product-fndn crate for the Blue
 //! Prism RPA platform. Native auth is OAuth2 client-credentials
 //! (use `Auth::OAuth2`).
 
@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

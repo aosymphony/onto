@@ -1,6 +1,6 @@
 //! # product-jenkins
 //!
-//! Vendor-fdn crate for **Jenkins** — the open-source CI/CD
+//! Vendor-fndn crate for **Jenkins** — the open-source CI/CD
 //! automation server (with commercial distribution by CloudBees).
 //! Jenkins exposes a JSON REST API at every level of its UI tree:
 //! `<base>/api/json` for the controller, `<base>/job/<name>/api/json`
@@ -20,7 +20,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-ase
 //!
-//! Vendor: SAP (acquired Sybase 2010). Product-fdn crate
+//! Vendor: SAP (acquired Sybase 2010). Product-fndn crate
 //! for **Adaptive Server Enterprise** — formerly Sybase ASE,
 //! still widely deployed in financial-services / telco / public-
 //! sector estates. Wire interface is TDS via `isql`.

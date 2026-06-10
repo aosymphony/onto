@@ -1,6 +1,6 @@
 //! # product-terraform
 //!
-//! Product-fdn crate for **HashiCorp Terraform** / **HCP
+//! Product-fndn crate for **HashiCorp Terraform** / **HCP
 //! Terraform** (formerly Terraform Cloud / Terraform Enterprise).
 //! Discovery operates on the HCP Terraform v2 REST API at
 //! `<base>/api/v2/...` for managed deployments, or the local CLI
@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {

@@ -1,6 +1,6 @@
 //! # product-vsphere
 //!
-//! Vendor: Broadcom (formerly VMware). Product-fdn crate
+//! Vendor: Broadcom (formerly VMware). Product-fndn crate
 //! for VMware vSphere / vCenter — REST API at `/api/vcenter/*`.
 //! Native auth is Basic for session creation, then bearer session
 //! token; `Auth::Basic` is the most common starting state.
@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fdn_asset::HttpServiceAuth as Auth;
+pub use fndn_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
