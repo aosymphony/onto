@@ -65,7 +65,7 @@ plus `serde` / `thiserror`.
   reuse. Nothing else cross-repo.
 - **Depended on by:** the products that discover/extract/emit against
   external systems — `ao-emt`, `ao-etr`, `ao-dsc`, `ao-mft`, `ao-pct`
-  (and `ao-wod`) — each consuming the handful of `systems-*` crates for
+  (and `ao-wfd`) — each consuming the handful of `systems-*` crates for
   the products it integrates with.
 
 ## Build / test
