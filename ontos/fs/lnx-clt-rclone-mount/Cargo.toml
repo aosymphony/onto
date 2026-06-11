@@ -12,6 +12,7 @@ name = "ontos_fs_lnx_clt_rclone_mount"
 path = "src/lib.rs"
 
 [dependencies]
+onto-core.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
 fndn-asset.workspace = true

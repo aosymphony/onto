@@ -143,3 +143,15 @@ pub enum Error {
     #[error("malformed config: {0}")]
     Config(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-saas-jira",
+    category: "saas",
+    vendor: "jira",
+    object_kinds: &[],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Extractable, fndn_asset::KnownCapability::Migratable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Extract, fndn_asset::KnownAction::Migrate],
+    links: &[],
+}}

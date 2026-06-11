@@ -69,3 +69,15 @@ pub enum Error {
     #[error("malformed config: {0}")]
     Config(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-objstor-srv-weka-s3",
+    category: "objstor",
+    vendor: "srv-weka-s3",
+    object_kinds: &[fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Bucket)],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Pack, fndn_asset::KnownAction::Unpack],
+    links: &[fndn_asset::RelationshipKind::HostedOn],
+}}

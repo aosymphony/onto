@@ -65,3 +65,15 @@ pub enum Error {
     #[error("malformed config: {0}")]
     Config(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-wl-moab",
+    category: "wl",
+    vendor: "moab",
+    object_kinds: &[],
+    capabilities: &[fndn_asset::KnownCapability::Schedulable, fndn_asset::KnownCapability::WorkloadManageable],
+    actions: &[fndn_asset::KnownAction::Schedule, fndn_asset::KnownAction::ManageWorkload],
+    links: &[],
+}}

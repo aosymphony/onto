@@ -38,3 +38,15 @@ pub enum Error {
     #[error("json ({0}): {1}")]
     Json(String, String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-vm-nutanix",
+    category: "vm",
+    vendor: "nutanix",
+    object_kinds: &[fndn_asset::AssetKind::Compute(fndn_asset::ComputeKind::VirtualMachine)],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable, fndn_asset::KnownCapability::Migratable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Migrate],
+    links: &[fndn_asset::RelationshipKind::HostedOn],
+}}

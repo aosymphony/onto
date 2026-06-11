@@ -15,3 +15,4 @@ path = "src/lib.rs"
 fndn-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
+onto-core.workspace = true

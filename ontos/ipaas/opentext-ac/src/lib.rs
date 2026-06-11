@@ -69,3 +69,15 @@ pub enum Error {
     #[error("opentext-ac http {status}: {message}")] HttpStatus { status: u16, message: String },
     #[error("opentext-ac auth rejected: {0}")] AuthRejected(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-ipaas-opentext-ac",
+    category: "ipaas",
+    vendor: "opentext-ac",
+    object_kinds: &[fndn_asset::AssetKind::Application(fndn_asset::ApplicationKind::Workflow(fndn_asset::WorkflowKind::Definition))],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Extractable, fndn_asset::KnownCapability::Migratable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Extract, fndn_asset::KnownAction::Migrate],
+    links: &[fndn_asset::RelationshipKind::HostedOn],
+}}

@@ -39,3 +39,15 @@ pub enum Error {
     #[error("malformed config: {0}")]
     Config(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-idp-auth0",
+    category: "idp",
+    vendor: "auth0",
+    object_kinds: &[],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable],
+    actions: &[fndn_asset::KnownAction::Discover],
+    links: &[],
+}}

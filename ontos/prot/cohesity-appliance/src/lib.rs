@@ -41,3 +41,15 @@ pub enum Error {
     #[error("malformed config: {0}")]
     Config(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-prot-cohesity-appliance",
+    category: "prot",
+    vendor: "cohesity-appliance",
+    object_kinds: &[fndn_asset::AssetKind::Application(fndn_asset::ApplicationKind::BackupSystem)],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect],
+    links: &[fndn_asset::RelationshipKind::HostedOn],
+}}

@@ -12,6 +12,7 @@ name = "ontos_stor_dell_centera"
 path = "src/lib.rs"
 
 [dependencies]
+onto-core.workspace = true
 fndn-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }
 serde_json.workspace = true

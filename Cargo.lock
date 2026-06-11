@@ -168,6 +168,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "inventory"
+version = "0.3.24"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a4f0c30c76f2f4ccee3fe55a2435f691ca00c0e4bd87abe4f4a851b1d4dac39b"
+dependencies = [
+ "rustversion",
+]
+
+[[package]]
 name = "itoa"
 version = "1.0.18"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -218,10 +227,331 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
+name = "onto-core"
+version = "0.6.0"
+dependencies = [
+ "fndn-asset",
+ "inventory",
+]
+
+[[package]]
+name = "onto-registry"
+version = "0.6.0"
+dependencies = [
+ "fndn-asset",
+ "onto-core",
+ "ontos-bpms-activiti",
+ "ontos-bpms-appian",
+ "ontos-bpms-bizagi",
+ "ontos-bpms-bonita",
+ "ontos-bpms-camunda",
+ "ontos-bpms-flowable",
+ "ontos-bpms-ibm-baw",
+ "ontos-bpms-jbpm",
+ "ontos-bpms-nintex",
+ "ontos-bpms-oracle-bpm",
+ "ontos-bpms-pega",
+ "ontos-bpms-sap-bpa",
+ "ontos-bpms-tibco-bpm",
+ "ontos-cache-aws-elasticache",
+ "ontos-cache-aws-memorydb",
+ "ontos-cache-azure-cache-for-redis",
+ "ontos-cache-dragonfly",
+ "ontos-cache-gcp-memorystore",
+ "ontos-cache-hazelcast",
+ "ontos-cache-keydb",
+ "ontos-cache-memcached",
+ "ontos-cache-redis",
+ "ontos-cloud-alibaba-cloud",
+ "ontos-cloud-aws",
+ "ontos-cloud-azure",
+ "ontos-cloud-digitalocean",
+ "ontos-cloud-gcp",
+ "ontos-cloud-ibm-cloud",
+ "ontos-cloud-linode",
+ "ontos-cloud-oci",
+ "ontos-cm-ansible",
+ "ontos-cm-chef",
+ "ontos-cm-puppet",
+ "ontos-cm-salt",
+ "ontos-db-ase",
+ "ontos-db-cassandra",
+ "ontos-db-db2",
+ "ontos-db-db2-zos",
+ "ontos-db-edb-epas",
+ "ontos-db-edb-epas-biganimal",
+ "ontos-db-greenplum",
+ "ontos-db-informix",
+ "ontos-db-mariadb",
+ "ontos-db-mariadb-galera",
+ "ontos-db-maxdb",
+ "ontos-db-mongodb",
+ "ontos-db-mongodb-atlas",
+ "ontos-db-mssql",
+ "ontos-db-mssql-azure",
+ "ontos-db-mssql-managed-instance",
+ "ontos-db-mssql-rds",
+ "ontos-db-mysql",
+ "ontos-db-mysql-aurora",
+ "ontos-db-mysql-azureflex",
+ "ontos-db-mysql-cloudsql",
+ "ontos-db-mysql-rds",
+ "ontos-db-ora-adb",
+ "ontos-db-ora-exa",
+ "ontos-db-ora-oda",
+ "ontos-db-oracle",
+ "ontos-db-pg-aurora",
+ "ontos-db-pg-cloudsql",
+ "ontos-db-pg-flexible",
+ "ontos-db-pg-rds",
+ "ontos-db-postgres",
+ "ontos-db-sap-hana",
+ "ontos-fabric-cxl",
+ "ontos-fabric-infiniband",
+ "ontos-fabric-nvlink",
+ "ontos-fabric-nvswitch",
+ "ontos-fabric-omnipath",
+ "ontos-fabric-roce",
+ "ontos-fabric-slingshot",
+ "ontos-fs-ddn-clt-lustre",
+ "ontos-fs-ddn-srv-lustre",
+ "ontos-fs-hpe-clt-lustre",
+ "ontos-fs-hpe-srv-lustre",
+ "ontos-fs-lnx-btrfs",
+ "ontos-fs-lnx-clt-9p",
+ "ontos-fs-lnx-clt-beegfs",
+ "ontos-fs-lnx-clt-ceph",
+ "ontos-fs-lnx-clt-ceph-fuse",
+ "ontos-fs-lnx-clt-gpfs",
+ "ontos-fs-lnx-clt-lustre",
+ "ontos-fs-lnx-clt-nfs",
+ "ontos-fs-lnx-clt-nss-ncp",
+ "ontos-fs-lnx-clt-rclone-mount",
+ "ontos-fs-lnx-clt-smb-kcifs",
+ "ontos-fs-lnx-clt-smb-smbc",
+ "ontos-fs-lnx-clt-sshfs",
+ "ontos-fs-lnx-clt-vast",
+ "ontos-fs-lnx-clt-vdura",
+ "ontos-fs-lnx-clt-webdav",
+ "ontos-fs-lnx-clt-wekafs",
+ "ontos-fs-lnx-ext4",
+ "ontos-fs-lnx-f2fs",
+ "ontos-fs-lnx-srv-9p",
+ "ontos-fs-lnx-srv-beegfs",
+ "ontos-fs-lnx-srv-ceph-nfs",
+ "ontos-fs-lnx-srv-ceph-smb",
+ "ontos-fs-lnx-srv-gpfs",
+ "ontos-fs-lnx-srv-lustre",
+ "ontos-fs-lnx-srv-nfs-ganesha",
+ "ontos-fs-lnx-srv-nfs-kernel",
+ "ontos-fs-lnx-srv-nss",
+ "ontos-fs-lnx-srv-smb-ksmbd",
+ "ontos-fs-lnx-srv-smb-samba",
+ "ontos-fs-lnx-srv-vast-mp-nfs",
+ "ontos-fs-lnx-srv-vast-mp-smb",
+ "ontos-fs-lnx-srv-vdura-mp-directflow",
+ "ontos-fs-lnx-srv-vdura-mp-nfs",
+ "ontos-fs-lnx-srv-vdura-mp-smb",
+ "ontos-fs-lnx-srv-webdav-apache-mod-dav",
+ "ontos-fs-lnx-srv-webdav-lighttpd-dav",
+ "ontos-fs-lnx-srv-webdav-nginx-dav",
+ "ontos-fs-lnx-srv-wekafs",
+ "ontos-fs-lnx-srv-wekafs-nfs",
+ "ontos-fs-lnx-srv-wekafs-smb",
+ "ontos-fs-lnx-tmpfs",
+ "ontos-fs-lnx-vxcfs",
+ "ontos-fs-lnx-vxfs",
+ "ontos-fs-lnx-xfs",
+ "ontos-fs-lnx-zfs",
+ "ontos-fs-mac-apfs",
+ "ontos-fs-mac-hfs-plus",
+ "ontos-fs-sol-zfs",
+ "ontos-fs-srv-onefs-mp-nfs",
+ "ontos-fs-srv-onefs-mp-smb",
+ "ontos-fs-srv-qumulo-mp-nfs",
+ "ontos-fs-srv-qumulo-mp-smb",
+ "ontos-fs-srv-weka-appliance-fs",
+ "ontos-fs-srv-weka-appliance-nfs",
+ "ontos-fs-srv-weka-appliance-smb",
+ "ontos-fs-win-exfat",
+ "ontos-fs-win-ntfs",
+ "ontos-fs-win-refs",
+ "ontos-iac-bicep",
+ "ontos-iac-cloudformation",
+ "ontos-iac-opentofu",
+ "ontos-iac-pulumi",
+ "ontos-iac-terraform",
+ "ontos-idp-auth0",
+ "ontos-idp-aws-cognito",
+ "ontos-idp-gcp-identity-platform",
+ "ontos-idp-keycloak",
+ "ontos-idp-microsoft-entra-id",
+ "ontos-idp-okta",
+ "ontos-idp-onelogin",
+ "ontos-idp-ping-identity",
+ "ontos-ipaas-make",
+ "ontos-ipaas-n8n",
+ "ontos-ipaas-opentext-ac",
+ "ontos-ipaas-power-automate",
+ "ontos-ipaas-servicenow-flow",
+ "ontos-ipaas-zapier",
+ "ontos-mftr-axway",
+ "ontos-mftr-bmc",
+ "ontos-mftr-cleo",
+ "ontos-mftr-coviant",
+ "ontos-mftr-globalscape",
+ "ontos-mftr-ibm-sfg",
+ "ontos-mftr-jscape",
+ "ontos-mftr-solarwinds",
+ "ontos-mftr-stonebranch",
+ "ontos-msg-activemq",
+ "ontos-msg-aws-eventbridge",
+ "ontos-msg-aws-kinesis",
+ "ontos-msg-aws-sns",
+ "ontos-msg-aws-sqs",
+ "ontos-msg-azure-event-grid",
+ "ontos-msg-azure-event-hubs",
+ "ontos-msg-azure-service-bus",
+ "ontos-msg-gcp-pubsub",
+ "ontos-msg-ibm-mq",
+ "ontos-msg-kafka",
+ "ontos-msg-nats",
+ "ontos-msg-pulsar",
+ "ontos-msg-rabbitmq",
+ "ontos-net-arista",
+ "ontos-net-cisco",
+ "ontos-net-cumulus",
+ "ontos-net-f5",
+ "ontos-net-fortinet",
+ "ontos-net-juniper",
+ "ontos-net-palo-alto",
+ "ontos-net-sonicwall",
+ "ontos-objstor-azure-blob",
+ "ontos-objstor-gcp-cloud-storage",
+ "ontos-objstor-lnx-srv-ceph-rgw",
+ "ontos-objstor-lnx-srv-vast-mp-s3",
+ "ontos-objstor-lnx-srv-vdura-mp-s3",
+ "ontos-objstor-lnx-srv-wekafs-s3",
+ "ontos-objstor-s3",
+ "ontos-objstor-srv-hcp-appliance",
+ "ontos-objstor-srv-hcp-cloud",
+ "ontos-objstor-srv-hcp-ucp",
+ "ontos-objstor-srv-hcp-vm",
+ "ontos-objstor-srv-onefs-mp-s3",
+ "ontos-objstor-srv-qumulo-mp-s3",
+ "ontos-objstor-srv-weka-s3",
+ "ontos-obsy-datadog",
+ "ontos-obsy-grafana",
+ "ontos-obsy-kibana",
+ "ontos-obsy-perses",
+ "ontos-obsy-splunk",
+ "ontos-orc-aks",
+ "ontos-orc-eks",
+ "ontos-orc-gke",
+ "ontos-orc-k3s",
+ "ontos-orc-kubernetes",
+ "ontos-orc-nomad",
+ "ontos-orc-oke",
+ "ontos-orc-openshift",
+ "ontos-orc-rancher",
+ "ontos-prot-acronis",
+ "ontos-prot-arcserve",
+ "ontos-prot-avamar",
+ "ontos-prot-avamar-appliance",
+ "ontos-prot-cohesity",
+ "ontos-prot-cohesity-appliance",
+ "ontos-prot-commvault",
+ "ontos-prot-commvault-appliance",
+ "ontos-prot-datto",
+ "ontos-prot-datto-appliance",
+ "ontos-prot-networker",
+ "ontos-prot-rubrik",
+ "ontos-prot-rubrik-appliance",
+ "ontos-prot-spectrum-protect",
+ "ontos-prot-veeam",
+ "ontos-prot-veritas-netbackup",
+ "ontos-prot-veritas-netbackup-appliance",
+ "ontos-rpa-automation-anywhere",
+ "ontos-rpa-blue-prism",
+ "ontos-rpa-ibm-rpa",
+ "ontos-rpa-nice-apa",
+ "ontos-rpa-pega-rpa",
+ "ontos-rpa-power-automate-desktop",
+ "ontos-rpa-tungsten",
+ "ontos-rpa-uipath",
+ "ontos-rpa-workfusion",
+ "ontos-saas-confluence",
+ "ontos-saas-google-workspace",
+ "ontos-saas-jira",
+ "ontos-saas-m365",
+ "ontos-saas-salesforce",
+ "ontos-saas-slack",
+ "ontos-stor-brocade-san",
+ "ontos-stor-ceph",
+ "ontos-stor-cisco-mds",
+ "ontos-stor-ddn-lustre",
+ "ontos-stor-dell-centera",
+ "ontos-stor-dell-powerscale",
+ "ontos-stor-fujitsu-eternus",
+ "ontos-stor-hitachi-hnas",
+ "ontos-stor-hpe-clusterstor",
+ "ontos-stor-huawei-oceanstor-dorado",
+ "ontos-stor-huawei-oceanstor-pacific",
+ "ontos-stor-ibm-storage-scale",
+ "ontos-stor-netapp-ontap",
+ "ontos-stor-pure-flasharray",
+ "ontos-stor-pure-flashblade",
+ "ontos-stor-qumulo",
+ "ontos-stor-vast",
+ "ontos-stor-vdura",
+ "ontos-stor-weka",
+ "ontos-vm-hyperv",
+ "ontos-vm-kubevirt",
+ "ontos-vm-libvirt",
+ "ontos-vm-nutanix",
+ "ontos-vm-proxmox",
+ "ontos-vm-vsphere",
+ "ontos-wf-cicd-github-actions",
+ "ontos-wf-cicd-gitlab",
+ "ontos-wf-cicd-jenkins",
+ "ontos-wf-dag-airflow",
+ "ontos-wf-dag-astro",
+ "ontos-wf-dag-aws-mwaa",
+ "ontos-wf-dag-azure-data-factory",
+ "ontos-wf-dag-dagster",
+ "ontos-wf-dag-dolphinscheduler",
+ "ontos-wf-dag-gcp-cloud-composer",
+ "ontos-wf-dag-kestra",
+ "ontos-wf-dag-prefect",
+ "ontos-wf-itom-opentext-oo",
+ "ontos-wf-job-activebatch",
+ "ontos-wf-job-anow",
+ "ontos-wf-job-automic",
+ "ontos-wf-job-autosys",
+ "ontos-wf-job-ca-wla",
+ "ontos-wf-job-controlm",
+ "ontos-wf-job-flux",
+ "ontos-wf-job-hcl",
+ "ontos-wf-job-iwa",
+ "ontos-wf-job-redwood",
+ "ontos-wf-job-stonebranch",
+ "ontos-wf-job-tidal",
+ "ontos-wl-altair-grid-engine",
+ "ontos-wl-aws-batch",
+ "ontos-wl-htcondor",
+ "ontos-wl-lsf",
+ "ontos-wl-moab",
+ "ontos-wl-openpbs",
+ "ontos-wl-pbs-pro",
+ "ontos-wl-slurm",
+]
+
+[[package]]
 name = "ontos-bpms-activiti"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -231,6 +561,7 @@ name = "ontos-bpms-appian"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -240,6 +571,7 @@ name = "ontos-bpms-bizagi"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -249,6 +581,7 @@ name = "ontos-bpms-bonita"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -258,6 +591,7 @@ name = "ontos-bpms-camunda"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -267,6 +601,7 @@ name = "ontos-bpms-flowable"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -276,6 +611,7 @@ name = "ontos-bpms-ibm-baw"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -285,6 +621,7 @@ name = "ontos-bpms-jbpm"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -294,6 +631,7 @@ name = "ontos-bpms-nintex"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -303,6 +641,7 @@ name = "ontos-bpms-oracle-bpm"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -312,6 +651,7 @@ name = "ontos-bpms-pega"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -321,6 +661,7 @@ name = "ontos-bpms-sap-bpa"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -330,6 +671,7 @@ name = "ontos-bpms-tibco-bpm"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -338,6 +680,8 @@ dependencies = [
 name = "ontos-cache-aws-elasticache"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -346,6 +690,8 @@ dependencies = [
 name = "ontos-cache-aws-memorydb"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -354,6 +700,8 @@ dependencies = [
 name = "ontos-cache-azure-cache-for-redis"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -362,6 +710,8 @@ dependencies = [
 name = "ontos-cache-dragonfly"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -370,6 +720,8 @@ dependencies = [
 name = "ontos-cache-gcp-memorystore"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -378,6 +730,8 @@ dependencies = [
 name = "ontos-cache-hazelcast"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -386,6 +740,8 @@ dependencies = [
 name = "ontos-cache-keydb"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -394,6 +750,8 @@ dependencies = [
 name = "ontos-cache-memcached"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -402,6 +760,8 @@ dependencies = [
 name = "ontos-cache-redis"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -410,6 +770,8 @@ dependencies = [
 name = "ontos-cloud-alibaba-cloud"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -418,6 +780,8 @@ dependencies = [
 name = "ontos-cloud-aws"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -426,6 +790,8 @@ dependencies = [
 name = "ontos-cloud-azure"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -434,6 +800,8 @@ dependencies = [
 name = "ontos-cloud-digitalocean"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -442,6 +810,8 @@ dependencies = [
 name = "ontos-cloud-gcp"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -450,6 +820,8 @@ dependencies = [
 name = "ontos-cloud-ibm-cloud"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -458,6 +830,8 @@ dependencies = [
 name = "ontos-cloud-linode"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -466,6 +840,8 @@ dependencies = [
 name = "ontos-cloud-oci"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -475,6 +851,7 @@ name = "ontos-cm-ansible"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -484,6 +861,7 @@ name = "ontos-cm-chef"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -493,6 +871,7 @@ name = "ontos-cm-puppet"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -502,6 +881,7 @@ name = "ontos-cm-salt"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -510,6 +890,8 @@ dependencies = [
 name = "ontos-db-ase"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -518,6 +900,8 @@ dependencies = [
 name = "ontos-db-cassandra"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -527,6 +911,7 @@ name = "ontos-db-db2"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -535,6 +920,8 @@ dependencies = [
 name = "ontos-db-db2-zos"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -544,6 +931,7 @@ name = "ontos-db-edb-epas"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -552,6 +940,8 @@ dependencies = [
 name = "ontos-db-edb-epas-biganimal"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -560,6 +950,8 @@ dependencies = [
 name = "ontos-db-greenplum"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -568,6 +960,8 @@ dependencies = [
 name = "ontos-db-informix"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -577,6 +971,7 @@ name = "ontos-db-mariadb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -585,6 +980,8 @@ dependencies = [
 name = "ontos-db-mariadb-galera"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -593,6 +990,8 @@ dependencies = [
 name = "ontos-db-maxdb"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -602,6 +1001,7 @@ name = "ontos-db-mongodb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -610,6 +1010,8 @@ dependencies = [
 name = "ontos-db-mongodb-atlas"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -619,6 +1021,7 @@ name = "ontos-db-mssql"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -627,6 +1030,8 @@ dependencies = [
 name = "ontos-db-mssql-azure"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -635,6 +1040,8 @@ dependencies = [
 name = "ontos-db-mssql-managed-instance"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -643,6 +1050,8 @@ dependencies = [
 name = "ontos-db-mssql-rds"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -652,6 +1061,7 @@ name = "ontos-db-mysql"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -660,6 +1070,8 @@ dependencies = [
 name = "ontos-db-mysql-aurora"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -668,6 +1080,8 @@ dependencies = [
 name = "ontos-db-mysql-azureflex"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -676,6 +1090,8 @@ dependencies = [
 name = "ontos-db-mysql-cloudsql"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -684,6 +1100,8 @@ dependencies = [
 name = "ontos-db-mysql-rds"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -692,6 +1110,8 @@ dependencies = [
 name = "ontos-db-ora-adb"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -700,6 +1120,8 @@ dependencies = [
 name = "ontos-db-ora-exa"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -708,6 +1130,8 @@ dependencies = [
 name = "ontos-db-ora-oda"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -717,6 +1141,7 @@ name = "ontos-db-oracle"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -725,6 +1150,8 @@ dependencies = [
 name = "ontos-db-pg-aurora"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -733,6 +1160,8 @@ dependencies = [
 name = "ontos-db-pg-cloudsql"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -741,6 +1170,8 @@ dependencies = [
 name = "ontos-db-pg-flexible"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -749,6 +1180,8 @@ dependencies = [
 name = "ontos-db-pg-rds"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -758,6 +1191,7 @@ name = "ontos-db-postgres"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -766,6 +1200,8 @@ dependencies = [
 name = "ontos-db-sap-hana"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -774,6 +1210,8 @@ dependencies = [
 name = "ontos-fabric-cxl"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -782,6 +1220,8 @@ dependencies = [
 name = "ontos-fabric-infiniband"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -790,6 +1230,8 @@ dependencies = [
 name = "ontos-fabric-nvlink"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -798,6 +1240,8 @@ dependencies = [
 name = "ontos-fabric-nvswitch"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -806,6 +1250,8 @@ dependencies = [
 name = "ontos-fabric-omnipath"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -814,6 +1260,8 @@ dependencies = [
 name = "ontos-fabric-roce"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -822,6 +1270,8 @@ dependencies = [
 name = "ontos-fabric-slingshot"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -831,6 +1281,7 @@ name = "ontos-fs-ddn-clt-lustre"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -840,6 +1291,7 @@ name = "ontos-fs-ddn-srv-lustre"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -849,6 +1301,7 @@ name = "ontos-fs-hpe-clt-lustre"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -858,6 +1311,7 @@ name = "ontos-fs-hpe-srv-lustre"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -867,6 +1321,7 @@ name = "ontos-fs-lnx-btrfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -876,6 +1331,7 @@ name = "ontos-fs-lnx-clt-9p"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -885,6 +1341,7 @@ name = "ontos-fs-lnx-clt-beegfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -894,6 +1351,7 @@ name = "ontos-fs-lnx-clt-ceph"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -903,6 +1361,7 @@ name = "ontos-fs-lnx-clt-ceph-fuse"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -912,6 +1371,7 @@ name = "ontos-fs-lnx-clt-gpfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -921,6 +1381,7 @@ name = "ontos-fs-lnx-clt-lustre"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -930,6 +1391,7 @@ name = "ontos-fs-lnx-clt-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -939,6 +1401,7 @@ name = "ontos-fs-lnx-clt-nss-ncp"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -948,6 +1411,7 @@ name = "ontos-fs-lnx-clt-rclone-mount"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -957,6 +1421,7 @@ name = "ontos-fs-lnx-clt-smb-kcifs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -966,6 +1431,7 @@ name = "ontos-fs-lnx-clt-smb-smbc"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -975,6 +1441,7 @@ name = "ontos-fs-lnx-clt-sshfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -984,6 +1451,7 @@ name = "ontos-fs-lnx-clt-vast"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -993,6 +1461,7 @@ name = "ontos-fs-lnx-clt-vdura"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1002,6 +1471,7 @@ name = "ontos-fs-lnx-clt-webdav"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1011,6 +1481,7 @@ name = "ontos-fs-lnx-clt-wekafs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1020,6 +1491,7 @@ name = "ontos-fs-lnx-ext4"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1029,6 +1501,7 @@ name = "ontos-fs-lnx-f2fs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1038,6 +1511,7 @@ name = "ontos-fs-lnx-srv-9p"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1047,6 +1521,7 @@ name = "ontos-fs-lnx-srv-beegfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1056,6 +1531,7 @@ name = "ontos-fs-lnx-srv-ceph-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1065,6 +1541,7 @@ name = "ontos-fs-lnx-srv-ceph-smb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1074,6 +1551,7 @@ name = "ontos-fs-lnx-srv-gpfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1083,6 +1561,7 @@ name = "ontos-fs-lnx-srv-lustre"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1092,6 +1571,7 @@ name = "ontos-fs-lnx-srv-nfs-ganesha"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1101,6 +1581,7 @@ name = "ontos-fs-lnx-srv-nfs-kernel"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1110,6 +1591,7 @@ name = "ontos-fs-lnx-srv-nss"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1119,6 +1601,7 @@ name = "ontos-fs-lnx-srv-smb-ksmbd"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1128,6 +1611,7 @@ name = "ontos-fs-lnx-srv-smb-samba"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1137,6 +1621,7 @@ name = "ontos-fs-lnx-srv-vast-mp-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1146,6 +1631,7 @@ name = "ontos-fs-lnx-srv-vast-mp-smb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1155,6 +1641,7 @@ name = "ontos-fs-lnx-srv-vdura-mp-directflow"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1164,6 +1651,7 @@ name = "ontos-fs-lnx-srv-vdura-mp-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1173,6 +1661,7 @@ name = "ontos-fs-lnx-srv-vdura-mp-smb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1182,6 +1671,7 @@ name = "ontos-fs-lnx-srv-webdav-apache-mod-dav"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1191,6 +1681,7 @@ name = "ontos-fs-lnx-srv-webdav-lighttpd-dav"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1200,6 +1691,7 @@ name = "ontos-fs-lnx-srv-webdav-nginx-dav"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1209,6 +1701,7 @@ name = "ontos-fs-lnx-srv-wekafs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1218,6 +1711,7 @@ name = "ontos-fs-lnx-srv-wekafs-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1227,6 +1721,7 @@ name = "ontos-fs-lnx-srv-wekafs-smb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1236,6 +1731,7 @@ name = "ontos-fs-lnx-tmpfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1245,6 +1741,7 @@ name = "ontos-fs-lnx-vxcfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1254,6 +1751,7 @@ name = "ontos-fs-lnx-vxfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1263,6 +1761,7 @@ name = "ontos-fs-lnx-xfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1272,6 +1771,7 @@ name = "ontos-fs-lnx-zfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1281,6 +1781,7 @@ name = "ontos-fs-mac-apfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1290,6 +1791,7 @@ name = "ontos-fs-mac-hfs-plus"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1299,6 +1801,7 @@ name = "ontos-fs-sol-zfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1308,6 +1811,7 @@ name = "ontos-fs-srv-onefs-mp-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1317,6 +1821,7 @@ name = "ontos-fs-srv-onefs-mp-smb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1326,6 +1831,7 @@ name = "ontos-fs-srv-qumulo-mp-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1335,6 +1841,7 @@ name = "ontos-fs-srv-qumulo-mp-smb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1344,6 +1851,7 @@ name = "ontos-fs-srv-weka-appliance-fs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1353,6 +1861,7 @@ name = "ontos-fs-srv-weka-appliance-nfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1362,6 +1871,7 @@ name = "ontos-fs-srv-weka-appliance-smb"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1371,6 +1881,7 @@ name = "ontos-fs-win-exfat"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1380,6 +1891,7 @@ name = "ontos-fs-win-ntfs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1389,6 +1901,7 @@ name = "ontos-fs-win-refs"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1398,6 +1911,7 @@ name = "ontos-iac-bicep"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1407,6 +1921,7 @@ name = "ontos-iac-cloudformation"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1416,6 +1931,7 @@ name = "ontos-iac-opentofu"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1425,6 +1941,7 @@ name = "ontos-iac-pulumi"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1434,6 +1951,7 @@ name = "ontos-iac-terraform"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1442,6 +1960,8 @@ dependencies = [
 name = "ontos-idp-auth0"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1450,6 +1970,8 @@ dependencies = [
 name = "ontos-idp-aws-cognito"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1458,6 +1980,8 @@ dependencies = [
 name = "ontos-idp-gcp-identity-platform"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1466,6 +1990,8 @@ dependencies = [
 name = "ontos-idp-keycloak"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1474,6 +2000,8 @@ dependencies = [
 name = "ontos-idp-microsoft-entra-id"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1482,6 +2010,8 @@ dependencies = [
 name = "ontos-idp-okta"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1490,6 +2020,8 @@ dependencies = [
 name = "ontos-idp-onelogin"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1498,6 +2030,8 @@ dependencies = [
 name = "ontos-idp-ping-identity"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1507,6 +2041,7 @@ name = "ontos-ipaas-make"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1516,6 +2051,7 @@ name = "ontos-ipaas-n8n"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1525,6 +2061,7 @@ name = "ontos-ipaas-opentext-ac"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1534,6 +2071,7 @@ name = "ontos-ipaas-power-automate"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1543,6 +2081,7 @@ name = "ontos-ipaas-servicenow-flow"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1552,6 +2091,7 @@ name = "ontos-ipaas-zapier"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1561,6 +2101,7 @@ name = "ontos-mftr-axway"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1570,6 +2111,7 @@ name = "ontos-mftr-bmc"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1579,6 +2121,7 @@ name = "ontos-mftr-cleo"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1588,6 +2131,7 @@ name = "ontos-mftr-coviant"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1597,6 +2141,7 @@ name = "ontos-mftr-globalscape"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1606,6 +2151,7 @@ name = "ontos-mftr-ibm-sfg"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1615,6 +2161,7 @@ name = "ontos-mftr-jscape"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1624,6 +2171,7 @@ name = "ontos-mftr-solarwinds"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1633,6 +2181,7 @@ name = "ontos-mftr-stonebranch"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1641,6 +2190,8 @@ dependencies = [
 name = "ontos-msg-activemq"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1649,6 +2200,8 @@ dependencies = [
 name = "ontos-msg-aws-eventbridge"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1657,6 +2210,8 @@ dependencies = [
 name = "ontos-msg-aws-kinesis"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1665,6 +2220,8 @@ dependencies = [
 name = "ontos-msg-aws-sns"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1673,6 +2230,8 @@ dependencies = [
 name = "ontos-msg-aws-sqs"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1681,6 +2240,8 @@ dependencies = [
 name = "ontos-msg-azure-event-grid"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1689,6 +2250,8 @@ dependencies = [
 name = "ontos-msg-azure-event-hubs"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1697,6 +2260,8 @@ dependencies = [
 name = "ontos-msg-azure-service-bus"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1705,6 +2270,8 @@ dependencies = [
 name = "ontos-msg-gcp-pubsub"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1713,6 +2280,8 @@ dependencies = [
 name = "ontos-msg-ibm-mq"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1721,6 +2290,8 @@ dependencies = [
 name = "ontos-msg-kafka"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1729,6 +2300,8 @@ dependencies = [
 name = "ontos-msg-nats"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1737,6 +2310,8 @@ dependencies = [
 name = "ontos-msg-pulsar"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1746,6 +2321,7 @@ name = "ontos-msg-rabbitmq"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1754,6 +2330,8 @@ dependencies = [
 name = "ontos-net-arista"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1762,6 +2340,8 @@ dependencies = [
 name = "ontos-net-cisco"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1770,6 +2350,8 @@ dependencies = [
 name = "ontos-net-cumulus"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1778,6 +2360,8 @@ dependencies = [
 name = "ontos-net-f5"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1786,6 +2370,8 @@ dependencies = [
 name = "ontos-net-fortinet"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1794,6 +2380,8 @@ dependencies = [
 name = "ontos-net-juniper"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1802,6 +2390,8 @@ dependencies = [
 name = "ontos-net-palo-alto"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1810,6 +2400,8 @@ dependencies = [
 name = "ontos-net-sonicwall"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1818,6 +2410,8 @@ dependencies = [
 name = "ontos-objstor-azure-blob"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
 ]
 
@@ -1825,6 +2419,8 @@ dependencies = [
 name = "ontos-objstor-gcp-cloud-storage"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
 ]
 
@@ -1833,6 +2429,7 @@ name = "ontos-objstor-lnx-srv-ceph-rgw"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1842,6 +2439,7 @@ name = "ontos-objstor-lnx-srv-vast-mp-s3"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1851,6 +2449,7 @@ name = "ontos-objstor-lnx-srv-vdura-mp-s3"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1860,6 +2459,7 @@ name = "ontos-objstor-lnx-srv-wekafs-s3"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1868,6 +2468,8 @@ dependencies = [
 name = "ontos-objstor-s3"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "quick-xml",
  "serde",
  "serde_json",
@@ -1878,6 +2480,7 @@ name = "ontos-objstor-srv-hcp-appliance"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1887,6 +2490,7 @@ name = "ontos-objstor-srv-hcp-cloud"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1896,6 +2500,7 @@ name = "ontos-objstor-srv-hcp-ucp"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1905,6 +2510,7 @@ name = "ontos-objstor-srv-hcp-vm"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1914,6 +2520,7 @@ name = "ontos-objstor-srv-onefs-mp-s3"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1923,6 +2530,7 @@ name = "ontos-objstor-srv-qumulo-mp-s3"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1932,6 +2540,7 @@ name = "ontos-objstor-srv-weka-s3"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1941,6 +2550,7 @@ name = "ontos-obsy-datadog"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1950,6 +2560,7 @@ name = "ontos-obsy-grafana"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1959,6 +2570,7 @@ name = "ontos-obsy-kibana"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1968,6 +2580,7 @@ name = "ontos-obsy-perses"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1977,6 +2590,7 @@ name = "ontos-obsy-splunk"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1986,6 +2600,7 @@ name = "ontos-orc-aks"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -1995,6 +2610,7 @@ name = "ontos-orc-eks"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2004,6 +2620,7 @@ name = "ontos-orc-gke"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2013,6 +2630,7 @@ name = "ontos-orc-k3s"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2022,6 +2640,7 @@ name = "ontos-orc-kubernetes"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2031,6 +2650,7 @@ name = "ontos-orc-nomad"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2040,6 +2660,7 @@ name = "ontos-orc-oke"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2049,6 +2670,7 @@ name = "ontos-orc-openshift"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2058,6 +2680,7 @@ name = "ontos-orc-rancher"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2067,6 +2690,7 @@ name = "ontos-prot-acronis"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2076,6 +2700,7 @@ name = "ontos-prot-arcserve"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2085,6 +2710,7 @@ name = "ontos-prot-avamar"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2093,6 +2719,8 @@ dependencies = [
 name = "ontos-prot-avamar-appliance"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2102,6 +2730,7 @@ name = "ontos-prot-cohesity"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2110,6 +2739,8 @@ dependencies = [
 name = "ontos-prot-cohesity-appliance"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2119,6 +2750,7 @@ name = "ontos-prot-commvault"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2127,6 +2759,8 @@ dependencies = [
 name = "ontos-prot-commvault-appliance"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2136,6 +2770,7 @@ name = "ontos-prot-datto"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2144,6 +2779,8 @@ dependencies = [
 name = "ontos-prot-datto-appliance"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2153,6 +2790,7 @@ name = "ontos-prot-networker"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2162,6 +2800,7 @@ name = "ontos-prot-rubrik"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2170,6 +2809,8 @@ dependencies = [
 name = "ontos-prot-rubrik-appliance"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2179,6 +2820,7 @@ name = "ontos-prot-spectrum-protect"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2188,6 +2830,7 @@ name = "ontos-prot-veeam"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2197,6 +2840,7 @@ name = "ontos-prot-veritas-netbackup"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2205,6 +2849,8 @@ dependencies = [
 name = "ontos-prot-veritas-netbackup-appliance"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2214,6 +2860,7 @@ name = "ontos-rpa-automation-anywhere"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2223,6 +2870,7 @@ name = "ontos-rpa-blue-prism"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2232,6 +2880,7 @@ name = "ontos-rpa-ibm-rpa"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2241,6 +2890,7 @@ name = "ontos-rpa-nice-apa"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2250,6 +2900,7 @@ name = "ontos-rpa-pega-rpa"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2259,6 +2910,7 @@ name = "ontos-rpa-power-automate-desktop"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2268,6 +2920,7 @@ name = "ontos-rpa-tungsten"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2277,6 +2930,7 @@ name = "ontos-rpa-uipath"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2286,6 +2940,7 @@ name = "ontos-rpa-workfusion"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2295,6 +2950,7 @@ name = "ontos-saas-confluence"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2304,6 +2960,7 @@ name = "ontos-saas-google-workspace"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2313,6 +2970,7 @@ name = "ontos-saas-jira"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2322,6 +2980,7 @@ name = "ontos-saas-m365"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2331,6 +2990,7 @@ name = "ontos-saas-salesforce"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2340,6 +3000,7 @@ name = "ontos-saas-slack"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2348,6 +3009,8 @@ dependencies = [
 name = "ontos-stor-brocade-san"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2357,6 +3020,7 @@ name = "ontos-stor-ceph"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "serde_json",
 ]
@@ -2365,6 +3029,8 @@ dependencies = [
 name = "ontos-stor-cisco-mds"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2374,6 +3040,7 @@ name = "ontos-stor-ddn-lustre"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2383,6 +3050,7 @@ name = "ontos-stor-dell-centera"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "serde_json",
  "thiserror",
@@ -2393,6 +3061,7 @@ name = "ontos-stor-dell-powerscale"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2402,6 +3071,7 @@ name = "ontos-stor-fujitsu-eternus"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "serde_json",
  "thiserror",
@@ -2412,6 +3082,7 @@ name = "ontos-stor-hitachi-hnas"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "serde_json",
  "thiserror",
@@ -2422,6 +3093,7 @@ name = "ontos-stor-hpe-clusterstor"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2431,6 +3103,7 @@ name = "ontos-stor-huawei-oceanstor-dorado"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "serde_json",
  "thiserror",
@@ -2441,6 +3114,7 @@ name = "ontos-stor-huawei-oceanstor-pacific"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "serde_json",
  "thiserror",
@@ -2451,6 +3125,7 @@ name = "ontos-stor-ibm-storage-scale"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2460,6 +3135,7 @@ name = "ontos-stor-netapp-ontap"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2469,6 +3145,7 @@ name = "ontos-stor-pure-flasharray"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2478,6 +3155,7 @@ name = "ontos-stor-pure-flashblade"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2487,6 +3165,7 @@ name = "ontos-stor-qumulo"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2496,6 +3175,7 @@ name = "ontos-stor-vast"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2505,6 +3185,7 @@ name = "ontos-stor-vdura"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2514,6 +3195,7 @@ name = "ontos-stor-weka"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2523,6 +3205,7 @@ name = "ontos-vm-hyperv"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2532,6 +3215,7 @@ name = "ontos-vm-kubevirt"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2541,6 +3225,7 @@ name = "ontos-vm-libvirt"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2550,6 +3235,7 @@ name = "ontos-vm-nutanix"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2559,6 +3245,7 @@ name = "ontos-vm-proxmox"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2568,6 +3255,7 @@ name = "ontos-vm-vsphere"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2577,6 +3265,7 @@ name = "ontos-wf-cicd-github-actions"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2586,6 +3275,7 @@ name = "ontos-wf-cicd-gitlab"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2595,6 +3285,7 @@ name = "ontos-wf-cicd-jenkins"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2604,6 +3295,7 @@ name = "ontos-wf-dag-airflow"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2613,6 +3305,7 @@ name = "ontos-wf-dag-astro"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2622,6 +3315,7 @@ name = "ontos-wf-dag-aws-mwaa"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2631,6 +3325,7 @@ name = "ontos-wf-dag-azure-data-factory"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2640,6 +3335,7 @@ name = "ontos-wf-dag-dagster"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2649,6 +3345,7 @@ name = "ontos-wf-dag-dolphinscheduler"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2658,6 +3355,7 @@ name = "ontos-wf-dag-gcp-cloud-composer"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2667,6 +3365,7 @@ name = "ontos-wf-dag-kestra"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2676,6 +3375,7 @@ name = "ontos-wf-dag-prefect"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2685,6 +3385,7 @@ name = "ontos-wf-itom-opentext-oo"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2694,6 +3395,7 @@ name = "ontos-wf-job-activebatch"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2703,6 +3405,7 @@ name = "ontos-wf-job-anow"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2712,6 +3415,7 @@ name = "ontos-wf-job-automic"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2721,6 +3425,7 @@ name = "ontos-wf-job-autosys"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2730,6 +3435,7 @@ name = "ontos-wf-job-ca-wla"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "serde_json",
  "thiserror",
@@ -2740,6 +3446,7 @@ name = "ontos-wf-job-controlm"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2749,6 +3456,7 @@ name = "ontos-wf-job-flux"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2758,6 +3466,7 @@ name = "ontos-wf-job-hcl"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2767,6 +3476,7 @@ name = "ontos-wf-job-iwa"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2776,6 +3486,7 @@ name = "ontos-wf-job-redwood"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2785,6 +3496,7 @@ name = "ontos-wf-job-stonebranch"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2794,6 +3506,7 @@ name = "ontos-wf-job-tidal"
 version = "0.6.0"
 dependencies = [
  "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2802,6 +3515,8 @@ dependencies = [
 name = "ontos-wl-altair-grid-engine"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2810,6 +3525,8 @@ dependencies = [
 name = "ontos-wl-aws-batch"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2818,6 +3535,8 @@ dependencies = [
 name = "ontos-wl-htcondor"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2826,6 +3545,8 @@ dependencies = [
 name = "ontos-wl-lsf"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2834,6 +3555,8 @@ dependencies = [
 name = "ontos-wl-moab"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2842,6 +3565,8 @@ dependencies = [
 name = "ontos-wl-openpbs"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2850,6 +3575,8 @@ dependencies = [
 name = "ontos-wl-pbs-pro"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]
@@ -2858,6 +3585,8 @@ dependencies = [
 name = "ontos-wl-slurm"
 version = "0.6.0"
 dependencies = [
+ "fndn-asset",
+ "onto-core",
  "serde",
  "thiserror",
 ]

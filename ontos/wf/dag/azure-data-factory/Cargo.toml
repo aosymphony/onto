@@ -12,6 +12,7 @@ name = "ontos_wf_dag_azure_data_factory"
 path = "src/lib.rs"
 
 [dependencies]
+onto-core.workspace = true
 fndn-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

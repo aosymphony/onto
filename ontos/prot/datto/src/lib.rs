@@ -29,3 +29,15 @@ pub enum Error {
     #[error("schema: {0}")]
     Schema(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-prot-datto",
+    category: "prot",
+    vendor: "datto",
+    object_kinds: &[fndn_asset::AssetKind::Application(fndn_asset::ApplicationKind::BackupSystem)],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect],
+    links: &[fndn_asset::RelationshipKind::HostedOn],
+}}

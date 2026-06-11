@@ -51,3 +51,15 @@ pub enum Error {
 
 #[cfg(test)]
 mod tests { use super::*; #[test] fn all_covers_5() { assert_eq!(ObjectType::ALL.len(), 5); } }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-mftr-globalscape",
+    category: "mftr",
+    vendor: "globalscape",
+    object_kinds: &[],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Transferable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Transfer],
+    links: &[fndn_asset::RelationshipKind::HostedOn],
+}}

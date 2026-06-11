@@ -12,4 +12,6 @@ name = "ontos_objstor_gcp_cloud_storage"
 path = "src/lib.rs"
 
 [dependencies]
+onto-core.workspace = true
+fndn-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }

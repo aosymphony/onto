@@ -88,3 +88,15 @@ mod tests {
     use super::*;
     #[test] fn all_covers_10() { assert_eq!(ObjectType::ALL.len(), 10); }
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-obsy-kibana",
+    category: "obsy",
+    vendor: "kibana",
+    object_kinds: &[],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable],
+    actions: &[fndn_asset::KnownAction::Discover],
+    links: &[],
+}}

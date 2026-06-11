@@ -1,0 +1,16 @@
+[package]
+name = "onto-core"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — ontology registration substrate: the OntosType descriptor + link-time registry every ontos-* self-registers into. Object kinds + capabilities + actions + links, symbolic (not vectors)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "onto_core"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+inventory.workspace = true

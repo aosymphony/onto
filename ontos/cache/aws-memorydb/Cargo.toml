@@ -12,5 +12,7 @@ name = "ontos_cache_aws_memorydb"
 path = "src/lib.rs"
 
 [dependencies]
+onto-core.workspace = true
+fndn-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

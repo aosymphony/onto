@@ -24,3 +24,15 @@ pub enum Error {
     #[error("malformed config: {0}")]
     Config(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-fabric-nvlink",
+    category: "fabric",
+    vendor: "nvlink",
+    object_kinds: &[fndn_asset::AssetKind::Network(fndn_asset::NetworkKind::Switch)],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable],
+    actions: &[fndn_asset::KnownAction::Discover],
+    links: &[fndn_asset::RelationshipKind::ConnectedTo],
+}}

@@ -90,3 +90,15 @@ pub enum Error {
     #[error("malformed config: {0}")]
     Config(String),
 }
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-cache-dragonfly",
+    category: "cache",
+    vendor: "dragonfly",
+    object_kinds: &[fndn_asset::AssetKind::Data(fndn_asset::DataKind::Database)],
+    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
+    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect],
+    links: &[fndn_asset::RelationshipKind::HostedOn],
+}}
