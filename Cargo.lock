@@ -67,9 +67,9 @@ checksum = "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801"
 
 [[package]]
 name = "chrono"
-version = "0.4.44"
+version = "0.4.45"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c673075a2e0e5f4a1dde27ce9dee1ea4558c7ffe648f576438a20ca1d2acc4b0"
+checksum = "1aa79e62e7697b8e29b513a68abacf485adcd1fe8284a4316c5ae868e6633327"
 dependencies = [
  "iana-time-zone",
  "js-sys",
@@ -101,8 +101,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "find-msvc-tools"
+version = "0.1.9"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
+
+[[package]]
 name = "fndn-asset"
-version = "0.2.3"
+version = "0.3.0"
+source = "git+https://github.com/bs2910/ao-fndn.git?tag=v0.3.0#e1fe74749f10d4d37c7dfc79efd9ba27be4df461"
 dependencies = [
  "blake3",
  "chrono",
@@ -111,12 +118,6 @@ dependencies = [
  "serde_json",
  "thiserror",
 ]
-
-[[package]]
-name = "find-msvc-tools"
-version = "0.1.9"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 
 [[package]]
 name = "futures-core"
@@ -174,13 +175,12 @@ checksum = "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682"
 
 [[package]]
 name = "js-sys"
-version = "0.3.99"
+version = "0.3.100"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "142bc4740e452c1e57ade0cbc129f139c9093e354346f0872ef985f4f5cf5f11"
+checksum = "f2025f20d7a4fa7785846e7b63d10a76d3f1cee98ee5cb79ea59703f95e42162"
 dependencies = [
  "cfg-if",
  "futures-util",
- "once_cell",
  "wasm-bindgen",
 ]
 
@@ -192,9 +192,9 @@ checksum = "68ab91017fe16c622486840e4c83c9a37afeff978bd239b5293d61ece587de66"
 
 [[package]]
 name = "log"
-version = "0.4.30"
+version = "0.4.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "616ec5685824bcc94416c6d4a7a446eea774a31efd7062c8480ba6fd06d7a6e5"
+checksum = "953f07c43838f8e6f9758cab68bf5bed85465e7587ebe0b823f1bcd81978ad3a"
 
 [[package]]
 name = "memchr"
@@ -344,7 +344,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-activiti"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -353,7 +353,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-appian"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -362,7 +362,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-bizagi"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -371,7 +371,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-bonita"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -380,7 +380,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-camunda"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -389,7 +389,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-flowable"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -398,7 +398,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-ibm-baw"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -407,7 +407,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-jbpm"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -416,7 +416,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-nintex"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -425,7 +425,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-oracle-bpm"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -434,7 +434,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-pega"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -443,7 +443,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-sap-bpa"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -452,7 +452,7 @@ dependencies = [
 
 [[package]]
 name = "systems-bpms-tibco-bpm"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -461,7 +461,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-aws-elasticache"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -469,7 +469,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-aws-memorydb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -477,7 +477,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-azure-cache-for-redis"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -485,7 +485,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-dragonfly"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -493,7 +493,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-gcp-memorystore"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -501,7 +501,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-hazelcast"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -509,7 +509,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-keydb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -517,7 +517,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-memcached"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -525,7 +525,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cache-redis"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -533,7 +533,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-alibaba-cloud"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -541,7 +541,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-aws"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -549,7 +549,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-azure"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -557,7 +557,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-digitalocean"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -565,7 +565,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-gcp"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -573,7 +573,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-ibm-cloud"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -581,7 +581,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-linode"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -589,7 +589,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cloud-oci"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -597,7 +597,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cm-ansible"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -606,7 +606,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cm-chef"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -615,7 +615,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cm-puppet"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -624,7 +624,7 @@ dependencies = [
 
 [[package]]
 name = "systems-cm-salt"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -633,7 +633,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-ase"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -641,7 +641,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-cassandra"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -649,7 +649,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-db2"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -658,7 +658,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-db2-zos"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -666,7 +666,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-edb-epas"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -675,7 +675,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-edb-epas-biganimal"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -683,7 +683,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-greenplum"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -691,7 +691,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-informix"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -699,7 +699,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mariadb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -708,7 +708,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mariadb-galera"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -716,7 +716,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-maxdb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -724,7 +724,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mongodb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -733,7 +733,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mongodb-atlas"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -741,7 +741,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mssql"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -750,7 +750,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mssql-azure"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -758,7 +758,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mssql-managed-instance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -766,7 +766,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mssql-rds"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -774,7 +774,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mysql"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -783,7 +783,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mysql-aurora"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -791,7 +791,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mysql-azureflex"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -799,7 +799,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mysql-cloudsql"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -807,7 +807,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-mysql-rds"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -815,7 +815,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-ora-adb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -823,7 +823,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-ora-exa"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -831,7 +831,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-ora-oda"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -839,7 +839,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-oracle"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -848,7 +848,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-pg-aurora"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -856,7 +856,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-pg-cloudsql"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -864,7 +864,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-pg-flexible"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -872,7 +872,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-pg-rds"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -880,7 +880,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-postgres"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -889,7 +889,7 @@ dependencies = [
 
 [[package]]
 name = "systems-db-sap-hana"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -897,7 +897,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fabric-cxl"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -905,7 +905,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fabric-infiniband"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -913,7 +913,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fabric-nvlink"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -921,7 +921,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fabric-nvswitch"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -929,7 +929,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fabric-omnipath"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -937,7 +937,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fabric-roce"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -945,7 +945,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fabric-slingshot"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -953,7 +953,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-ddn-clt-lustre"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -962,7 +962,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-ddn-srv-lustre"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -971,7 +971,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-hpe-clt-lustre"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -980,7 +980,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-hpe-srv-lustre"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -989,7 +989,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-btrfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -998,7 +998,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-9p"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1007,7 +1007,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-beegfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1016,7 +1016,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-ceph"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1025,7 +1025,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-ceph-fuse"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1034,7 +1034,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-gpfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1043,7 +1043,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-lustre"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1052,7 +1052,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1061,7 +1061,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-nss-ncp"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1070,7 +1070,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-rclone-mount"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1079,7 +1079,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-smb-kcifs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1088,7 +1088,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-smb-smbc"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1097,7 +1097,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-sshfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1106,7 +1106,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-vast"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1115,7 +1115,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-vdura"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1124,7 +1124,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-webdav"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1133,7 +1133,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-clt-wekafs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1142,7 +1142,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-ext4"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1151,7 +1151,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-f2fs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1160,7 +1160,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-9p"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1169,7 +1169,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-beegfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1178,7 +1178,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-ceph-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1187,7 +1187,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-ceph-smb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1196,7 +1196,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-gpfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1205,7 +1205,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-lustre"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1214,7 +1214,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-nfs-ganesha"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1223,7 +1223,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-nfs-kernel"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1232,7 +1232,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-nss"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1241,7 +1241,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-smb-ksmbd"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1250,7 +1250,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-smb-samba"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1259,7 +1259,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-vast-mp-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1268,7 +1268,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-vast-mp-smb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1277,7 +1277,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-vdura-mp-directflow"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1286,7 +1286,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-vdura-mp-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1295,7 +1295,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-vdura-mp-smb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1304,7 +1304,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-webdav-apache-mod-dav"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1313,7 +1313,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-webdav-lighttpd-dav"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1322,7 +1322,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-webdav-nginx-dav"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1331,7 +1331,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-wekafs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1340,7 +1340,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-wekafs-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1349,7 +1349,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-srv-wekafs-smb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1358,7 +1358,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-tmpfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1367,7 +1367,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-vxcfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1376,7 +1376,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-vxfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1385,7 +1385,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-xfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1394,7 +1394,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-lnx-zfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1403,7 +1403,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-mac-apfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1412,7 +1412,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-mac-hfs-plus"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1421,7 +1421,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-sol-zfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1430,7 +1430,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-srv-onefs-mp-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1439,7 +1439,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-srv-onefs-mp-smb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1448,7 +1448,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-srv-qumulo-mp-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1457,7 +1457,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-srv-qumulo-mp-smb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1466,7 +1466,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-srv-weka-appliance-fs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1475,7 +1475,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-srv-weka-appliance-nfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1484,7 +1484,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-srv-weka-appliance-smb"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1493,7 +1493,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-win-exfat"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1502,7 +1502,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-win-ntfs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1511,7 +1511,7 @@ dependencies = [
 
 [[package]]
 name = "systems-fs-win-refs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1520,7 +1520,7 @@ dependencies = [
 
 [[package]]
 name = "systems-iac-bicep"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1529,7 +1529,7 @@ dependencies = [
 
 [[package]]
 name = "systems-iac-cloudformation"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1538,7 +1538,7 @@ dependencies = [
 
 [[package]]
 name = "systems-iac-opentofu"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1547,7 +1547,7 @@ dependencies = [
 
 [[package]]
 name = "systems-iac-pulumi"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1556,7 +1556,7 @@ dependencies = [
 
 [[package]]
 name = "systems-iac-terraform"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1565,7 +1565,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-auth0"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1573,7 +1573,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-aws-cognito"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1581,7 +1581,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-gcp-identity-platform"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1589,7 +1589,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-keycloak"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1597,7 +1597,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-microsoft-entra-id"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1605,7 +1605,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-okta"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1613,7 +1613,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-onelogin"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1621,7 +1621,7 @@ dependencies = [
 
 [[package]]
 name = "systems-idp-ping-identity"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1629,7 +1629,7 @@ dependencies = [
 
 [[package]]
 name = "systems-ipaas-make"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1638,7 +1638,7 @@ dependencies = [
 
 [[package]]
 name = "systems-ipaas-n8n"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1647,7 +1647,7 @@ dependencies = [
 
 [[package]]
 name = "systems-ipaas-opentext-ac"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1656,7 +1656,7 @@ dependencies = [
 
 [[package]]
 name = "systems-ipaas-power-automate"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1665,7 +1665,7 @@ dependencies = [
 
 [[package]]
 name = "systems-ipaas-servicenow-flow"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1674,7 +1674,7 @@ dependencies = [
 
 [[package]]
 name = "systems-ipaas-zapier"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1683,7 +1683,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-axway"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1692,7 +1692,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-bmc"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1701,7 +1701,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-cleo"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1710,7 +1710,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-coviant"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1719,7 +1719,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-globalscape"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1728,7 +1728,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-ibm-sfg"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1737,7 +1737,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-jscape"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1746,7 +1746,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-solarwinds"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1755,7 +1755,7 @@ dependencies = [
 
 [[package]]
 name = "systems-mftr-stonebranch"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1764,7 +1764,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-activemq"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1772,7 +1772,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-aws-eventbridge"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1780,7 +1780,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-aws-kinesis"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1788,7 +1788,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-aws-sns"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1796,7 +1796,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-aws-sqs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1804,7 +1804,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-azure-event-grid"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1812,7 +1812,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-azure-event-hubs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1820,7 +1820,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-azure-service-bus"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1828,7 +1828,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-gcp-pubsub"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1836,7 +1836,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-ibm-mq"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1844,7 +1844,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-kafka"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1852,7 +1852,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-nats"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1860,7 +1860,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-pulsar"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1868,7 +1868,7 @@ dependencies = [
 
 [[package]]
 name = "systems-msg-rabbitmq"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1877,7 +1877,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-arista"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1885,7 +1885,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-cisco"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1893,7 +1893,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-cumulus"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1901,7 +1901,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-f5"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1909,7 +1909,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-fortinet"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1917,7 +1917,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-juniper"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1925,7 +1925,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-palo-alto"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1933,7 +1933,7 @@ dependencies = [
 
 [[package]]
 name = "systems-net-sonicwall"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -1941,21 +1941,21 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-azure-blob"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "systems-objstor-gcp-cloud-storage"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
 ]
 
 [[package]]
 name = "systems-objstor-lnx-srv-ceph-rgw"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1964,7 +1964,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-lnx-srv-vast-mp-s3"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1973,7 +1973,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-lnx-srv-vdura-mp-s3"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1982,7 +1982,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-lnx-srv-wekafs-s3"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -1991,7 +1991,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-s3"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "quick-xml",
  "serde",
@@ -2000,7 +2000,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-srv-hcp-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2009,7 +2009,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-srv-hcp-cloud"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2018,7 +2018,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-srv-hcp-ucp"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2027,7 +2027,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-srv-hcp-vm"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2036,7 +2036,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-srv-onefs-mp-s3"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2045,7 +2045,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-srv-qumulo-mp-s3"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2054,7 +2054,7 @@ dependencies = [
 
 [[package]]
 name = "systems-objstor-srv-weka-s3"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2063,7 +2063,7 @@ dependencies = [
 
 [[package]]
 name = "systems-obsy-datadog"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2072,7 +2072,7 @@ dependencies = [
 
 [[package]]
 name = "systems-obsy-grafana"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2081,7 +2081,7 @@ dependencies = [
 
 [[package]]
 name = "systems-obsy-kibana"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2090,7 +2090,7 @@ dependencies = [
 
 [[package]]
 name = "systems-obsy-perses"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2099,7 +2099,7 @@ dependencies = [
 
 [[package]]
 name = "systems-obsy-splunk"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2108,7 +2108,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-aks"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2117,7 +2117,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-eks"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2126,7 +2126,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-gke"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2135,7 +2135,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-k3s"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2144,7 +2144,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-kubernetes"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2153,7 +2153,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-nomad"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2162,7 +2162,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-oke"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2171,7 +2171,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-openshift"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2180,7 +2180,7 @@ dependencies = [
 
 [[package]]
 name = "systems-orc-rancher"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2189,7 +2189,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-acronis"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2198,7 +2198,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-arcserve"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2207,7 +2207,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-avamar"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2216,7 +2216,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-avamar-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2224,7 +2224,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-cohesity"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2233,7 +2233,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-cohesity-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2241,7 +2241,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-commvault"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2250,7 +2250,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-commvault-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2258,7 +2258,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-datto"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2267,7 +2267,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-datto-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2275,7 +2275,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-networker"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2284,7 +2284,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-rubrik"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2293,7 +2293,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-rubrik-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2301,7 +2301,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-spectrum-protect"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2310,7 +2310,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-veeam"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2319,7 +2319,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-veritas-netbackup"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2328,7 +2328,7 @@ dependencies = [
 
 [[package]]
 name = "systems-prot-veritas-netbackup-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2336,7 +2336,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-automation-anywhere"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2345,7 +2345,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-blue-prism"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2354,7 +2354,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-ibm-rpa"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2363,7 +2363,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-nice-apa"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2372,7 +2372,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-pega-rpa"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2381,7 +2381,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-power-automate-desktop"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2390,7 +2390,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-tungsten"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2399,7 +2399,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-uipath"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2408,7 +2408,7 @@ dependencies = [
 
 [[package]]
 name = "systems-rpa-workfusion"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2417,7 +2417,7 @@ dependencies = [
 
 [[package]]
 name = "systems-saas-confluence"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2426,7 +2426,7 @@ dependencies = [
 
 [[package]]
 name = "systems-saas-google-workspace"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2435,7 +2435,7 @@ dependencies = [
 
 [[package]]
 name = "systems-saas-jira"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2444,7 +2444,7 @@ dependencies = [
 
 [[package]]
 name = "systems-saas-m365"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2453,7 +2453,7 @@ dependencies = [
 
 [[package]]
 name = "systems-saas-salesforce"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2462,7 +2462,7 @@ dependencies = [
 
 [[package]]
 name = "systems-saas-slack"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2471,7 +2471,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-centera"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2481,7 +2481,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-ceph"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2490,7 +2490,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-ddn-lustre-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2499,7 +2499,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-eternus"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2509,7 +2509,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-flasharray"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2518,7 +2518,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-flashblade"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2527,7 +2527,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-gpfs-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2536,7 +2536,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-hnas"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2546,7 +2546,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-hpe-lustre-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2555,7 +2555,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-net-brocade"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2563,7 +2563,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-net-cisco-mds"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2571,7 +2571,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-oceanstor-dorado"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2581,7 +2581,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-oceanstor-pacific"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2591,7 +2591,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-onefs-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2600,7 +2600,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-ontap"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2609,7 +2609,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-qumulo-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2618,7 +2618,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-vast-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2627,7 +2627,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-vdura-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2636,7 +2636,7 @@ dependencies = [
 
 [[package]]
 name = "systems-stor-weka-appliance"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2645,7 +2645,7 @@ dependencies = [
 
 [[package]]
 name = "systems-vm-hyperv"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2654,7 +2654,7 @@ dependencies = [
 
 [[package]]
 name = "systems-vm-kubevirt"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2663,7 +2663,7 @@ dependencies = [
 
 [[package]]
 name = "systems-vm-libvirt"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2672,7 +2672,7 @@ dependencies = [
 
 [[package]]
 name = "systems-vm-nutanix"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2681,7 +2681,7 @@ dependencies = [
 
 [[package]]
 name = "systems-vm-proxmox"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2690,7 +2690,7 @@ dependencies = [
 
 [[package]]
 name = "systems-vm-vsphere"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2699,7 +2699,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-cicd-github-actions"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2708,7 +2708,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-cicd-gitlab"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2717,7 +2717,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-cicd-jenkins"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2726,7 +2726,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-airflow"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2735,7 +2735,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-astro"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2744,7 +2744,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-aws-mwaa"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2753,7 +2753,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-azure-data-factory"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2762,7 +2762,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-dagster"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2771,7 +2771,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-dolphinscheduler"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2780,7 +2780,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-gcp-cloud-composer"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2789,7 +2789,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-kestra"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2798,7 +2798,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-dag-prefect"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2807,7 +2807,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-itom-opentext-oo"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2816,7 +2816,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-activebatch"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2825,7 +2825,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-anow"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2834,7 +2834,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-automic"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2843,7 +2843,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-autosys"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2852,7 +2852,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-ca-wla"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2862,7 +2862,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-controlm"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2871,7 +2871,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-flux"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2880,7 +2880,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-hcl"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2889,7 +2889,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-iwa"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2898,7 +2898,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-redwood"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2907,7 +2907,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-stonebranch"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2916,7 +2916,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wf-job-tidal"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "fndn-asset",
  "serde",
@@ -2925,7 +2925,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-altair-grid-engine"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2933,7 +2933,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-aws-batch"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2941,7 +2941,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-htcondor"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2949,7 +2949,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-lsf"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2957,7 +2957,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-moab"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2965,7 +2965,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-openpbs"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2973,7 +2973,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-pbs-pro"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -2981,7 +2981,7 @@ dependencies = [
 
 [[package]]
 name = "systems-wl-slurm"
-version = "0.2.3"
+version = "0.3.0"
 dependencies = [
  "serde",
  "thiserror",
@@ -3015,9 +3015,9 @@ checksum = "e6e4313cd5fcd3dad5cafa179702e2b244f760991f45397d14d4ebf38247da75"
 
 [[package]]
 name = "wasm-bindgen"
-version = "0.2.122"
+version = "0.2.123"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ed04576f974d2b2fba0f38c51dbc5518011e38c36bf1143164be765528fd409"
+checksum = "a254a4b10c19a76f09a27640e7ffbf9bc30bf67e16a3bf28aaefa4920fe81563"
 dependencies = [
  "cfg-if",
  "once_cell",
@@ -3028,9 +3028,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-bindgen-macro"
-version = "0.2.122"
+version = "0.2.123"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "916151b09da36bd82f6615cbf3a419e2f0ba23a03c6160e8e92eb6bd4aa1dec6"
+checksum = "24a40fc75b0ec6f3746ceb10d36f53a93dcd68a93b11b6445983945d79eba0dc"
 dependencies = [
  "quote",
  "wasm-bindgen-macro-support",
@@ -3038,9 +3038,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-bindgen-macro-support"
-version = "0.2.122"
+version = "0.2.123"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "299047362ccbfce148b67ab7e73349f77748e00c8296f9542adfad2ad82c5c5e"
+checksum = "908f34bd9b9ce3d4caf07b72dfab63d61504d156856c6bd3cd87fa350cf3985b"
 dependencies = [
  "bumpalo",
  "proc-macro2",
@@ -3051,9 +3051,9 @@ dependencies = [
 
 [[package]]
 name = "wasm-bindgen-shared"
-version = "0.2.122"
+version = "0.2.123"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9a929b2c61f11ba3e9bc35b50c1f25cb38e0e892c0c231ae2b8cf78d5dad4437"
+checksum = "7acbf7616c27b194bbb550bf77ed0c2c3e5b7fd1260a93082b95fb7f47959b92"
 dependencies = [
  "unicode-ident",
 ]
