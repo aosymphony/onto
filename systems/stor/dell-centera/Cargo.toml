@@ -1,0 +1,21 @@
+[package]
+name = "systems-stor-dell-centera"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Dell EMC Centera CAS: product-fndn crate (Config + DiscoveryResult vocabulary)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_dell_centera"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

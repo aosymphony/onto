@@ -1,0 +1,17 @@
+[package]
+name = "systems-stor-dell-powerscale"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Dell PowerScale hardware appliance (formerly Isilon — F-/H-/A-series chassis). Sister to product-onefs (OneFS software FS that runs on this appliance)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_dell_powerscale"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

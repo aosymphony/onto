@@ -1,0 +1,17 @@
+[package]
+name = "systems-stor-vdura"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VDURA hardware appliance (formerly Panasas ActiveStor — director + storage nodes). Sister to product-lnx-srv-vdura-mp-smb (PanFS software that runs on this appliance)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_vdura"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

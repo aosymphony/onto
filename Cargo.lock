@@ -2470,12 +2470,10 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-centera"
+name = "systems-stor-brocade-san"
 version = "0.3.0"
 dependencies = [
- "fndn-asset",
  "serde",
- "serde_json",
  "thiserror",
 ]
 
@@ -2489,7 +2487,15 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-ddn-lustre-appliance"
+name = "systems-stor-cisco-mds"
+version = "0.3.0"
+dependencies = [
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "systems-stor-ddn-lustre"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2498,44 +2504,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-eternus"
-version = "0.3.0"
-dependencies = [
- "fndn-asset",
- "serde",
- "serde_json",
- "thiserror",
-]
-
-[[package]]
-name = "systems-stor-flasharray"
-version = "0.3.0"
-dependencies = [
- "fndn-asset",
- "serde",
- "thiserror",
-]
-
-[[package]]
-name = "systems-stor-flashblade"
-version = "0.3.0"
-dependencies = [
- "fndn-asset",
- "serde",
- "thiserror",
-]
-
-[[package]]
-name = "systems-stor-gpfs-appliance"
-version = "0.3.0"
-dependencies = [
- "fndn-asset",
- "serde",
- "thiserror",
-]
-
-[[package]]
-name = "systems-stor-hnas"
+name = "systems-stor-dell-centera"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2545,7 +2514,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-hpe-lustre-appliance"
+name = "systems-stor-dell-powerscale"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2554,23 +2523,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-net-brocade"
-version = "0.3.0"
-dependencies = [
- "serde",
- "thiserror",
-]
-
-[[package]]
-name = "systems-stor-net-cisco-mds"
-version = "0.3.0"
-dependencies = [
- "serde",
- "thiserror",
-]
-
-[[package]]
-name = "systems-stor-oceanstor-dorado"
+name = "systems-stor-fujitsu-eternus"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2580,7 +2533,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-oceanstor-pacific"
+name = "systems-stor-hitachi-hnas"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2590,7 +2543,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-onefs-appliance"
+name = "systems-stor-hpe-clusterstor"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2599,7 +2552,27 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-ontap"
+name = "systems-stor-huawei-oceanstor-dorado"
+version = "0.3.0"
+dependencies = [
+ "fndn-asset",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
+name = "systems-stor-huawei-oceanstor-pacific"
+version = "0.3.0"
+dependencies = [
+ "fndn-asset",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
+name = "systems-stor-ibm-storage-scale"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2608,7 +2581,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-qumulo-appliance"
+name = "systems-stor-netapp-ontap"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2617,7 +2590,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-vast-appliance"
+name = "systems-stor-pure-flasharray"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2626,7 +2599,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-vdura-appliance"
+name = "systems-stor-pure-flashblade"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",
@@ -2635,7 +2608,34 @@ dependencies = [
 ]
 
 [[package]]
-name = "systems-stor-weka-appliance"
+name = "systems-stor-qumulo"
+version = "0.3.0"
+dependencies = [
+ "fndn-asset",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "systems-stor-vast"
+version = "0.3.0"
+dependencies = [
+ "fndn-asset",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "systems-stor-vdura"
+version = "0.3.0"
+dependencies = [
+ "fndn-asset",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "systems-stor-weka"
 version = "0.3.0"
 dependencies = [
  "fndn-asset",

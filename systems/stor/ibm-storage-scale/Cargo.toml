@@ -1,0 +1,17 @@
+[package]
+name = "systems-stor-ibm-storage-scale"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — IBM Storage Scale System / Elastic Storage Server (ESS) appliance hardware. Sister to product-gpfs (IBM Storage Scale software, formerly GPFS / Spectrum Scale)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "systems_stor_ibm_storage_scale"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
