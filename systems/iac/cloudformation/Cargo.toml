@@ -12,6 +12,6 @@ name = "systems_iac_cloudformation"
 path = "src/lib.rs"
 
 [dependencies]
-fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.3.0" }
+fndn-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

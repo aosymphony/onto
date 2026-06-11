@@ -14,4 +14,4 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.3.0" }
+fndn-asset.workspace = true
