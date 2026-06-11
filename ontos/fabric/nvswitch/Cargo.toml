@@ -1,0 +1,16 @@
+[package]
+name = "ontos-fabric-nvswitch"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — NVIDIA NVSwitch — switch chip that extends NVLink across N GPUs (NVLink Fabric); used in DGX H100 / B200 racks for fully-connected 8-72 GPU domains.: product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fabric_nvswitch"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

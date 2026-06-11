@@ -1,0 +1,16 @@
+[package]
+name = "ontos-cloud-digitalocean"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — DigitalOcean team — developer-focused cloud (Droplets / Spaces / Managed DBs / App Platform / K8s).: product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cloud_digitalocean"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

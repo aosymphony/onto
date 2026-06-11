@@ -1,0 +1,17 @@
+[package]
+name = "ontos-saas-google-workspace"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Google Workspace (Gmail / Drive / Calendar / Chat / Meet via Admin SDK + Drive + Gmail APIs): product-fndn crate (Config, Workload, Auth, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_saas_google_workspace"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

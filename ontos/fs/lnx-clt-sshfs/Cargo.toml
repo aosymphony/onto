@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-lnx-clt-sshfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — SSHFS client (FUSE filesystem layered over SFTP — has no separate FS server, mounts any SSH host with SFTP enabled): product-fndn crate (Config + Error). No -server sister: the server side is a stock SSH daemon (sshd), modelled outside the fs/ family."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_clt_sshfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

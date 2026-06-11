@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-cicd-jenkins"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Jenkins CI/CD automation server (CloudBees / OSS): product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface is the JSON tree at <base>/api/json and per-object /<job|computer|view|queue>/api/json."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_cicd_jenkins"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

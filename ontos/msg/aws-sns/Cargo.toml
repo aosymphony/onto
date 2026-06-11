@@ -1,0 +1,16 @@
+[package]
+name = "ontos-msg-aws-sns"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS Simple Notification Service (managed pub/sub topics with multi-protocol fan-out): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_msg_aws_sns"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

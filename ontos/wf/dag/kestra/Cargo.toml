@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-dag-kestra"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Kestra (Kestra, France-headquartered) YAML-based workflow orchestrator: product-fndn crate. REST API at <base>/api/v1 covering flows, executions, triggers, templates, namespaces."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_kestra"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

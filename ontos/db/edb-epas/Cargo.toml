@@ -1,0 +1,17 @@
+[package]
+name = "ontos-db-edb-epas"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — EDB EPAS (Postgres Advanced Server, Oracle-compat): product-fndn crate."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_edb_epas"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

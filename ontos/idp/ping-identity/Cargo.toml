@@ -1,0 +1,16 @@
+[package]
+name = "ontos-idp-ping-identity"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Ping Identity (Thoma Bravo PE-owned, merged with ForgeRock 2023). Enterprise IdP — strong presence in regulated industries. Products: PingFederate (federation), PingOne (cloud SSO), PingDirectory (LDAP), PingAccess (web access mgmt), PingAuthorize (fine-grained authz). Identity is product + environment ID + region."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_idp_ping_identity"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

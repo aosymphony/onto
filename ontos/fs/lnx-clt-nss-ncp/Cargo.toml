@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-lnx-clt-nss-ncp"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — NSS / NCP client (the proprietary `novfs` kernel client mounting Novell Open Enterprise Server NSS volumes via NCP): product-fndn crate (Config + Error). Sister to product-lnx-srv-nss."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_clt_nss_ncp"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

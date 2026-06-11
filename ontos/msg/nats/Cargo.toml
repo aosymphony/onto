@@ -1,0 +1,16 @@
+[package]
+name = "ontos-msg-nats"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — NATS (CNCF lightweight pub/sub + JetStream persistent streaming): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_msg_nats"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "ontos-mftr-bmc"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — BMC Control-M MFTR product-fndn crate. REST is the Control-M Automation API at <base>/automation-api/ with MFTR-Enterprise add-on endpoints under /run/job and /config."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_mftr_bmc"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

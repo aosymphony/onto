@@ -1,0 +1,17 @@
+[package]
+name = "ontos-obsy-grafana"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Grafana Labs Grafana product-fndn crate. REST surface is <base>/api/ covering organisations / folders / dashboards / datasources / alert-rules / contact-points / teams / annotations."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_obsy_grafana"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

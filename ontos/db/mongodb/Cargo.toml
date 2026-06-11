@@ -1,0 +1,17 @@
+[package]
+name = "ontos-db-mongodb"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — MongoDB: product-fndn crate (Config, Error). Shell-based via mongosh/mongodump."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_mongodb"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

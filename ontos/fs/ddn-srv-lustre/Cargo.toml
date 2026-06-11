@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-ddn-srv-lustre"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — DDN EXAScaler cluster server side (DDN's commercial Lustre server stack + Insight / DASH telemetry overlay): product-fndn crate (Config + Error). Sister to product-ddn-clt-lustre."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_ddn_srv_lustre"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

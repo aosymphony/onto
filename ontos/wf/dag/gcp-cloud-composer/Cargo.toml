@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-dag-gcp-cloud-composer"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Google Cloud Composer (managed Apache Airflow on GCP): product-fndn crate. Two-layer API — Composer control plane (composer.googleapis.com) + per-environment Airflow REST."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_gcp_cloud_composer"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

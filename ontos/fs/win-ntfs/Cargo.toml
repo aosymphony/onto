@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-win-ntfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — NTFS (NT File System, primary Windows FS): product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_win_ntfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

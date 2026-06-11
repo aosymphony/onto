@@ -1,0 +1,17 @@
+[package]
+name = "ontos-saas-jira"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Atlassian Jira (Cloud / Data Center / Server) — projects / issues / sprints / boards via REST API: product-fndn crate (Config, Auth, Edition, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_saas_jira"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

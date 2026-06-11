@@ -1,0 +1,16 @@
+[package]
+name = "ontos-net-sonicwall"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — SonicWall — SonicOS firewalls (NSa / TZ / NSv series + Capture Security Appliance); REST API + CLI.: product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_net_sonicwall"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

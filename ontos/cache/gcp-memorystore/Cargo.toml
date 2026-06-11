@@ -1,0 +1,16 @@
+[package]
+name = "ontos-cache-gcp-memorystore"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — GCP Memorystore (managed Redis / Valkey / Memcached): product-fndn crate (Config + Auth + Engine + Tier + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cache_gcp_memorystore"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

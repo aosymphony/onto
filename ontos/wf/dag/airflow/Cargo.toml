@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-dag-airflow"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Apache Airflow: product-fndn crate (Config, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_airflow"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "ontos-cache-redis"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Redis (in-memory data structure store): product-fndn crate (Config + Auth + Edition + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cache_redis"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

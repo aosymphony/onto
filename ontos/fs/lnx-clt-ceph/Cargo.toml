@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-lnx-clt-ceph"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — kernel CephFS client (`mount -t ceph` via the in-kernel ceph.ko module — the dominant production CephFS client): product-fndn crate (Config + Error). Sister to product-lnx-clt-ceph-fuse + product-lnx-srv-ceph-{smb,nfs} + product-ceph (cluster vocabulary in stor/)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_clt_ceph"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "ontos-orc-oke"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Oracle OKE (Oracle Kubernetes Engine — managed Kubernetes on OCI): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_orc_oke"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

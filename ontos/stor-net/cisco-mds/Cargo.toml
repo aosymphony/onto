@@ -1,0 +1,16 @@
+[package]
+name = "ontos-stor-cisco-mds"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Cisco MDS — Cisco's Fibre Channel SAN switching family (MDS 9700 directors + 9100/9200/9300/9396 edge). NX-OS for SAN. Sister to Cisco Nexus (Ethernet) but a distinct product line.: product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_stor_cisco_mds"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

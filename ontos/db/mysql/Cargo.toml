@@ -1,0 +1,17 @@
+[package]
+name = "ontos-db-mysql"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — MySQL: product-fndn crate (Config, ObjectKind, Error). Shell-based via mysql/mysqldump; uses RunnerKind."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_mysql"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

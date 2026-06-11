@@ -1,0 +1,16 @@
+[package]
+name = "ontos-wl-openpbs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — OpenPBS (community open-source PBS — Altair-released under AGPLv3): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wl_openpbs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "ontos-msg-azure-service-bus"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Azure Service Bus (enterprise messaging — queues + topic-subscriptions): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_msg_azure_service_bus"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

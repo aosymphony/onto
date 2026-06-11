@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-dag-dolphinscheduler"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Apache DolphinScheduler (ASF; major in China, growing EU): product-fndn crate. REST API at <base>/dolphinscheduler covering projects, process-definitions, schedules, task-definitions, worker-groups."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_dolphinscheduler"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

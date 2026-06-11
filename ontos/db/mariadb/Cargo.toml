@@ -1,0 +1,17 @@
+[package]
+name = "ontos-db-mariadb"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — MariaDB: product-fndn crate (Config, ObjectKind, Error). Shell-based via mariadb/mariadb-dump; uses RunnerKind."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_mariadb"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

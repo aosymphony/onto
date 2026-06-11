@@ -1,0 +1,18 @@
+[package]
+name = "ontos-bpms-activiti"
+readme.workspace = true
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Activiti BPMN engine: product-fndn crate (Config, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_bpms_activiti"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

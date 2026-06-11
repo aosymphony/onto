@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-job-anow"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Beta Systems ANOW! workload-automation: product-fndn crate (Config, ObjectType, Auth alias, Error). RPC-style REST surface on top of SmartGWT RestDataSource, served from /automatenow/api/."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_job_anow"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

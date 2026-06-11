@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-cicd-github-actions"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — GitHub Actions CI/CD orchestrator (SaaS api.github.com + GitHub Enterprise Server <host>/api/v3): product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface lives under /repos/{owner}/{repo}/actions/* and /orgs/{org}/actions/*."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_cicd_github_actions"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,16 @@
+[package]
+name = "ontos-net-palo-alto"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Palo Alto Networks — PAN-OS firewalls (PA-series + Panorama mgmt + Prisma SD-WAN/Access cloud); REST + XML APIs.: product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_net_palo_alto"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

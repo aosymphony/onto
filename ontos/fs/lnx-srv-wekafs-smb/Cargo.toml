@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-lnx-srv-wekafs-smb"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — WekaFS SMB-protocol gateway (SMB-server view of the same WekaFS namespace exposed via NFS / S3 / native WEKA client): product-fndn crate (Config + Error). Sister to product-lnx-srv-wekafs-{nfs,s3} + product-lnx-srv-wekafs (cluster-side native)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_srv_wekafs_smb"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

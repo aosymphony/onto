@@ -1,0 +1,17 @@
+[package]
+name = "ontos-saas-slack"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Slack (channels / messages / files / users via Web API): product-fndn crate (Config, Auth, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_saas_slack"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

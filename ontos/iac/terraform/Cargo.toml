@@ -1,0 +1,17 @@
+[package]
+name = "ontos-iac-terraform"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — HashiCorp Terraform / HCP Terraform product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface is the HCP Terraform v2 API at <base>/api/v2/... covering organizations / workspaces / runs / state-versions / variables / modules / policies."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_iac_terraform"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

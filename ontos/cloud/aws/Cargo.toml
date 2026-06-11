@@ -1,0 +1,16 @@
+[package]
+name = "ontos-cloud-aws"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Amazon Web Services account/Organization — root identity for AWS resources; spans IAM / EC2 / S3 / RDS / VPC / Route53 / billing / Organization-level OUs.: product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cloud_aws"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,15 @@
+[package]
+name = "ontos-objstor-gcp-cloud-storage"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Google Cloud Storage (GCS): product-fndn crate (Config, Bucket, Result)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_objstor_gcp_cloud_storage"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }

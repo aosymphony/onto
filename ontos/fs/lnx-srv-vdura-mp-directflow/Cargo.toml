@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-lnx-srv-vdura-mp-directflow"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VDURA / PanFS DirectFlow-server surface (cluster-side StorageBlade + DirectorBlade daemons that serve the proprietary parallel-object DirectFlow protocol to lnx-clt-vdurafs DirectFlow clients): product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_srv_vdura_mp_directflow"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

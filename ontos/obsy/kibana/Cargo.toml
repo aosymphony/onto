@@ -1,0 +1,17 @@
+[package]
+name = "ontos-obsy-kibana"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Elastic Kibana product-fndn crate. REST surface is the Saved Objects API at <base>/api/saved_objects/ + ancillary surfaces for spaces / alerts / index-patterns. Covers OpenSearch Dashboards via shape compatibility."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_obsy_kibana"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

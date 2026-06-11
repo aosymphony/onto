@@ -1,0 +1,16 @@
+[package]
+name = "ontos-db-maxdb"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — SAP MaxDB: product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_maxdb"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

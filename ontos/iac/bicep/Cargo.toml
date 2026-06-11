@@ -1,0 +1,17 @@
+[package]
+name = "ontos-iac-bicep"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Azure Bicep / ARM product-fndn crate (Config, ObjectType, Auth alias, Error). Surface is Azure Resource Manager (management.azure.com/...) covering Deployment / DeploymentStack / Module / ModuleRegistry / Resource."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_iac_bicep"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

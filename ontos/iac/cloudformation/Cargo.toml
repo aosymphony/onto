@@ -1,0 +1,17 @@
+[package]
+name = "ontos-iac-cloudformation"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS CloudFormation product-fndn crate (Config, ObjectType, Auth alias, Error). Surface is the AWS CloudFormation API (Sigv4-signed) covering Stack / StackSet / ChangeSet / Template / Resource / StackPolicy / DriftDetection."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_iac_cloudformation"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

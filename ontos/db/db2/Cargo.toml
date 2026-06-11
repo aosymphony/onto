@@ -1,0 +1,17 @@
+[package]
+name = "ontos-db-db2"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — IBM Db2: product-fndn crate (Config, Error). Shell-based via the db2 CLP."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_db2"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

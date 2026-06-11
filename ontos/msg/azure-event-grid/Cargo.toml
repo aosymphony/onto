@@ -1,0 +1,16 @@
+[package]
+name = "ontos-msg-azure-event-grid"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Azure Event Grid (managed event routing for reactive architectures): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_msg_azure_event_grid"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

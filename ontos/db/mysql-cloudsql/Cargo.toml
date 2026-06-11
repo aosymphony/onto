@@ -1,0 +1,16 @@
+[package]
+name = "ontos-db-mysql-cloudsql"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — GCP Cloud SQL for MySQL: product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_mysql_cloudsql"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

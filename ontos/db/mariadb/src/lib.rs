@@ -1,0 +1,59 @@
+//! # product-mariadb
+//!
+//! Vendor: MariaDB Fndn. Product-fndn crate for
+//! **MariaDB** — discovered via the `mariadb` / `mariadb-dump`
+//! CLI tools (or `mysql`-compat shims).
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use fndn_asset::RunnerKind;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// MariaDB DSN — `mariadb://user[:pass]@host:port/dbname`.
+    pub dsn: String,
+    #[serde(default)]
+    pub schemas: Vec<String>,
+    #[serde(default)]
+    pub executor: RunnerKind,
+}
+
+#[derive(Debug, Clone, Copy, Serialize, Deserialize, PartialEq, Eq)]
+#[serde(rename_all = "snake_case")]
+pub enum ObjectKind {
+    Procedure,
+    Function,
+    Trigger,
+    View,
+    /// MariaDB Oracle-mode `CREATE PACKAGE`. Reserved.
+    Package,
+}
+
+impl ObjectKind {
+    pub fn as_str(&self) -> &'static str {
+        match self {
+            ObjectKind::Procedure => "procedure",
+            ObjectKind::Function => "function",
+            ObjectKind::Trigger => "trigger",
+            ObjectKind::View => "view",
+            ObjectKind::Package => "package",
+        }
+    }
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("I/O: {0}")]
+    Io(#[from] std::io::Error),
+    #[error("mariadb command failed ({phase}): exit={exit_code}, stderr={stderr}")]
+    CommandFailed {
+        phase: String,
+        exit_code: i32,
+        stderr: String,
+    },
+    #[error("parse: {0}")]
+    Parse(String),
+}

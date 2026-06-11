@@ -1,0 +1,16 @@
+[package]
+name = "ontos-wl-moab"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Adaptive Computing Moab Workload Manager (overlay scheduler atop Slurm / TORQUE / PBS): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wl_moab"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

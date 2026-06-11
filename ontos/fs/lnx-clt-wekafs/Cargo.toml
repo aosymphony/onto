@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-lnx-clt-wekafs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — WekaFS client (the WEKA DPDK / RDMA / userspace driver mounting WekaFS at zero-copy speed): product-fndn crate (Config + Error). Sister to product-lnx-srv-wekafs."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_clt_wekafs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "ontos-bpms-oracle-bpm"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Oracle BPM Suite (component of Oracle SOA Suite; declining but still present in many enterprises): product-fndn crate (Config, ObjectType, Auth alias, Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_bpms_oracle_bpm"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

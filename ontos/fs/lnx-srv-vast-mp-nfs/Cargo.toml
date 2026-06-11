@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-lnx-srv-vast-mp-nfs"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VAST Data Platform NFS-server surface (CNode-served NFSv3 / NFSv4.x view of the same DASE namespace exposed via SMB / S3 / proprietary VAST client; NFSoRDMA fast-path supported): product-fndn crate (Config + Error). Sister to product-lnx-srv-vast-mp-smb + product-lnx-srv-vast-mp-s3 (in objstor/) + product-lnx-clt-vast."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_srv_vast_mp_nfs"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

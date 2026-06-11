@@ -1,0 +1,17 @@
+[package]
+name = "ontos-fs-win-exfat"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — exFAT (Microsoft cross-platform FS for SD cards / USB drives, mainline Linux since 5.4): product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_win_exfat"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

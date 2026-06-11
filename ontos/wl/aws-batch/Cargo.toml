@@ -1,0 +1,16 @@
+[package]
+name = "ontos-wl-aws-batch"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — AWS Batch (managed batch computing on EC2 / Fargate / EKS): product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wl_aws_batch"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

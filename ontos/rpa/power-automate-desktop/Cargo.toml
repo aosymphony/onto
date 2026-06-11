@@ -1,0 +1,17 @@
+[package]
+name = "ontos-rpa-power-automate-desktop"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Microsoft Power Automate Desktop (the RPA component of Power Automate): product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface under api.flow.microsoft.com/.../desktopFlows. Distinct from `ipaas/power-automate` (the cloud iPaaS variant)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_rpa_power_automate_desktop"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

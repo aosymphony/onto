@@ -1,0 +1,16 @@
+[package]
+name = "ontos-cache-azure-cache-for-redis"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Azure Cache for Redis (managed Redis OSS / Enterprise on Azure): product-fndn crate (Config + Auth + Tier + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cache_azure_cache_for_redis"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

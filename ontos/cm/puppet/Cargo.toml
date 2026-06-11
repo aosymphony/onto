@@ -1,0 +1,17 @@
+[package]
+name = "ontos-cm-puppet"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Perforce Puppet Enterprise product-fndn crate. Surface spans the Classifier API (/classifier-api/v1/), PuppetDB query API (/pdb/query/v4/), and Orchestrator API (/orchestrator/v1/)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cm_puppet"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

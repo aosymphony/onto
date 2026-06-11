@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-dag-azure-data-factory"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Microsoft Azure Data Factory (hybrid ETL + orchestration; large DACH footprint): product-fndn crate. ARM REST API at management.azure.com/.../Microsoft.DataFactory/factories/{factory}/."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_azure_data_factory"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

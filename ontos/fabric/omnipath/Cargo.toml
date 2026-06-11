@@ -1,0 +1,16 @@
+[package]
+name = "ontos-fabric-omnipath"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Intel Omni-Path Architecture (OPA) — discontinued by Intel 2017 but still in deployed HPC clusters; sold to Cornelis Networks for continued support. 100 Gbps host fabric interface.: product-fndn crate (Config + Auth + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fabric_omnipath"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

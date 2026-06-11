@@ -1,9 +1,9 @@
-# ao-syst — per-external-product Config/Auth/Error vocabulary
+# ao-onto — per-external-product Config/Auth/Error vocabulary
 
 **Supplies the typed `Config` / `Auth` / `Error` vocabulary for every
 external product the AO platform integrates with.** One small
 `product-fndn` crate per vendor/product (~304 crates under
-`systems/<cat>/<id>/`) exposes a serde `Config` describing how to address
+`ontos/<cat>/<id>/`) exposes a serde `Config` describing how to address
 that product, an `Auth` type (commonly the canonical
 `asset::HttpServiceAuth` alias), and a product-specific `Error`. These
 crates are **vocabulary only** — the discoverers, extractors, and
@@ -16,8 +16,8 @@ fndn floor stays lean.
 
 ## Surfaces
 
-- **Library** — depend on the `systems-<cat>-<id>` crates (e.g.
-  `systems-db-oracle`, `systems-wf-cicd-gitlab`). Each provides `Config`
+- **Library** — depend on the `ontos-<cat>-<id>` crates (e.g.
+  `ontos-db-oracle`, `ontos-wf-cicd-gitlab`). Each provides `Config`
   + `Auth` + `Error` for one external product and nothing else; an
   emitter/extractor pulls in exactly the products it speaks to. No CLI,
   no GUI, no binaries — this repo ships types, not commands.
@@ -25,9 +25,9 @@ fndn floor stays lean.
 ## Layout
 
 ```
-ao-syst/
-├── systems/<cat>/<id>/   one product-fndn crate per external product,
-│                         e.g. systems/db/oracle, systems/wf/cicd/gitlab —
+ao-onto/
+├── ontos/<cat>/<id>/   one product-fndn crate per external product,
+│                         e.g. ontos/db/oracle, ontos/wf/cicd/gitlab —
 │                         each exposes Config + Auth (asset::HttpServiceAuth)
 │                         + Error for that product
 ├── scripts/              gen-docs.sh — cargo doc
@@ -38,7 +38,7 @@ ao-syst/
 Layout follows [`../ao/LAYOUT-conventions.md`](../ao/LAYOUT-conventions.md)
 (a Library: no `cli/`, `deploy/`, or man pages).
 
-The ~304 crates are grouped into product categories under `systems/`:
+The ~304 crates are grouped into product categories under `ontos/`:
 
 | Cat | What | Cat | What |
 |---|---|---|---|
@@ -61,11 +61,11 @@ plus `serde` / `thiserror`.
 ## Depends on / Depended on by
 
 - **Depends on:** `ao-fndn` — the `fndn-asset` crate, for the shared
-  `HttpServiceAuth` / `ExecutorKind` primitives the per-product types
+  `HttpServiceAuth` / `RunnerKind` primitives the per-product types
   reuse. Nothing else cross-repo.
 - **Depended on by:** the products that discover/extract/emit against
   external systems — `ao-emit`, `ao-extr`, `ao-disc`, `ao-mftr`, `ao-prot`
-  (and `ao-wfdp`) — each consuming the handful of `systems-*` crates for
+  (and `ao-wfdp`) — each consuming the handful of `ontos-*` crates for
   the products it integrates with.
 
 ## Build / test

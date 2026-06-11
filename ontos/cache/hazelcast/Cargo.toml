@@ -1,0 +1,16 @@
+[package]
+name = "ontos-cache-hazelcast"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Hazelcast (in-memory data grid + stream processing): product-fndn crate (Config + Auth + Edition + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cache_hazelcast"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

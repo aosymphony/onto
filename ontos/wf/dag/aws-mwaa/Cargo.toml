@@ -1,0 +1,17 @@
+[package]
+name = "ontos-wf-dag-aws-mwaa"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — Amazon Managed Workflows for Apache Airflow (MWAA): product-fndn crate. Two-layer API — MWAA control plane (airflow.<region>.amazonaws.com) + per-environment Airflow REST."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_aws_mwaa"
+path = "src/lib.rs"
+
+[dependencies]
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "ontos-objstor-lnx-srv-vast-mp-s3"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — VAST Data Platform S3-server surface (CNode-served S3-compatible bucket access against the same DASE namespace exposed via SMB / NFS / proprietary VAST client; lives in objstor/ since the surface is object-shaped): product-fndn crate (Config + Error). Sister to product-lnx-srv-vast-mp-{smb,nfs} (in fs/) + product-lnx-clt-vast."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_objstor_lnx_srv_vast_mp_s3"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fndn-asset.workspace = true

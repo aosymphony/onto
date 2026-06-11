@@ -1,0 +1,16 @@
+[package]
+name = "ontos-db-informix"
+version      = { workspace = true }
+edition      = { workspace = true }
+description  = "AO Platform — IBM Informix: product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_informix"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
