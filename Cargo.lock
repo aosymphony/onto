@@ -243,6 +243,7 @@ dependencies = [
  "onto-registry",
  "serde",
  "thiserror",
+ "wfen-lib-planner",
 ]
 
 [[package]]
@@ -3796,6 +3797,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "7acbf7616c27b194bbb550bf77ed0c2c3e5b7fd1260a93082b95fb7f47959b92"
 dependencies = [
  "unicode-ident",
+]
+
+[[package]]
+name = "wfen-lib-planner"
+version = "0.6.0"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v0.6.0#8aa4a8288e7a30b1181f9d0ae1b63b011d894bce"
+dependencies = [
+ "serde",
+ "thiserror",
 ]
 
 [[package]]

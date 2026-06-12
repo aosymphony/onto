@@ -196,6 +196,48 @@ pub fn to_wfen_yaml(wf: &LogicalWorkflow) -> String {
     out
 }
 
+// ─── wiring: generator (workflow planner) → workload planner ───
+//
+// The generator is the *workflow* planner — it decides what runs in what
+// order. The *workload* planner (`wfen_lib_planner`) decides where each task
+// runs. A generated `LogicalWorkflow` is a workflow (DAG special case), so it
+// maps directly onto the workload planner's `Workflow`.
+
+/// Project the logical workflow onto the workload planner's `Workflow`.
+pub fn to_workload_workflow(wf: &LogicalWorkflow) -> wfen_lib_planner::Workflow {
+    let tasks = wf
+        .steps
+        .iter()
+        .map(|s| wfen_lib_planner::Task {
+            id: s.id.clone(),
+            est_duration: s.est_duration,
+            demand: s.demand.clone(),
+        })
+        .collect();
+    let edges = wf
+        .steps
+        .iter()
+        .flat_map(|s| s.depends_on.iter().map(move |d| (d.clone(), s.id.clone())))
+        .collect();
+    wfen_lib_planner::Workflow { tasks, edges }
+}
+
+/// Compile a goal **and** plan its workload: generate the workflow, then
+/// schedule it onto `nodes` with the deterministic workload planner.
+pub fn generate_and_schedule(
+    req: &GenRequest,
+    nodes: &[wfen_lib_planner::Node],
+    objective: wfen_lib_planner::Objective,
+) -> Result<(LogicalWorkflow, wfen_lib_planner::Schedule), GenError> {
+    use wfen_lib_planner::Planner;
+    let wf = generate(req)?;
+    // The workflow is a valid DAG by construction, so planning cannot fail here.
+    let sched = wfen_lib_planner::ListScheduler
+        .plan(&to_workload_workflow(&wf), nodes, objective)
+        .expect("generated workflow is a schedulable DAG");
+    Ok((wf, sched))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -275,5 +317,20 @@ mod tests {
         let yaml = to_wfen_yaml(&wf);
         assert!(yaml.contains("wfkind: dag"));
         assert!(yaml.contains("command: aoctl aoip pack --source netapp-ontap"));
+    }
+
+    #[test]
+    fn generate_then_schedule_through_workload_planner() {
+        use wfen_lib_planner::{Node, Objective};
+        let r = req(Operation::Pack, &["ontos-stor-netapp-ontap", "ontos-stor-qumulo"], false);
+        // wide node: both pack tasks (cpu/io 1.0 each) run concurrently
+        let wide = vec![Node::new("n1", [("cpu", 2.0), ("io", 2.0)])];
+        let (_wf, s) = generate_and_schedule(&r, &wide, Objective::Makespan).unwrap();
+        assert_eq!(s.placements.len(), 2);
+        assert_eq!(s.makespan, 100);
+        // narrow node: cpu 1.0 cannot hold 1.0+1.0 -> the planner serializes them
+        let narrow = vec![Node::new("n1", [("cpu", 1.0), ("io", 2.0)])];
+        let (_wf, s2) = generate_and_schedule(&r, &narrow, Objective::Makespan).unwrap();
+        assert_eq!(s2.makespan, 200);
     }
 }
