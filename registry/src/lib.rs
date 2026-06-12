@@ -334,11 +334,22 @@ mod tests {
     }
 
     #[test]
-    fn storage_systems_gate_snapdiff_on_protectable() {
-        let stors: Vec<_> = onto_core::all().filter(|o| o.category=="stor").collect();
-        assert!(stors.len() >= 15);
-        for s in stors {
-            assert!(s.actions.contains(&KnownAction::SnapDiff));
+    fn storage_snapdiff_refinement_is_file_only() {
+        let g = |id| onto_core::get(id).unwrap_or_else(|| panic!("missing {id}"));
+        // File NAS with real changed-file APIs → SnapDiff present.
+        for id in ["ontos-stor-netapp-ontap", "ontos-stor-qumulo", "ontos-stor-dell-powerscale"] {
+            assert!(g(id).actions.contains(&KnownAction::SnapDiff), "{id} should snapdiff");
+        }
+        // CAS archive (immutable) → no Snapshot, no SnapDiff.
+        let centera = g("ontos-stor-dell-centera");
+        assert!(!centera.actions.contains(&KnownAction::SnapDiff));
+        assert!(!centera.actions.contains(&KnownAction::Snapshot));
+        // Block-only array → Snapshot yes, SnapDiff no (changed-block, not changed-file).
+        let fa = g("ontos-stor-pure-flasharray");
+        assert!(fa.actions.contains(&KnownAction::Snapshot));
+        assert!(!fa.actions.contains(&KnownAction::SnapDiff));
+        // Every storage system is still Protectable.
+        for s in onto_core::all().filter(|o| o.category == "stor") {
             assert!(s.capabilities.contains(&KnownCapability::Protectable));
         }
     }
