@@ -8,6 +8,7 @@ resolver = "2"
 members = [
     "core",
     "registry",
+    "generator",
     "ontos/bpms/activiti",
     "ontos/bpms/appian",
     "ontos/bpms/bizagi",

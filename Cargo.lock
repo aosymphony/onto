@@ -235,6 +235,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "onto-generator"
+version = "0.6.0"
+dependencies = [
+ "fndn-asset",
+ "onto-core",
+ "onto-registry",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "onto-registry"
 version = "0.6.0"
 dependencies = [
