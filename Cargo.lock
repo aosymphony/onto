@@ -108,8 +108,8 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 
 [[package]]
 name = "fndn-asset"
-version = "0.6.0"
-source = "git+https://github.com/bs2910/ao-fndn.git?tag=v0.6.0#d5d00d03b60e3953fa58a04b5d08568e6ff14268"
+version = "0.7.0"
+source = "git+https://github.com/bs2910/ao-fndn.git?tag=v0.7.0#ea58961fbd6bae49409c2b6849f6c304e23e1b63"
 dependencies = [
  "blake3",
  "chrono",
@@ -228,7 +228,7 @@ checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
 
 [[package]]
 name = "onto-core"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "inventory",
@@ -236,7 +236,7 @@ dependencies = [
 
 [[package]]
 name = "onto-generator"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -248,7 +248,7 @@ dependencies = [
 
 [[package]]
 name = "onto-registry"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -560,7 +560,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-activiti"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -570,7 +570,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-appian"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -580,7 +580,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-bizagi"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -590,7 +590,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-bonita"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -600,7 +600,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-camunda"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -610,7 +610,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-flowable"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -620,7 +620,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-ibm-baw"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -630,7 +630,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-jbpm"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -640,7 +640,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-nintex"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -650,7 +650,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-oracle-bpm"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -660,7 +660,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-pega"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -670,7 +670,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-sap-bpa"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -680,7 +680,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-tibco-bpm"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -690,7 +690,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-aws-elasticache"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -700,7 +700,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-aws-memorydb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -710,7 +710,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-azure-cache-for-redis"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -720,7 +720,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-dragonfly"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -730,7 +730,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-gcp-memorystore"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -740,7 +740,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-hazelcast"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -750,7 +750,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-keydb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -760,7 +760,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-memcached"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -770,7 +770,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cache-redis"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -780,7 +780,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-alibaba-cloud"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -790,7 +790,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-aws"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -800,7 +800,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-azure"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -810,7 +810,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-digitalocean"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -820,7 +820,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-gcp"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -830,7 +830,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-ibm-cloud"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -840,7 +840,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-linode"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -850,7 +850,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cloud-oci"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -860,7 +860,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cm-ansible"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -870,7 +870,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cm-chef"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -880,7 +880,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cm-puppet"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -890,7 +890,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-cm-salt"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -900,7 +900,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-ase"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -910,7 +910,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-cassandra"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -920,7 +920,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-db2"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -930,7 +930,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-db2-zos"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -940,7 +940,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-edb-epas"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -950,7 +950,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-edb-epas-biganimal"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -960,7 +960,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-greenplum"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -970,7 +970,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-informix"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -980,7 +980,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mariadb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -990,7 +990,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mariadb-galera"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1000,7 +1000,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-maxdb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1010,7 +1010,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mongodb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1020,7 +1020,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mongodb-atlas"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1030,7 +1030,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mssql"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1040,7 +1040,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mssql-azure"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1050,7 +1050,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mssql-managed-instance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1060,7 +1060,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mssql-rds"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1070,7 +1070,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mysql"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1080,7 +1080,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mysql-aurora"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1090,7 +1090,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mysql-azureflex"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1100,7 +1100,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mysql-cloudsql"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1110,7 +1110,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-mysql-rds"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1120,7 +1120,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-ora-adb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1130,7 +1130,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-ora-exa"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1140,7 +1140,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-ora-oda"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1150,7 +1150,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-oracle"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1160,7 +1160,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-pg-aurora"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1170,7 +1170,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-pg-cloudsql"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1180,7 +1180,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-pg-flexible"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1190,7 +1190,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-pg-rds"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1200,7 +1200,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-postgres"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1210,7 +1210,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-db-sap-hana"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1220,7 +1220,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fabric-cxl"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1230,7 +1230,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fabric-infiniband"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1240,7 +1240,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fabric-nvlink"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1250,7 +1250,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fabric-nvswitch"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1260,7 +1260,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fabric-omnipath"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1270,7 +1270,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fabric-roce"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1280,7 +1280,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fabric-slingshot"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1290,7 +1290,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-ddn-clt-lustre"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1300,7 +1300,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-ddn-srv-lustre"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1310,7 +1310,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-hpe-clt-lustre"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1320,7 +1320,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-hpe-srv-lustre"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1330,7 +1330,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-btrfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1340,7 +1340,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-9p"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1350,7 +1350,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-beegfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1360,7 +1360,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-ceph"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1370,7 +1370,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-ceph-fuse"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1380,7 +1380,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-gpfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1390,7 +1390,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-lustre"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1400,7 +1400,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1410,7 +1410,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-nss-ncp"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1420,7 +1420,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-rclone-mount"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1430,7 +1430,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-smb-kcifs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1440,7 +1440,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-smb-smbc"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1450,7 +1450,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-sshfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1460,7 +1460,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-vast"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1470,7 +1470,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-vdura"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1480,7 +1480,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-webdav"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1490,7 +1490,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-clt-wekafs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1500,7 +1500,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-ext4"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1510,7 +1510,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-f2fs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1520,7 +1520,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-9p"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1530,7 +1530,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-beegfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1540,7 +1540,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-ceph-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1550,7 +1550,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-ceph-smb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1560,7 +1560,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-gpfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1570,7 +1570,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-lustre"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1580,7 +1580,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-nfs-ganesha"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1590,7 +1590,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-nfs-kernel"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1600,7 +1600,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-nss"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1610,7 +1610,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-smb-ksmbd"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1620,7 +1620,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-smb-samba"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1630,7 +1630,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-vast-mp-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1640,7 +1640,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-vast-mp-smb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1650,7 +1650,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-vdura-mp-directflow"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1660,7 +1660,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-vdura-mp-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1670,7 +1670,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-vdura-mp-smb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1680,7 +1680,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-webdav-apache-mod-dav"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1690,7 +1690,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-webdav-lighttpd-dav"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1700,7 +1700,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-webdav-nginx-dav"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1710,7 +1710,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-wekafs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1720,7 +1720,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-wekafs-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1730,7 +1730,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-srv-wekafs-smb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1740,7 +1740,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-tmpfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1750,7 +1750,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-vxcfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1760,7 +1760,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-vxfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1770,7 +1770,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-xfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1780,7 +1780,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-lnx-zfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1790,7 +1790,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-mac-apfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1800,7 +1800,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-mac-hfs-plus"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1810,7 +1810,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-sol-zfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1820,7 +1820,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-srv-onefs-mp-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1830,7 +1830,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-srv-onefs-mp-smb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1840,7 +1840,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-srv-qumulo-mp-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1850,7 +1850,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-srv-qumulo-mp-smb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1860,7 +1860,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-srv-weka-appliance-fs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1870,7 +1870,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-srv-weka-appliance-nfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1880,7 +1880,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-srv-weka-appliance-smb"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1890,7 +1890,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-win-exfat"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1900,7 +1900,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-win-ntfs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1910,7 +1910,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-fs-win-refs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1920,7 +1920,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-iac-bicep"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1930,7 +1930,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-iac-cloudformation"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1940,7 +1940,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-iac-opentofu"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1950,7 +1950,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-iac-pulumi"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1960,7 +1960,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-iac-terraform"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1970,7 +1970,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-auth0"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1980,7 +1980,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-aws-cognito"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -1990,7 +1990,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-gcp-identity-platform"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2000,7 +2000,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-keycloak"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2010,7 +2010,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-microsoft-entra-id"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2020,7 +2020,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-okta"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2030,7 +2030,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-onelogin"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2040,7 +2040,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-idp-ping-identity"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2050,7 +2050,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-ipaas-make"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2060,7 +2060,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-ipaas-n8n"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2070,7 +2070,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-ipaas-opentext-ac"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2080,7 +2080,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-ipaas-power-automate"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2090,7 +2090,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-ipaas-servicenow-flow"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2100,7 +2100,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-ipaas-zapier"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2110,7 +2110,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-axway"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2120,7 +2120,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-bmc"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2130,7 +2130,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-cleo"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2140,7 +2140,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-coviant"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2150,7 +2150,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-globalscape"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2160,7 +2160,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-ibm-sfg"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2170,7 +2170,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-jscape"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2180,7 +2180,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-solarwinds"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2190,7 +2190,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-mftr-stonebranch"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2200,7 +2200,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-activemq"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2210,7 +2210,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-aws-eventbridge"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2220,7 +2220,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-aws-kinesis"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2230,7 +2230,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-aws-sns"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2240,7 +2240,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-aws-sqs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2250,7 +2250,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-azure-event-grid"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2260,7 +2260,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-azure-event-hubs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2270,7 +2270,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-azure-service-bus"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2280,7 +2280,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-gcp-pubsub"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2290,7 +2290,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-ibm-mq"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2300,7 +2300,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-kafka"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2310,7 +2310,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-nats"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2320,7 +2320,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-pulsar"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2330,7 +2330,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-msg-rabbitmq"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2340,7 +2340,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-arista"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2350,7 +2350,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-cisco"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2360,7 +2360,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-cumulus"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2370,7 +2370,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-f5"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2380,7 +2380,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-fortinet"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2390,7 +2390,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-juniper"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2400,7 +2400,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-palo-alto"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2410,7 +2410,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-net-sonicwall"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2420,7 +2420,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-azure-blob"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2429,7 +2429,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-gcp-cloud-storage"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2438,7 +2438,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-lnx-srv-ceph-rgw"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2448,7 +2448,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-lnx-srv-vast-mp-s3"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2458,7 +2458,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-lnx-srv-vdura-mp-s3"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2468,7 +2468,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-lnx-srv-wekafs-s3"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2478,7 +2478,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-s3"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2489,7 +2489,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-srv-hcp-appliance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2499,7 +2499,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-srv-hcp-cloud"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2509,7 +2509,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-srv-hcp-ucp"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2519,7 +2519,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-srv-hcp-vm"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2529,7 +2529,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-srv-onefs-mp-s3"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2539,7 +2539,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-srv-qumulo-mp-s3"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2549,7 +2549,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-objstor-srv-weka-s3"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2559,7 +2559,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-obsy-datadog"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2569,7 +2569,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-obsy-grafana"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2579,7 +2579,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-obsy-kibana"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2589,7 +2589,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-obsy-perses"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2599,7 +2599,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-obsy-splunk"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2609,7 +2609,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-aks"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2619,7 +2619,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-eks"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2629,7 +2629,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-gke"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2639,7 +2639,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-k3s"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2649,7 +2649,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-kubernetes"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2659,7 +2659,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-nomad"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2669,7 +2669,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-oke"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2679,7 +2679,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-openshift"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2689,7 +2689,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-orc-rancher"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2699,7 +2699,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-acronis"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2709,7 +2709,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-arcserve"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2719,7 +2719,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-avamar"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2729,7 +2729,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-avamar-appliance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2739,7 +2739,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-cohesity"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2749,7 +2749,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-cohesity-appliance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2759,7 +2759,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-commvault"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2769,7 +2769,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-commvault-appliance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2779,7 +2779,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-datto"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2789,7 +2789,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-datto-appliance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2799,7 +2799,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-networker"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2809,7 +2809,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-rubrik"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2819,7 +2819,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-rubrik-appliance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2829,7 +2829,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-spectrum-protect"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2839,7 +2839,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-veeam"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2849,7 +2849,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-veritas-netbackup"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2859,7 +2859,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-prot-veritas-netbackup-appliance"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2869,7 +2869,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-automation-anywhere"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2879,7 +2879,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-blue-prism"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2889,7 +2889,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-ibm-rpa"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2899,7 +2899,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-nice-apa"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2909,7 +2909,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-pega-rpa"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2919,7 +2919,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-power-automate-desktop"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2929,7 +2929,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-tungsten"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2939,7 +2939,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-uipath"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2949,7 +2949,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-rpa-workfusion"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2959,7 +2959,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-saas-confluence"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2969,7 +2969,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-saas-google-workspace"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2979,7 +2979,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-saas-jira"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2989,7 +2989,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-saas-m365"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -2999,7 +2999,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-saas-salesforce"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3009,7 +3009,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-saas-slack"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3019,7 +3019,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-brocade-san"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3029,7 +3029,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-ceph"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3039,7 +3039,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-cisco-mds"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3049,7 +3049,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-ddn-lustre"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3059,7 +3059,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-dell-centera"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3070,7 +3070,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-dell-powerscale"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3080,7 +3080,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-fujitsu-eternus"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3091,7 +3091,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-hitachi-hnas"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3102,7 +3102,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-hpe-clusterstor"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3112,7 +3112,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-huawei-oceanstor-dorado"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3123,7 +3123,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-huawei-oceanstor-pacific"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3134,7 +3134,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-ibm-storage-scale"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3144,7 +3144,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-netapp-ontap"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3154,7 +3154,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-pure-flasharray"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3164,7 +3164,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-pure-flashblade"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3174,7 +3174,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-qumulo"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3184,7 +3184,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-vast"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3194,7 +3194,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-vdura"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3204,7 +3204,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-weka"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3214,7 +3214,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-hyperv"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3224,7 +3224,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-kubevirt"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3234,7 +3234,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-libvirt"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3244,7 +3244,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-nutanix"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3254,7 +3254,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-proxmox"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3264,7 +3264,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-vsphere"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3274,7 +3274,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-cicd-github-actions"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3284,7 +3284,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-cicd-gitlab"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3294,7 +3294,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-cicd-jenkins"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3304,7 +3304,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-airflow"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3314,7 +3314,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-astro"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3324,7 +3324,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-aws-mwaa"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3334,7 +3334,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-azure-data-factory"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3344,7 +3344,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-dagster"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3354,7 +3354,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-dolphinscheduler"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3364,7 +3364,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-gcp-cloud-composer"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3374,7 +3374,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-kestra"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3384,7 +3384,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-prefect"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3394,7 +3394,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-itom-opentext-oo"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3404,7 +3404,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-activebatch"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3414,7 +3414,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-anow"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3424,7 +3424,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-automic"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3434,7 +3434,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-autosys"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3444,7 +3444,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-ca-wla"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3455,7 +3455,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-controlm"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3465,7 +3465,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-flux"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3475,7 +3475,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-hcl"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3485,7 +3485,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-iwa"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3495,7 +3495,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-redwood"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3505,7 +3505,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-stonebranch"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3515,7 +3515,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-job-tidal"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3525,7 +3525,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-altair-grid-engine"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3535,7 +3535,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-aws-batch"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3545,7 +3545,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-htcondor"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3555,7 +3555,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-lsf"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3565,7 +3565,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-moab"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3575,7 +3575,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-openpbs"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3585,7 +3585,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-pbs-pro"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3595,7 +3595,7 @@ dependencies = [
 
 [[package]]
 name = "ontos-wl-slurm"
-version = "0.6.0"
+version = "0.7.0"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3801,8 +3801,8 @@ dependencies = [
 
 [[package]]
 name = "wfen-lib-planner"
-version = "0.6.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v0.6.0#8aa4a8288e7a30b1181f9d0ae1b63b011d894bce"
+version = "0.7.0"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v0.7.0#d50cb8180ab5971d68befb7603acd22f72871ddb"
 dependencies = [
  "serde",
  "thiserror",
