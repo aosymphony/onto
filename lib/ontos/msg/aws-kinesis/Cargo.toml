@@ -1,6 +1,6 @@
 [package]
 name = "ontos-msg-aws-kinesis"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — AWS Kinesis Data Streams (managed real-time streaming — Kafka-equivalent): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

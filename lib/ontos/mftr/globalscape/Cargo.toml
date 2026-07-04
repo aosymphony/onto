@@ -1,6 +1,6 @@
 [package]
 name = "ontos-mftr-globalscape"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Fortra GlobalScape EFT product-fndn crate. REST is at <base>/admin/api/ covering sites / event-rules / users / groups / audit-events."
 authors      = { workspace = true }

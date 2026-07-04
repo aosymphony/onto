@@ -1,6 +1,6 @@
 [package]
 name = "ontos-net-cumulus"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — NVIDIA Cumulus Linux — Debian-based NOS for whitebox switches; standard Linux networking stack + NCLU / NVIDIA Air.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

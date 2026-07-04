@@ -1,6 +1,6 @@
 [package]
 name = "ontos-net-cisco"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Cisco — multi-OS network products (IOS / IOS-XE / IOS-XR / NX-OS); switches, routers, datacenter fabrics; mgmt via SSH CLI / NETCONF / RESTCONF / DNAC API.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

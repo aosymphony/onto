@@ -1,6 +1,6 @@
 [package]
 name = "ontos-mftr-cleo"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Cleo MFTR product-fndn crate. REST is at <base>/api/ on Cleo Harmony / VLTrader covering mailboxes / actions / triggers / schedules / certificates / applications / audit-events."
 authors      = { workspace = true }

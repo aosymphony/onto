@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-mariadb-galera"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — MariaDB Galera Cluster: product-fndn crate (Config + ReleaseTrack + Error)."
 authors      = { workspace = true }

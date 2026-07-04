@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fabric-nvlink"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — NVIDIA NVLink — GPU-to-GPU direct interconnect (intra-server). Latest gen 5 (NVL5) at 1.8 TB/s; used in DGX / HGX systems for tight GPU coupling.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-bpms-jbpm"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Red Hat jBPM (KIE Server): product-fndn crate (Config, Auth alias, Error)."
 authors      = { workspace = true }

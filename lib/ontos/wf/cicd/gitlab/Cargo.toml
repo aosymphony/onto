@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-cicd-gitlab"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — GitLab CI/CD product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface is the GitLab v4 API at <base>/api/v4/... covering pipelines / jobs / runners / variables / pipeline-schedules / repository-files (.gitlab-ci.yml lives in-repo)."
 authors      = { workspace = true }

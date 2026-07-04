@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-job-automic"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Broadcom Automic Workload Automation: product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }

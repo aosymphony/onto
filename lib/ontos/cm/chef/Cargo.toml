@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cm-chef"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Progress Chef Infra Server product-fndn crate. REST is at <base>/organizations/{org}/... + Chef Automate at <automate>/api/v0/ for run-history."
 authors      = { workspace = true }

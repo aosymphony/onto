@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-lnx-srv-wekafs-s3"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — WekaFS S3-protocol gateway (S3-compatible bucket access against the same WekaFS namespace exposed via SMB / NFS / native WEKA client; targeted at AI / ML pipelines): product-fndn crate (Config + Error). Sister to product-lnx-srv-wekafs-{smb,nfs} + product-lnx-srv-wekafs."
 authors      = { workspace = true }

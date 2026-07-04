@@ -1,6 +1,6 @@
 [package]
 name = "ontos-orc-gke"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — GCP GKE (Google Kubernetes Engine — managed Kubernetes on GCP): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

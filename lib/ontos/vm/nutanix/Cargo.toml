@@ -1,6 +1,6 @@
 [package]
 name = "ontos-vm-nutanix"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Nutanix Prism Central / Element: product-fndn crate (Config, Auth alias, Error)."
 authors      = { workspace = true }

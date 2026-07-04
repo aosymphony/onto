@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-srv-hcp-ucp"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Hitachi Content Platform on Hitachi UCP (Unified Compute Platform — converged compute + storage on Hitachi's reference architecture, common in private-cloud + service-provider deployments): product-fndn crate (Config + Error). Sister to product-hcp-{appliance,vm,cloud}."
 authors      = { workspace = true }

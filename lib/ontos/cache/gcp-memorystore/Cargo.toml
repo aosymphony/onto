@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cache-gcp-memorystore"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — GCP Memorystore (managed Redis / Valkey / Memcached): product-fndn crate (Config + Auth + Engine + Tier + Error)."
 authors      = { workspace = true }

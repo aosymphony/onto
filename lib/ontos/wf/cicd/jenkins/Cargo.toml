@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-cicd-jenkins"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Jenkins CI/CD automation server (CloudBees / OSS): product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface is the JSON tree at <base>/api/json and per-object /<job|computer|view|queue>/api/json."
 authors      = { workspace = true }

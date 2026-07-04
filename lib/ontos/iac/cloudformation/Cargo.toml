@@ -1,6 +1,6 @@
 [package]
 name = "ontos-iac-cloudformation"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — AWS CloudFormation product-fndn crate (Config, ObjectType, Auth alias, Error). Surface is the AWS CloudFormation API (Sigv4-signed) covering Stack / StackSet / ChangeSet / Template / Resource / StackPolicy / DriftDetection."
 authors      = { workspace = true }

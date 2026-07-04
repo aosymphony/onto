@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fabric-slingshot"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — HPE Cray Slingshot — Ethernet-based high-perf interconnect for HPE Cray supercomputers (EX / Apollo); congestion control + adaptive routing tuned for HPC.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

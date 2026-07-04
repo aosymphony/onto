@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cache-dragonfly"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Dragonfly (modern Redis/Memcached-compatible in-memory store): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

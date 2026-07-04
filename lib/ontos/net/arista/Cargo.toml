@@ -1,6 +1,6 @@
 [package]
 name = "ontos-net-arista"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Arista Networks — EOS-based datacenter switching (7000/7300/7500/7800 series); CloudVision controller; eAPI (JSON-RPC over HTTPS) + SSH CLI.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

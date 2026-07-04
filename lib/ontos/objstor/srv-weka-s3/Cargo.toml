@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-srv-weka-s3"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — WEKA S3-server (vendor-namespace WEKA Object Store / WekaFS S3 surface; uses the `weka-` vendor prefix instead of `lnx-srv-wekafs-`): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

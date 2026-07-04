@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-mysql-cloudsql"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — GCP Cloud SQL for MySQL: product-fndn crate (Config + Error)."
 authors      = { workspace = true }

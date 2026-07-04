@@ -1,6 +1,6 @@
 [package]
 name = "ontos-orc-kubernetes"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Kubernetes: product-fndn crate (Config, Error). Shell-based via kubectl; uses RunnerKind."
 authors      = { workspace = true }

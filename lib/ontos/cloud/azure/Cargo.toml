@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cloud-azure"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Microsoft Azure subscription/tenant — root identity for Azure resources; spans Entra ID / Compute / Storage / SQL / VNet / Mgmt Groups / billing / Cost Management.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

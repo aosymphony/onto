@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-job-anow"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Beta Systems ANOW! workload-automation: product-fndn crate (Config, ObjectType, Auth alias, Error). RPC-style REST surface on top of SmartGWT RestDataSource, served from /automatenow/api/."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cloud-ibm-cloud"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — IBM Cloud account — IBM's public cloud (formerly SoftLayer + IBM Bluemix); IaaS + PaaS + Watson AI services.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

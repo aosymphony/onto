@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cache-azure-cache-for-redis"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Azure Cache for Redis (managed Redis OSS / Enterprise on Azure): product-fndn crate (Config + Auth + Tier + Error)."
 authors      = { workspace = true }

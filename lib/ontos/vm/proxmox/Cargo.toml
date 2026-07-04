@@ -1,6 +1,6 @@
 [package]
 name = "ontos-vm-proxmox"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Proxmox VE: product-fndn crate (Config, Error). Shell-based via pvesh; REST integration future."
 authors      = { workspace = true }

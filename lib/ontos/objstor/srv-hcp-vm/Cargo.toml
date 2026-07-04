@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-srv-hcp-vm"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Hitachi Content Platform virtual appliance (HCP VM — same HCP software as the appliance, deployed on customer hypervisors: VMware vSphere / Hyper-V / KVM): product-fndn crate (Config + Error). Sister to product-hcp-{appliance,ucp,cloud}."
 authors      = { workspace = true }

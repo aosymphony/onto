@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fabric-cxl"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Compute Express Link — open standard for memory-coherent CPU↔accelerator + memory pooling. CXL.io (PCIe-like) / CXL.cache (coherent) / CXL.mem (memory). 1.x → 3.x evolution.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

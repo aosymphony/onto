@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-s3"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — generic S3-compatible object store: product-fndn crate (Profile registry, parsers, response types). Shared between AWS S3, MinIO, Ceph RGW, AIStore, and the long tail of S3-compatible providers."
 authors      = { workspace = true }

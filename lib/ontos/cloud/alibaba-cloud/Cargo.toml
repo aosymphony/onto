@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cloud-alibaba-cloud"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Alibaba Cloud account — Asia-dominant public cloud; ECS / OSS / RDS / VPC / RAM-based identity. APIs at <region>.aliyuncs.com.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

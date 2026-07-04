@@ -1,6 +1,6 @@
 [package]
 name = "ontos-net-fortinet"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Fortinet — FortiOS (FortiGate firewalls + FortiSwitch + FortiAP + FortiManager); REST API + CLI.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

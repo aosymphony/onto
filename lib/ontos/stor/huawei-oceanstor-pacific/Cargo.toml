@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-huawei-oceanstor-pacific"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Huawei OceanStor Pacific (distributed scale-out file/object/HDFS): product-fndn crate (Config + DiscoveryResult vocabulary)."
 authors      = { workspace = true }

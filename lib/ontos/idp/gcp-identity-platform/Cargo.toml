@@ -1,6 +1,6 @@
 [package]
 name = "ontos-idp-gcp-identity-platform"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — GCP Identity Platform (formerly Firebase Authentication for backend; same engine). Tenant or project-level identity. Auth via GCP service account or Application Default Credentials. Notable: Project / Tenant / Provider (email, Google, Microsoft, Apple, GitHub, etc.) / MFA Provider / Anonymous Auth."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-job-iwa"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — IBM Workload Automation (formerly TWS): product-fndn crate (Config, Auth alias, Error)."
 authors      = { workspace = true }

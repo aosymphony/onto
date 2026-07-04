@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-dell-powerscale"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Dell PowerScale hardware appliance (formerly Isilon — F-/H-/A-series chassis). Sister to product-onefs (OneFS software FS that runs on this appliance)."
 authors      = { workspace = true }

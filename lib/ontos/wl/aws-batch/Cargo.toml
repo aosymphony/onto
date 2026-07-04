@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wl-aws-batch"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — AWS Batch (managed batch computing on EC2 / Fargate / EKS): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-azure-blob"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Azure Blob Storage: product-fndn crate (Config, Container, Result)."
 authors      = { workspace = true }

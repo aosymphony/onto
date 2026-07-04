@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-dag-gcp-cloud-composer"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Google Cloud Composer (managed Apache Airflow on GCP): product-fndn crate. Two-layer API — Composer control plane (composer.googleapis.com) + per-environment Airflow REST."
 authors      = { workspace = true }

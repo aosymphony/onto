@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-lnx-srv-ceph-rgw"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Ceph RADOS Gateway (RGW) — S3- and Swift-compatible object endpoint sitting on top of a Ceph RADOS cluster (the canonical Ceph object surface): product-fndn crate (Config + Error). Sister to product-lnx-srv-ceph-smb / product-lnx-srv-ceph-nfs (in fs/) + product-ceph (cluster vocabulary in stor/)."
 authors      = { workspace = true }

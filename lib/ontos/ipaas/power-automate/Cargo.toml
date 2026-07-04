@@ -1,6 +1,6 @@
 [package]
 name = "ontos-ipaas-power-automate"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Microsoft Power Automate: product-fndn crate (Config, Auth alias, Error)."
 authors      = { workspace = true }

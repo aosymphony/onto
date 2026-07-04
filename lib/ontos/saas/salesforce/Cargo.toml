@@ -1,6 +1,6 @@
 [package]
 name = "ontos-saas-salesforce"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Salesforce (Sales Cloud / Service Cloud / custom orgs via REST API + Bulk API + Tooling API): product-fndn crate (Config, Auth, Error)."
 authors      = { workspace = true }

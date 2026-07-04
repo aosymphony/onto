@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-lnx-vxcfs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Veritas Cluster File System (CFS) — VxFS's shared-disk cluster extension under InfoScale, peer-cluster (every node both client and server): product-fndn crate (Config + Error). Sister to product-lnx-vxfs (the single-host base FS)."
 authors      = { workspace = true }

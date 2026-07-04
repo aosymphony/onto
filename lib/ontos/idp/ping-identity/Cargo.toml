@@ -1,6 +1,6 @@
 [package]
 name = "ontos-idp-ping-identity"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Ping Identity (Thoma Bravo PE-owned, merged with ForgeRock 2023). Enterprise IdP — strong presence in regulated industries. Products: PingFederate (federation), PingOne (cloud SSO), PingDirectory (LDAP), PingAccess (web access mgmt), PingAuthorize (fine-grained authz). Identity is product + environment ID + region."
 authors      = { workspace = true }

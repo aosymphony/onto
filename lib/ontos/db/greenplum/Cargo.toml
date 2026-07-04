@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-greenplum"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Greenplum (MPP analytics, Postgres-derived): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

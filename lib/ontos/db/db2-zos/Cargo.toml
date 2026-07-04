@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-db2-zos"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — IBM Db2 for z/OS: product-fndn crate (Config + Error)."
 authors      = { workspace = true }

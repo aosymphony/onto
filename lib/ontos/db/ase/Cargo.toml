@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-ase"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — SAP Adaptive Server Enterprise (ASE, formerly Sybase ASE): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

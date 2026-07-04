@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-lnx-f2fs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — F2FS (Flash-Friendly FS, Samsung-originated, mainline Linux since 3.8): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

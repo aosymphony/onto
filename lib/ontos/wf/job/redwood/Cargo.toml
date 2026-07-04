@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-job-redwood"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Redwood Software RunMyJobs: product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }

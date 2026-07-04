@@ -1,6 +1,6 @@
 [package]
 name = "ontos-rpa-tungsten"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Tungsten Automation RPA (formerly Kofax RPA; rebranded 2024 after Kofax was renamed Tungsten Automation): product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }

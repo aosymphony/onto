@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-srv-qumulo-mp-smb"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Qumulo Core (scale-out NAS — on-prem appliance + Cloud Q): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

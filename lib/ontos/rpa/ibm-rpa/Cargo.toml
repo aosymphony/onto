@@ -1,6 +1,6 @@
 [package]
 name = "ontos-rpa-ibm-rpa"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — IBM Robotic Process Automation (formerly WDG Automation; acquired by IBM in 2020 and rebranded): product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }

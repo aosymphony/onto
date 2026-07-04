@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cm-puppet"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Perforce Puppet Enterprise product-fndn crate. Surface spans the Classifier API (/classifier-api/v1/), PuppetDB query API (/pdb/query/v4/), and Orchestrator API (/orchestrator/v1/)."
 authors      = { workspace = true }

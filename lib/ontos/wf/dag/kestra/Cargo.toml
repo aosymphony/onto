@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-dag-kestra"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Kestra (Kestra, France-headquartered) YAML-based workflow orchestrator: product-fndn crate. REST API at <base>/api/v1 covering flows, executions, triggers, templates, namespaces."
 authors      = { workspace = true }

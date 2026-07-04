@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-ceph"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Ceph: product-fndn crate (Config + AccessPattern + cluster topology vocabulary). Shared across the 4 sub-discoverers (cluster/rados/rbd/rgw)."
 authors      = { workspace = true }

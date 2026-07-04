@@ -1,6 +1,6 @@
 [package]
 name = "ontos-net-f5"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — F5 Networks — BIG-IP TMOS load balancers + ASM/AFM/APM modules; iControl REST API + tmsh CLI.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

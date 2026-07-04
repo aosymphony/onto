@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-win-refs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — ReFS (Resilient File System, Windows Server next-gen FS): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

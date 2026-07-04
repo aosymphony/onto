@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cloud-gcp"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Google Cloud Platform project/organization — root identity for GCP resources; spans IAM / Compute Engine / Cloud Storage / Cloud SQL / VPC / billing / Resource Hierarchy.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-job-ca-wla"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Broadcom CA Workload Automation: product-fndn crate (Config, ObjectType, Auth alias, Error). Consumed by the discoverer/extractor/emitter adapters; depends only on canonical fndn crates."
 authors      = { workspace = true }

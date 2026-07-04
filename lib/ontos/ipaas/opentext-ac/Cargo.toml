@@ -1,6 +1,6 @@
 [package]
 name = "ontos-ipaas-opentext-ac"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — OpenText Application Center (iPaaS-style integration platform): product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }

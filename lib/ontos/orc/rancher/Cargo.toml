@@ -1,6 +1,6 @@
 [package]
 name = "ontos-orc-rancher"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — SUSE Rancher (multi-cluster Kubernetes management): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

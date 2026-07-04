@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-lnx-srv-nss"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Novell Storage Services (NSS) on Open Enterprise Server: product-fndn crate (Config + Error)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-orc-nomad"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — HashiCorp Nomad (workload orchestrator — not Kubernetes): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

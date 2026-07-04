@@ -1,6 +1,6 @@
 [package]
 name = "onto-core"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — ontology registration substrate: the OntosType descriptor + link-time registry every ontos-* self-registers into. Object kinds + capabilities + actions + links, symbolic (not vectors)."
 authors      = { workspace = true }

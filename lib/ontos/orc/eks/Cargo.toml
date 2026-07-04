@@ -1,6 +1,6 @@
 [package]
 name = "ontos-orc-eks"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — AWS EKS (Elastic Kubernetes Service — managed Kubernetes on AWS): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

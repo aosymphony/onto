@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cloud-linode"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Akamai Linode account — developer-focused cloud (Linodes / Object Storage / Managed DBs / LKE).: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

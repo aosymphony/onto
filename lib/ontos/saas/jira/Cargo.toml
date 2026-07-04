@@ -1,6 +1,6 @@
 [package]
 name = "ontos-saas-jira"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Atlassian Jira (Cloud / Data Center / Server) — projects / issues / sprints / boards via REST API: product-fndn crate (Config, Auth, Edition, Error)."
 authors      = { workspace = true }

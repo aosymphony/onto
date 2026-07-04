@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-dag-astro"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Astronomer Astro (managed Airflow with enterprise wrapper): product-fndn crate. Two-layer API — Astro control plane (Astronomer) + per-environment Airflow REST."
 authors      = { workspace = true }

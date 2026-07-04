@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-gcp-cloud-storage"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Google Cloud Storage (GCS): product-fndn crate (Config, Bucket, Result)."
 authors      = { workspace = true }

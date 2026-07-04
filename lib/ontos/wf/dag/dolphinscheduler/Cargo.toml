@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-dag-dolphinscheduler"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Apache DolphinScheduler (ASF; major in China, growing EU): product-fndn crate. REST API at <base>/dolphinscheduler covering projects, process-definitions, schedules, task-definitions, worker-groups."
 authors      = { workspace = true }

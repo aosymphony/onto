@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cm-salt"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — SaltStack product-fndn crate. REST surface is salt-api at <base>/, /login, /run, /jobs (cherrypy or rest_cherrypy module)."
 authors      = { workspace = true }

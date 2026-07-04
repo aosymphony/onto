@@ -1,6 +1,6 @@
 [package]
 name = "ontos-idp-auth0"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Auth0 (Okta-acquired 2021). Developer-focused IdP. Tenant URL: <tenant>.<region>.auth0.com. Mgmt API via M2M Client Credentials (OAuth2 client_credentials grant). Notable vocabulary: Tenant / Application / API / Connection / Rule / Action / Hook (legacy)."
 authors      = { workspace = true }

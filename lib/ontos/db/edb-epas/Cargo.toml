@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-edb-epas"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — EDB EPAS (Postgres Advanced Server, Oracle-compat): product-fndn crate."
 authors      = { workspace = true }

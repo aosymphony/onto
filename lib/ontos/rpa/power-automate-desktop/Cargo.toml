@@ -1,6 +1,6 @@
 [package]
 name = "ontos-rpa-power-automate-desktop"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Microsoft Power Automate Desktop (the RPA component of Power Automate): product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface under api.flow.microsoft.com/.../desktopFlows. Distinct from `ipaas/power-automate` (the cloud iPaaS variant)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-srv-hcp-cloud"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — HCP for Cloud Scale (multi-cloud HCP variant — S3-compatible endpoints in AWS / Azure / on-prem, designed for cloud-native + hybrid object workloads): product-fndn crate (Config + Error). Sister to product-hcp-{appliance,vm,ucp}."
 authors      = { workspace = true }

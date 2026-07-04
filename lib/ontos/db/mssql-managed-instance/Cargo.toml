@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-mssql-managed-instance"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Azure SQL Managed Instance (single-tenant managed SQL Server): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-msg-activemq"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Apache ActiveMQ (Classic 5.x + Artemis): product-fndn crate (Config + Auth + Edition + Error)."
 authors      = { workspace = true }

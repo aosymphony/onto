@@ -1,6 +1,6 @@
 [package]
 name = "ontos-obsy-grafana"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Grafana Labs Grafana product-fndn crate. REST surface is <base>/api/ covering organisations / folders / dashboards / datasources / alert-rules / contact-points / teams / annotations."
 authors      = { workspace = true }

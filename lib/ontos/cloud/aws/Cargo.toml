@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cloud-aws"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Amazon Web Services account/Organization — root identity for AWS resources; spans IAM / EC2 / S3 / RDS / VPC / Route53 / billing / Organization-level OUs.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

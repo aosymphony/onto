@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-pg-flexible"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Azure Database for Postgres Flexible Server: product-fndn crate (Config + Error)."
 authors      = { workspace = true }

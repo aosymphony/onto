@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-mssql-rds"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — AWS RDS for SQL Server: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

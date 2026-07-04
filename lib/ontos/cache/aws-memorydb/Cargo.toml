@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cache-aws-memorydb"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — AWS MemoryDB (Redis-compatible durable in-memory store): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

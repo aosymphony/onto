@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cm-ansible"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Red Hat Ansible Automation Platform (AAP) product-fndn crate. REST surface is AAP at <base>/api/v2/ covering organizations / inventories / hosts / groups / projects / job-templates / jobs / schedules / credentials / teams."
 authors      = { workspace = true }

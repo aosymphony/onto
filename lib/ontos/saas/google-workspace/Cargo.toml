@@ -1,6 +1,6 @@
 [package]
 name = "ontos-saas-google-workspace"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Google Workspace (Gmail / Drive / Calendar / Chat / Meet via Admin SDK + Drive + Gmail APIs): product-fndn crate (Config, Workload, Auth, Error)."
 authors      = { workspace = true }

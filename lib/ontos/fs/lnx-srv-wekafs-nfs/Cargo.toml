@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-lnx-srv-wekafs-nfs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — WekaFS NFS-protocol gateway (NFSv3 / NFSv4.x server view of the same WekaFS namespace exposed via SMB / S3 / native WEKA client): product-fndn crate (Config + Error). Sister to product-lnx-srv-wekafs-{smb,s3} + product-lnx-srv-wekafs."
 authors      = { workspace = true }

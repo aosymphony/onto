@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-cicd-github-actions"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — GitHub Actions CI/CD orchestrator (SaaS api.github.com + GitHub Enterprise Server <host>/api/v3): product-fndn crate (Config, ObjectType, Auth alias, Error). REST surface lives under /repos/{owner}/{repo}/actions/* and /orgs/{org}/actions/*."
 authors      = { workspace = true }

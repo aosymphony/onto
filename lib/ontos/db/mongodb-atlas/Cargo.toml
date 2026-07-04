@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-mongodb-atlas"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — MongoDB Atlas (cloud DBaaS): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

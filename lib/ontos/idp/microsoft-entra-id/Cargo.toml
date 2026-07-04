@@ -1,6 +1,6 @@
 [package]
 name = "ontos-idp-microsoft-entra-id"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Microsoft Entra ID (formerly Azure Active Directory). Microsoft's cloud IdP. Tenant identifier: tenant-id (UUID). Auth via OAuth2 client-credentials (service principal) or device code. APIs: Microsoft Graph (graph.microsoft.com) for users/groups/apps/policies; Entra-specific endpoints for Conditional Access, Identity Protection, PIM, B2C/B2B."
 authors      = { workspace = true }

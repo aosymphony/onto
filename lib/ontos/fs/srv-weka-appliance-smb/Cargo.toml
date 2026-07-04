@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-srv-weka-appliance-smb"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — WEKApod hardware-appliance SMB-server gateway (SMB2/3 protocol gateway pods inside the appliance, against the same WekaFS namespace exposed via NFS / native WEKA client): product-fndn crate (Config + Error). Sister to product-srv-weka-appliance-{fs,nfs} + product-weka-appliance."
 authors      = { workspace = true }

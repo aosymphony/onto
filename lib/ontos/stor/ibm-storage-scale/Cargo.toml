@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-ibm-storage-scale"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — IBM Storage Scale System / Elastic Storage Server (ESS) appliance hardware. Sister to product-gpfs (IBM Storage Scale software, formerly GPFS / Spectrum Scale)."
 authors      = { workspace = true }

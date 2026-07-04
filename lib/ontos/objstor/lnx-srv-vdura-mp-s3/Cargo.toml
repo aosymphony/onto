@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-lnx-srv-vdura-mp-s3"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — VDURA / PanFS S3-gateway surface (S3-compatible object endpoint served from the realm director, parallel sibling to the SMB / NFS / DirectFlow surfaces against the same data): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

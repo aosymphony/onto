@@ -1,6 +1,6 @@
 [package]
 name = "ontos-saas-m365"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Microsoft 365 (Exchange/OneDrive/SharePoint/Teams via Graph API): product-fndn crate (Config, Workload, Auth alias, Error)."
 authors      = { workspace = true }

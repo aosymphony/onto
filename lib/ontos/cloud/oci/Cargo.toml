@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cloud-oci"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Oracle Cloud Infrastructure tenancy — root identity for OCI resources; spans Identity / Compute / Block Volume / Object Storage / Autonomous DB / VCN / Compartment hierarchy.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

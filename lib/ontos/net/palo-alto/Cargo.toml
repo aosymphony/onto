@@ -1,6 +1,6 @@
 [package]
 name = "ontos-net-palo-alto"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Palo Alto Networks — PAN-OS firewalls (PA-series + Panorama mgmt + Prisma SD-WAN/Access cloud); REST + XML APIs.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

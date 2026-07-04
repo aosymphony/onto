@@ -1,6 +1,6 @@
 [package]
 name = "ontos-objstor-srv-onefs-mp-s3"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Dell PowerScale OneFS S3-server surface (S3-compatible bucket access against the same OneFS namespace SMB / NFS / HDFS clients see, per access zone): product-fndn crate (Config + Error). Sister to product-srv-onefs-mp-{smb,nfs}."
 authors      = { workspace = true }

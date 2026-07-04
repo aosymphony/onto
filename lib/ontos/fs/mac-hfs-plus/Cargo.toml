@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-mac-hfs-plus"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — HFS+ (Mac OS Extended, default macOS FS pre-10.13): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-bpms-bizagi"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Bizagi (low-code BPM, process modeling + execution): product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }

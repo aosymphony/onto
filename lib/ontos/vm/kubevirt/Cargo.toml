@@ -1,6 +1,6 @@
 [package]
 name = "ontos-vm-kubevirt"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — KubeVirt: product-fndn crate (Config, Error). Shell-based via kubectl."
 authors      = { workspace = true }

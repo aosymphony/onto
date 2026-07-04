@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-srv-onefs-mp-nfs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Dell PowerScale OneFS NFS-server surface (NFSv3 / NFSv4.x exports per access zone): product-fndn crate (Config + Error). Sister to product-srv-onefs-mp-smb."
 authors      = { workspace = true }

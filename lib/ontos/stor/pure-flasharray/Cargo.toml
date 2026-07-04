@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-pure-flasharray"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Pure Storage FlashArray (block): product-fndn crate (Config, Error)."
 authors      = { workspace = true }

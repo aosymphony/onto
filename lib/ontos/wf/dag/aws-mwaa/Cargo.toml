@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-dag-aws-mwaa"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Amazon Managed Workflows for Apache Airflow (MWAA): product-fndn crate. Two-layer API — MWAA control plane (airflow.<region>.amazonaws.com) + per-environment Airflow REST."
 authors      = { workspace = true }

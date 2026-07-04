@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fabric-omnipath"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Intel Omni-Path Architecture (OPA) — discontinued by Intel 2017 but still in deployed HPC clusters; sold to Cornelis Networks for continued support. 100 Gbps host fabric interface.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

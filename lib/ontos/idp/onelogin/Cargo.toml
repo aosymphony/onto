@@ -1,6 +1,6 @@
 [package]
 name = "ontos-idp-onelogin"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — OneLogin (One Identity / Quest acquired 2021). Cloud IdP — competes with Okta in mid-market. Subdomain.onelogin.com. APIs: client_id + client_secret OAuth2 + region (US/EU)."
 authors      = { workspace = true }

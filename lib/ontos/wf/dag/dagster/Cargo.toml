@@ -1,6 +1,6 @@
 [package]
 name = "ontos-wf-dag-dagster"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Dagster (Dagster Labs) asset-centric data orchestrator: product-fndn crate. GraphQL API at <base>/graphql; resources: assets, asset-checks, jobs, runs, schedules, sensors, code-locations."
 authors      = { workspace = true }

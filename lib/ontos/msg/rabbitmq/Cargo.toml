@@ -1,6 +1,6 @@
 [package]
 name = "ontos-msg-rabbitmq"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — RabbitMQ (open-source AMQP broker, Broadcom-stewarded): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

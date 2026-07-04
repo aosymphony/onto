@@ -1,6 +1,6 @@
 [package]
 name = "ontos-bpms-oracle-bpm"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Oracle BPM Suite (component of Oracle SOA Suite; declining but still present in many enterprises): product-fndn crate (Config, ObjectType, Auth alias, Error)."
 authors      = { workspace = true }

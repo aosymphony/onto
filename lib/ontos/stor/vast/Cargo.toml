@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-vast"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — VAST Data hardware appliance (DASE chassis: CNodes + DBoxes via NVMe-oF). Sister to product-lnx-srv-vastfs (the software FS layer that runs on this appliance)."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-win-ntfs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — NTFS (NT File System, primary Windows FS): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

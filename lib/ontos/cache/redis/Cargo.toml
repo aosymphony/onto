@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cache-redis"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Redis (in-memory data structure store): product-fndn crate (Config + Auth + Edition + Error)."
 authors      = { workspace = true }

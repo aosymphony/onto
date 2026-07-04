@@ -1,6 +1,6 @@
 [package]
 name = "ontos-orc-openshift"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Red Hat OpenShift Container Platform (OCP) — enterprise Kubernetes distribution: product-fndn crate (Config + Auth + Edition + Error)."
 authors      = { workspace = true }

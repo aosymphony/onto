@@ -1,6 +1,6 @@
 [package]
 name = "ontos-vm-opennebula"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — OpenNebula: product-fndn crate (Config, Error). Shell-based via onevm/onehost (CLI) with XML-RPC as the native API surface."
 authors      = { workspace = true }

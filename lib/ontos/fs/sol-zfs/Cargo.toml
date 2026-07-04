@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-sol-zfs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Oracle Solaris ZFS (closed-source continuation of Sun ZFS, Oracle Solaris 11 only): product-fndn crate (Config + Error)."
 authors      = { workspace = true }

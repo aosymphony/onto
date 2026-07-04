@@ -1,6 +1,6 @@
 [package]
 name = "ontos-net-juniper"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Juniper Networks — Junos OS family (MX routers, EX/QFX switches, SRX firewalls); NETCONF + REST API + Apstra orchestration.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

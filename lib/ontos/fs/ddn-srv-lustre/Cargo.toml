@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-ddn-srv-lustre"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — DDN EXAScaler cluster server side (DDN's commercial Lustre server stack + Insight / DASH telemetry overlay): product-fndn crate (Config + Error). Sister to product-ddn-clt-lustre."
 authors      = { workspace = true }

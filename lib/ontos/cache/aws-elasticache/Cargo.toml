@@ -1,6 +1,6 @@
 [package]
 name = "ontos-cache-aws-elasticache"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — AWS ElastiCache (managed Redis OSS / Valkey + Memcached): product-fndn crate (Config + Auth + Engine + Error)."
 authors      = { workspace = true }

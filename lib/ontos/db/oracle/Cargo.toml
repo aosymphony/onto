@@ -1,6 +1,6 @@
 [package]
 name = "ontos-db-oracle"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Oracle Database: product-fndn crate (Config, Error). Shell-based via sqlplus/expdp."
 authors      = { workspace = true }

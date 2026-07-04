@@ -1,6 +1,6 @@
 [package]
 name = "ontos-mftr-solarwinds"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — SolarWinds Serv-U MFTR product-fndn crate. REST is at <base>/rhinosoft/management/ covering domains / events / users / groups / audit."
 authors      = { workspace = true }

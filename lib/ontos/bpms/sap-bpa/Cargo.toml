@@ -1,6 +1,6 @@
 [package]
 name = "ontos-bpms-sap-bpa"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — SAP Build Process Automation (modern successor to SAP Workflow Management + SAP Intelligent RPA on BTP): product-fndn crate (Config, ObjectType, Auth alias, Error). DACH-critical BPM."
 authors      = { workspace = true }

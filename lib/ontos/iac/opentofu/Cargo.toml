@@ -1,6 +1,6 @@
 [package]
 name = "ontos-iac-opentofu"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — OpenTofu product-fndn crate (Config, ObjectType, Auth alias, Error). OpenTofu has no managed control-plane (Linux Fndn OSS), so discovery operates on the local working tree + the remote-state HTTP backend (per the RFC) or terraform-compatible storage backends."
 authors      = { workspace = true }

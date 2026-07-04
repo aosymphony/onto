@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-brocade-san"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Brocade Fibre Channel SAN switching (Broadcom-owned post-2016 acquisition) — Gen 6 / Gen 7 / Gen 8 SAN directors + edge switches. Fabric OS (FOS) + Brocade SANnav management. Dominant FC SAN vendor.: product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

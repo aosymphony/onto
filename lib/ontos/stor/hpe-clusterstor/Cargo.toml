@@ -1,6 +1,6 @@
 [package]
 name = "ontos-stor-hpe-clusterstor"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — HPE Cray ClusterStor E1000 / HPE Lustre Storage Platform appliance hardware. Sister to product-hpe-lustre (the SW)."
 authors      = { workspace = true }

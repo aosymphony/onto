@@ -1,6 +1,6 @@
 [package]
 name = "ontos-prot-avamar-appliance"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Dell EMC Avamar Data Store appliance — node + storage chassis pre-integrated with the Avamar dedupe engine. Sister to product-avamar (the backup software)."
 authors      = { workspace = true }

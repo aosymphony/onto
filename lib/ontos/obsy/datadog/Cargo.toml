@@ -1,6 +1,6 @@
 [package]
 name = "ontos-obsy-datadog"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Datadog product-fndn crate. REST is at https://api.<site>/api/ (datadoghq.com / eu / us3 / us5 / gov) covering dashboards / monitors / SLOs / notebooks / synthetics / events / metrics."
 authors      = { workspace = true }

@@ -1,6 +1,6 @@
 [package]
 name = "ontos-msg-azure-event-grid"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Azure Event Grid (managed event routing for reactive architectures): product-fndn crate (Config + Auth + Error)."
 authors      = { workspace = true }

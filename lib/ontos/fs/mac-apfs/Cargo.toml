@@ -1,6 +1,6 @@
 [package]
 name = "ontos-fs-mac-apfs"
-version      = { workspace = true }
+version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — APFS (Apple File System, default on macOS 10.13+ / iOS / iPadOS / tvOS / watchOS): product-fndn crate (Config + Error)."
 authors      = { workspace = true }
