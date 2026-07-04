@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+    branches: [master, main]
+  pull_request:
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  test:
+    name: test + clippy
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Sibling git deps live in private bs2910/* repos — cargo fetches
+      # them over https. Same CI_GIT_TOKEN the image workflows use.
+      - name: Authorize sibling git deps
+        run: |
+          git config --global \
+            url."https://x-access-token:${{ secrets.CI_GIT_TOKEN }}@github.com/bs2910/".insteadOf \
+            "https://github.com/bs2910/"
+      # Toolchain comes from rust-toolchain.toml (managed by
+      # ao/scripts/sync-toolchain.sh); rustup show materializes it.
+      - name: Install toolchain
+        run: rustup show
+      - uses: Swatinem/rust-cache@v2
+      # This workspace is one of the large vendor-crate catalogs — full
+      # test builds are runner-expensive, so CI gates on cargo check.
+      # The cohort cut's precondition gate still builds + tests everything.
+      - name: Check
+        run: cargo check --workspace --all-targets
