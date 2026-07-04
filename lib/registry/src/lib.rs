@@ -277,6 +277,7 @@ extern crate ontos_vm_hyperv as _;
 extern crate ontos_vm_kubevirt as _;
 extern crate ontos_vm_libvirt as _;
 extern crate ontos_vm_nutanix as _;
+extern crate ontos_vm_opennebula as _;
 extern crate ontos_vm_proxmox as _;
 extern crate ontos_vm_vsphere as _;
 extern crate ontos_wf_cicd_github_actions as _;

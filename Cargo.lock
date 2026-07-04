@@ -521,6 +521,7 @@ dependencies = [
  "ontos-vm-kubevirt",
  "ontos-vm-libvirt",
  "ontos-vm-nutanix",
+ "ontos-vm-opennebula",
  "ontos-vm-proxmox",
  "ontos-vm-vsphere",
  "ontos-wf-cicd-github-actions",
@@ -3244,6 +3245,16 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-nutanix"
+version = "0.7.37"
+dependencies = [
+ "fndn-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-vm-opennebula"
 version = "0.7.37"
 dependencies = [
  "fndn-asset",

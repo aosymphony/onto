@@ -278,6 +278,7 @@ members = [
     "lib/ontos/vm/kubevirt",
     "lib/ontos/vm/libvirt",
     "lib/ontos/vm/nutanix",
+    "lib/ontos/vm/opennebula",
     "lib/ontos/vm/proxmox",
     "lib/ontos/vm/vsphere",
     "lib/ontos/wf/cicd/github-actions",
