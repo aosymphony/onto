@@ -108,8 +108,8 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 
 [[package]]
 name = "fndn-asset"
-version = "0.7.38"
-source = "git+https://github.com/bs2910/ao-fndn.git?tag=v0.7.38#90d2839424b794a10288f583731377837d4e619a"
+version = "0.7.39"
+source = "git+https://github.com/bs2910/ao-fndn.git?tag=v0.7.39#ceebc6aaba1f010900af5663f59a5dd1a498a277"
 dependencies = [
  "blake3",
  "chrono",
@@ -236,7 +236,7 @@ dependencies = [
 
 [[package]]
 name = "onto-generator"
-version = "0.7.38"
+version = "0.7.39"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -248,7 +248,7 @@ dependencies = [
 
 [[package]]
 name = "onto-registry"
-version = "0.7.38"
+version = "0.7.39"
 dependencies = [
  "fndn-asset",
  "onto-core",
@@ -3812,8 +3812,8 @@ dependencies = [
 
 [[package]]
 name = "wfen-lib-planner"
-version = "0.7.38"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v0.7.38#c6c838f8d1e2265ab58c0125c3cb632eb21d6287"
+version = "0.7.39"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v0.7.39#ecc74583a3637a0a0a2c5b09e5b4a2caa8df23f4"
 dependencies = [
  "serde",
  "thiserror",
