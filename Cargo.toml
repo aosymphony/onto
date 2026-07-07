@@ -325,7 +325,7 @@ authors      = ["AOmation GmbH <info@aomation.de>"]
 readme       = "README.md"
 
 [workspace.dependencies]
-fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.7.43" }
+fndn-asset = { git = "https://github.com/bs2910/ao-fndn.git", tag = "v0.7.44" }
 quick-xml = "0.37"
 serde = "1"
 serde_json = "1"
