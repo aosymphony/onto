@@ -121,7 +121,7 @@ pub fn generate(req: &GenRequest) -> Result<LogicalWorkflow, GenError> {
                         reason: "endpoint is not packable (no Pack action)".into(),
                     });
                 }
-                let mut cmd = format!("aoctl aoip pack --source {vendor} --target {}", req.target);
+                let mut cmd = format!("aoctl inpk pack --source {vendor} --target {}", req.target);
                 if o.actions.contains(&KnownAction::Snapshot) {
                     cmd.push_str(" --snapshot");
                 }
@@ -156,7 +156,7 @@ pub fn generate(req: &GenRequest) -> Result<LogicalWorkflow, GenError> {
                 steps.push(Step {
                     id: format!("unpack-{vendor}"),
                     command: format!(
-                        "aoctl aoip unpack --source {} --target {vendor}",
+                        "aoctl inpk unpack --source {} --target {vendor}",
                         req.target
                     ),
                     depends_on: vec![],
@@ -316,7 +316,7 @@ mod tests {
         let wf = generate(&req(Operation::Backup, &["ontos-stor-netapp-ontap"], true)).unwrap();
         let yaml = to_wfen_yaml(&wf);
         assert!(yaml.contains("wfkind: dag"));
-        assert!(yaml.contains("command: aoctl aoip pack --source netapp-ontap"));
+        assert!(yaml.contains("command: aoctl inpk pack --source netapp-ontap"));
     }
 
     #[test]
