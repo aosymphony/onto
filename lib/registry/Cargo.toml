@@ -279,9 +279,11 @@ ontos-stor-qumulo = { path = "../ontos/stor/qumulo" }
 ontos-stor-vast = { path = "../ontos/stor/vast" }
 ontos-stor-vdura = { path = "../ontos/stor/vdura" }
 ontos-stor-weka = { path = "../ontos/stor/weka" }
+ontos-vm-harvester = { path = "../ontos/vm/harvester" }
 ontos-vm-hyperv = { path = "../ontos/vm/hyperv" }
 ontos-vm-kubevirt = { path = "../ontos/vm/kubevirt" }
 ontos-vm-libvirt = { path = "../ontos/vm/libvirt" }
+ontos-vm-openshift-virt = { path = "../ontos/vm/openshift-virt" }
 ontos-vm-nutanix = { path = "../ontos/vm/nutanix" }
 ontos-vm-opennebula = { path = "../ontos/vm/opennebula" }
 ontos-vm-proxmox = { path = "../ontos/vm/proxmox" }

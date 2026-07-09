@@ -517,11 +517,13 @@ dependencies = [
  "ontos-stor-vast",
  "ontos-stor-vdura",
  "ontos-stor-weka",
+ "ontos-vm-harvester",
  "ontos-vm-hyperv",
  "ontos-vm-kubevirt",
  "ontos-vm-libvirt",
  "ontos-vm-nutanix",
  "ontos-vm-opennebula",
+ "ontos-vm-openshift-virt",
  "ontos-vm-proxmox",
  "ontos-vm-vsphere",
  "ontos-wf-cicd-github-actions",
@@ -3214,6 +3216,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-vm-harvester"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-vm-hyperv"
 version = "1.0.0"
 dependencies = [
@@ -3255,6 +3267,16 @@ dependencies = [
 
 [[package]]
 name = "ontos-vm-opennebula"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-vm-openshift-virt"
 version = "1.0.0"
 dependencies = [
  "fndn-asset",

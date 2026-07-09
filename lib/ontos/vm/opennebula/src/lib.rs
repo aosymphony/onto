@@ -16,9 +16,22 @@ pub use fndn_asset::RunnerKind;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Config {
-    /// Where to run onevm/onehost.
+    /// Where to run the `one*` CLIs.
     #[serde(default)]
     pub executor: RunnerKind,
+    /// OpenNebula XML-RPC / REST endpoint (e.g.
+    /// `http://one-frontend:2633/RPC2`). Only used by REST-
+    /// backed executors; the shell CLIs read `ONE_XMLRPC`
+    /// from their own environment. Empty = CLI default.
+    #[serde(default)]
+    pub endpoint: String,
+    /// Reference (not a literal!) to the `user:password` or
+    /// session-token secret. Resolved out-of-band by the
+    /// credential store — this crate never holds the secret
+    /// material. Mirrors the `ONE_AUTH` file handle the CLIs
+    /// consume. Empty = ambient CLI auth.
+    #[serde(default)]
+    pub session_ref: String,
 }
 
 #[derive(Debug, Error)]
