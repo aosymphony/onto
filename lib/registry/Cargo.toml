@@ -279,6 +279,8 @@ ontos-stor-qumulo = { path = "../ontos/stor/qumulo" }
 ontos-stor-vast = { path = "../ontos/stor/vast" }
 ontos-stor-vdura = { path = "../ontos/stor/vdura" }
 ontos-stor-weka = { path = "../ontos/stor/weka" }
+ontos-ctr-docker = { path = "../ontos/ctr/docker" }
+ontos-ctr-podman = { path = "../ontos/ctr/podman" }
 ontos-vm-harvester = { path = "../ontos/vm/harvester" }
 ontos-vm-hyperv = { path = "../ontos/vm/hyperv" }
 ontos-vm-kubevirt = { path = "../ontos/vm/kubevirt" }

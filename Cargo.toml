@@ -43,6 +43,8 @@ members = [
     "lib/ontos/cm/chef",
     "lib/ontos/cm/puppet",
     "lib/ontos/cm/salt",
+    "lib/ontos/ctr/docker",
+    "lib/ontos/ctr/podman",
     "lib/ontos/db/ase",
     "lib/ontos/db/cassandra",
     "lib/ontos/db/db2",

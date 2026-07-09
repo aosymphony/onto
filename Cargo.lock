@@ -286,6 +286,8 @@ dependencies = [
  "ontos-cm-chef",
  "ontos-cm-puppet",
  "ontos-cm-salt",
+ "ontos-ctr-docker",
+ "ontos-ctr-podman",
  "ontos-db-ase",
  "ontos-db-cassandra",
  "ontos-db-db2",
@@ -893,6 +895,26 @@ dependencies = [
 
 [[package]]
 name = "ontos-cm-salt"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-ctr-docker"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-ctr-podman"
 version = "1.0.0"
 dependencies = [
  "fndn-asset",

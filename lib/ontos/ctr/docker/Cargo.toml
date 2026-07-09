@@ -1,0 +1,18 @@
+[package]
+name = "ontos-ctr-docker"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Docker: product-fndn crate (Config, Error). CLI-based via the docker engine client (docker ps / images / volume / network) through the CommandExecutor."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_ctr_docker"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fndn-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

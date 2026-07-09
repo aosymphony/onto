@@ -273,6 +273,8 @@ extern crate ontos_stor_qumulo as _;
 extern crate ontos_stor_vast as _;
 extern crate ontos_stor_vdura as _;
 extern crate ontos_stor_weka as _;
+extern crate ontos_ctr_docker as _;
+extern crate ontos_ctr_podman as _;
 extern crate ontos_vm_harvester as _;
 extern crate ontos_vm_hyperv as _;
 extern crate ontos_vm_kubevirt as _;
