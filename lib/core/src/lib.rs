@@ -152,4 +152,41 @@ mod tests {
             }
         }
     }
+
+    #[test]
+    fn get_unknown_id_returns_none() {
+        assert!(get("ontos-does-not-exist").is_none());
+    }
+
+    #[test]
+    fn all_yields_at_least_the_fixture() {
+        assert!(all().count() >= 1, "the test fixture must be collected");
+        assert!(all().any(|o| o.id == "ontos-test-fixture"));
+    }
+
+    #[test]
+    fn fixture_has_expected_fields() {
+        let f = get("ontos-test-fixture").expect("fixture registered");
+        assert_eq!(f.id, "ontos-test-fixture");
+        assert_eq!(f.category, "test");
+        assert_eq!(f.vendor, "fixture");
+        assert!(!f.object_kinds.is_empty(), "an ontos must manifest as ≥1 asset kind");
+        assert!(f.links.contains(&RelationshipKind::HostedOn));
+    }
+
+    #[test]
+    fn by_action_and_by_capability_agree_with_the_fixture() {
+        assert!(by_action(KnownAction::Protect).any(|o| o.id == "ontos-test-fixture"));
+        assert!(by_capability(KnownCapability::Discoverable).any(|o| o.id == "ontos-test-fixture"));
+    }
+
+    #[test]
+    fn ids_are_unique_across_the_registry() {
+        // No two registered ontos may share a crate id (get() would be ambiguous).
+        let mut ids: Vec<&str> = all().map(|o| o.id).collect();
+        let total = ids.len();
+        ids.sort_unstable();
+        ids.dedup();
+        assert_eq!(ids.len(), total, "duplicate ontos id in the registry");
+    }
 }
