@@ -109,7 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fndn-asset"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-fndn.git?tag=v1.0.0#526423ccca10ba95e8c5f71fd53da98c8832d52a"
+source = "git+https://github.com/bs2910/ao-fndn.git?tag=v1.0.1#e6e3909a578acf89bebedb12daf52a909c0e760f"
 dependencies = [
  "blake3",
  "chrono",
@@ -3857,7 +3857,7 @@ dependencies = [
 [[package]]
 name = "wfen-lib-planner"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.0#aa4b92f609a83d24cff6303d48b77974a92521fc"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.1#11a39f54d433c65282a20ac050478a47e1391c83"
 dependencies = [
  "serde",
  "thiserror",
