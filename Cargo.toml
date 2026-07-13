@@ -329,7 +329,7 @@ authors      = ["AOmation GmbH <info@aomation.de>"]
 readme       = "README.md"
 
 [workspace.dependencies]
-fnas-asset = { git = "https://github.com/bs2910/ao-fnas.git", tag = "v1.0.5" }
+fnas-asset = { git = "https://github.com/bs2910/ao-fnas.git", tag = "v1.0.6" }
 quick-xml = "0.37"
 serde = "1"
 serde_json = "1"
