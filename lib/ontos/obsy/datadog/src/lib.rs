@@ -13,7 +13,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fndn_asset::HttpServiceAuth as Auth;
+pub use fnas_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -99,7 +99,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "obsy",
     vendor: "datadog",
     object_kinds: &[],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable],
-    actions: &[fndn_asset::KnownAction::Discover],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable],
+    actions: &[fnas_asset::KnownAction::Discover],
     links: &[],
 }}

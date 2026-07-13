@@ -91,7 +91,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "wl",
     vendor: "htcondor",
     object_kinds: &[],
-    capabilities: &[fndn_asset::KnownCapability::Schedulable, fndn_asset::KnownCapability::WorkloadManageable],
-    actions: &[fndn_asset::KnownAction::Schedule, fndn_asset::KnownAction::ManageWorkload],
+    capabilities: &[fnas_asset::KnownCapability::Schedulable, fnas_asset::KnownCapability::WorkloadManageable],
+    actions: &[fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::ManageWorkload],
     links: &[],
 }}

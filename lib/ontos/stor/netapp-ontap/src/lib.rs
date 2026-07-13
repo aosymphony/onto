@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fndn_asset::HttpServiceAuth as Auth;
+pub use fnas_asset::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -38,15 +38,15 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fndn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
-    fndn_asset::StorAttribute::Block,
-    fndn_asset::StorAttribute::File,
-    fndn_asset::StorAttribute::Object,
-    fndn_asset::StorAttribute::Multiprotocol,
-    fndn_asset::StorAttribute::Unified,
-    fndn_asset::StorAttribute::Appliance,
-    fndn_asset::StorAttribute::Enterprise,
+/// [`fnas_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fnas_asset::StorAttribute] = &[
+    fnas_asset::StorAttribute::Block,
+    fnas_asset::StorAttribute::File,
+    fnas_asset::StorAttribute::Object,
+    fnas_asset::StorAttribute::Multiprotocol,
+    fnas_asset::StorAttribute::Unified,
+    fnas_asset::StorAttribute::Appliance,
+    fnas_asset::StorAttribute::Enterprise,
 ];
 
 
@@ -55,14 +55,14 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-stor-netapp-ontap",
     category: "stor",
     vendor: "netapp-ontap",
-    object_kinds: &[fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Volume), fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Filesystem), fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Bucket)],
+    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Volume), fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Filesystem), fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Bucket)],
     capabilities: &[
-        fndn_asset::KnownCapability::Discoverable,
-        fndn_asset::KnownCapability::Protectable,
+        fnas_asset::KnownCapability::Discoverable,
+        fnas_asset::KnownCapability::Protectable,
     ],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Snapshot, fndn_asset::KnownAction::SnapDiff, fndn_asset::KnownAction::Pack, fndn_asset::KnownAction::Unpack],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Snapshot, fnas_asset::KnownAction::SnapDiff, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
     links: &[
-        fndn_asset::RelationshipKind::HostedOn,
-        fndn_asset::RelationshipKind::ConnectedTo,
+        fnas_asset::RelationshipKind::HostedOn,
+        fnas_asset::RelationshipKind::ConnectedTo,
     ],
 }}

@@ -118,8 +118,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-msg-ibm-mq",
     category: "msg",
     vendor: "ibm-mq",
-    object_kinds: &[fndn_asset::AssetKind::Data(fndn_asset::DataKind::Queue)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Extractable, fndn_asset::KnownCapability::Migratable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Extract, fndn_asset::KnownAction::Migrate],
-    links: &[fndn_asset::RelationshipKind::HostedOn],
+    object_kinds: &[fnas_asset::AssetKind::Data(fnas_asset::DataKind::Queue)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Extractable, fnas_asset::KnownCapability::Migratable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
 }}

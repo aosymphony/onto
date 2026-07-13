@@ -30,8 +30,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-net-arista",
     category: "net",
     vendor: "arista",
-    object_kinds: &[fndn_asset::AssetKind::Network(fndn_asset::NetworkKind::Switch)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable],
-    actions: &[fndn_asset::KnownAction::Discover],
-    links: &[fndn_asset::RelationshipKind::ConnectedTo],
+    object_kinds: &[fnas_asset::AssetKind::Network(fnas_asset::NetworkKind::Switch)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable],
+    actions: &[fnas_asset::KnownAction::Discover],
+    links: &[fnas_asset::RelationshipKind::ConnectedTo],
 }}

@@ -21,7 +21,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fndn_asset::RunnerKind;
+pub use fnas_asset::RunnerKind;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Config {
@@ -57,8 +57,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-vm-openshift-virt",
     category: "vm",
     vendor: "openshift-virt",
-    object_kinds: &[fndn_asset::AssetKind::Compute(fndn_asset::ComputeKind::VirtualMachine)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable, fndn_asset::KnownCapability::Migratable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Migrate],
-    links: &[fndn_asset::RelationshipKind::HostedOn],
+    object_kinds: &[fnas_asset::AssetKind::Compute(fnas_asset::ComputeKind::VirtualMachine)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable, fnas_asset::KnownCapability::Migratable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Migrate],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
 }}

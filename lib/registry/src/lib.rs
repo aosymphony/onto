@@ -322,7 +322,7 @@ pub use onto_core::{all, by_action, by_capability, get, OntosType};
 
 #[cfg(test)]
 mod tests {
-    use fndn_asset::{KnownAction, KnownCapability};
+    use fnas_asset::{KnownAction, KnownCapability};
 
     #[test]
     fn whole_ontology_is_collected() {

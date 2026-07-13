@@ -62,11 +62,11 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fndn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
-    fndn_asset::StorAttribute::Block,
-    fndn_asset::StorAttribute::Appliance,
-    fndn_asset::StorAttribute::Enterprise,
+/// [`fnas_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fnas_asset::StorAttribute] = &[
+    fnas_asset::StorAttribute::Block,
+    fnas_asset::StorAttribute::Appliance,
+    fnas_asset::StorAttribute::Enterprise,
 ];
 
 
@@ -75,8 +75,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-stor-fujitsu-eternus",
     category: "stor",
     vendor: "fujitsu-eternus",
-    object_kinds: &[fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Volume)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Snapshot, fndn_asset::KnownAction::Pack, fndn_asset::KnownAction::Unpack],
-    links: &[fndn_asset::RelationshipKind::HostedOn, fndn_asset::RelationshipKind::ConnectedTo],
+    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Volume)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Snapshot, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
+    links: &[fnas_asset::RelationshipKind::HostedOn, fnas_asset::RelationshipKind::ConnectedTo],
 }}

@@ -13,7 +13,7 @@ path = "src/lib.rs"
 
 [dependencies]
 onto-core.workspace = true
-fndn-asset.workspace = true
+fnas-asset.workspace = true
 ontos-bpms-activiti = { path = "../ontos/bpms/activiti" }
 ontos-bpms-appian = { path = "../ontos/bpms/appian" }
 ontos-bpms-bizagi = { path = "../ontos/bpms/bizagi" }

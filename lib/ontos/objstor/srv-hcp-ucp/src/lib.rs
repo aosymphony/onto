@@ -49,19 +49,19 @@ pub struct Config {
     pub namespace: Option<String>,
 }
 
-pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
-    fndn_asset::FsAttribute::Server,
-    fndn_asset::FsAttribute::Distributed,
-    fndn_asset::FsAttribute::NonPosix,
-    fndn_asset::FsAttribute::Snapshot,
-    fndn_asset::FsAttribute::Replication,
-    fndn_asset::FsAttribute::Compression,
-    fndn_asset::FsAttribute::Deduplication,
-    fndn_asset::FsAttribute::Encryption,
-    fndn_asset::FsAttribute::Tiering,
-    fndn_asset::FsAttribute::Quotas,
-    fndn_asset::FsAttribute::Enterprise,
-    fndn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fnas_asset::FsAttribute] = &[
+    fnas_asset::FsAttribute::Server,
+    fnas_asset::FsAttribute::Distributed,
+    fnas_asset::FsAttribute::NonPosix,
+    fnas_asset::FsAttribute::Snapshot,
+    fnas_asset::FsAttribute::Replication,
+    fnas_asset::FsAttribute::Compression,
+    fnas_asset::FsAttribute::Deduplication,
+    fnas_asset::FsAttribute::Encryption,
+    fnas_asset::FsAttribute::Tiering,
+    fnas_asset::FsAttribute::Quotas,
+    fnas_asset::FsAttribute::Enterprise,
+    fnas_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]
@@ -92,8 +92,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-objstor-srv-hcp-ucp",
     category: "objstor",
     vendor: "srv-hcp-ucp",
-    object_kinds: &[fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Bucket)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Pack, fndn_asset::KnownAction::Unpack],
-    links: &[fndn_asset::RelationshipKind::HostedOn],
+    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Bucket)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
 }}

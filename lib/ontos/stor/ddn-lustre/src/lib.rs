@@ -52,13 +52,13 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`fndn_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fndn_asset::StorAttribute] = &[
-    fndn_asset::StorAttribute::File,
-    fndn_asset::StorAttribute::Distributed,
-    fndn_asset::StorAttribute::Appliance,
-    fndn_asset::StorAttribute::Hpc,
-    fndn_asset::StorAttribute::Ai,
+/// [`fnas_asset::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[fnas_asset::StorAttribute] = &[
+    fnas_asset::StorAttribute::File,
+    fnas_asset::StorAttribute::Distributed,
+    fnas_asset::StorAttribute::Appliance,
+    fnas_asset::StorAttribute::Hpc,
+    fnas_asset::StorAttribute::Ai,
 ];
 
 
@@ -67,8 +67,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-stor-ddn-lustre",
     category: "stor",
     vendor: "ddn-lustre",
-    object_kinds: &[fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Filesystem)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Snapshot, fndn_asset::KnownAction::SnapDiff, fndn_asset::KnownAction::Pack, fndn_asset::KnownAction::Unpack],
-    links: &[fndn_asset::RelationshipKind::HostedOn, fndn_asset::RelationshipKind::ConnectedTo],
+    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Filesystem)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Snapshot, fnas_asset::KnownAction::SnapDiff, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
+    links: &[fnas_asset::RelationshipKind::HostedOn, fnas_asset::RelationshipKind::ConnectedTo],
 }}

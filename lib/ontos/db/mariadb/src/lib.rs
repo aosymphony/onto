@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fndn_asset::RunnerKind;
+pub use fnas_asset::RunnerKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -64,8 +64,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-db-mariadb",
     category: "db",
     vendor: "mariadb",
-    object_kinds: &[fndn_asset::AssetKind::Data(fndn_asset::DataKind::Database)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Extractable, fndn_asset::KnownCapability::Emittable, fndn_asset::KnownCapability::Protectable, fndn_asset::KnownCapability::Migratable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Extract, fndn_asset::KnownAction::Emit, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Migrate],
-    links: &[fndn_asset::RelationshipKind::HostedOn],
+    object_kinds: &[fnas_asset::AssetKind::Data(fnas_asset::DataKind::Database)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Extractable, fnas_asset::KnownCapability::Emittable, fnas_asset::KnownCapability::Protectable, fnas_asset::KnownCapability::Migratable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Emit, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Migrate],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
 }}

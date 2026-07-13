@@ -63,16 +63,16 @@ pub struct Config {
 fn default_subdir() -> String { "/".to_string() }
 fn default_user() -> String { "admin".to_string() }
 
-pub const ATTRIBUTES: &[fndn_asset::FsAttribute] = &[
-    fndn_asset::FsAttribute::Client,
-    fndn_asset::FsAttribute::Distributed,
-    fndn_asset::FsAttribute::Posix,
-    fndn_asset::FsAttribute::PosixAcls,
-    fndn_asset::FsAttribute::Xattrs,
-    fndn_asset::FsAttribute::Snapshot,
-    fndn_asset::FsAttribute::Quotas,
-    fndn_asset::FsAttribute::Enterprise,
-    fndn_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[fnas_asset::FsAttribute] = &[
+    fnas_asset::FsAttribute::Client,
+    fnas_asset::FsAttribute::Distributed,
+    fnas_asset::FsAttribute::Posix,
+    fnas_asset::FsAttribute::PosixAcls,
+    fnas_asset::FsAttribute::Xattrs,
+    fnas_asset::FsAttribute::Snapshot,
+    fnas_asset::FsAttribute::Quotas,
+    fnas_asset::FsAttribute::Enterprise,
+    fnas_asset::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]
@@ -107,8 +107,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-lnx-clt-ceph",
     category: "fs",
     vendor: "lnx-clt-ceph",
-    object_kinds: &[fndn_asset::AssetKind::Storage(fndn_asset::StorageKind::Filesystem)],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Protectable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Protect, fndn_asset::KnownAction::Pack, fndn_asset::KnownAction::Unpack],
-    links: &[fndn_asset::RelationshipKind::HostedOn],
+    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Filesystem)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
 }}

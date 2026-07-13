@@ -55,12 +55,12 @@ The ~304 crates are grouped into product categories under `ontos/`:
 | `obsy` | observability | `iac` | infra-as-code |
 | `cm` | config management | `stor-net` | storage networking |
 
-Each crate is a leaf: it depends only on `fndn-asset` (from `ao-fndn`)
+Each crate is a leaf: it depends only on `fnas-asset` (from `ao-fndn`)
 plus `serde` / `thiserror`.
 
 ## Depends on / Depended on by
 
-- **Depends on:** `ao-fndn` — the `fndn-asset` crate, for the shared
+- **Depends on:** `ao-fndn` — the `fnas-asset` crate, for the shared
   `HttpServiceAuth` / `RunnerKind` primitives the per-product types
   reuse. Nothing else cross-repo.
 - **Depended on by:** the products that discover/extract/emit against

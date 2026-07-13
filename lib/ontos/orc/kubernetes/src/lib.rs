@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fndn_asset::RunnerKind;
+pub use fnas_asset::RunnerKind;
 
 /// Default list of resource kinds enumerated when the caller
 /// doesn't supply one. Backup-relevant only — excludes Secrets
@@ -69,7 +69,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "orc",
     vendor: "kubernetes",
     object_kinds: &[],
-    capabilities: &[fndn_asset::KnownCapability::Discoverable, fndn_asset::KnownCapability::Schedulable, fndn_asset::KnownCapability::Orchestratable, fndn_asset::KnownCapability::WorkloadManageable],
-    actions: &[fndn_asset::KnownAction::Discover, fndn_asset::KnownAction::Schedule, fndn_asset::KnownAction::Orchestrate, fndn_asset::KnownAction::ManageWorkload],
-    links: &[fndn_asset::RelationshipKind::HostedOn],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Schedulable, fnas_asset::KnownCapability::Orchestratable, fnas_asset::KnownCapability::WorkloadManageable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate, fnas_asset::KnownAction::ManageWorkload],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
 }}

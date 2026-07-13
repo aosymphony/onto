@@ -12,5 +12,5 @@ name = "onto_core"
 path = "src/lib.rs"
 
 [dependencies]
-fndn-asset.workspace = true
+fnas-asset.workspace = true
 inventory.workspace = true

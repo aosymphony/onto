@@ -12,7 +12,7 @@ name = "ontos_stor_netapp_ontap"
 path = "src/lib.rs"
 
 [dependencies]
-fndn-asset.workspace = true
+fnas-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
 onto-core.workspace = true
