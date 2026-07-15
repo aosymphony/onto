@@ -1,5 +1,5 @@
 [package]
-name = "ontos-stor-netapp-ontap"
+name = "ontos-stor-sys-netapp-ontap"
 version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — NetApp ONTAP: product-fndn crate (Config, Auth alias, Error)."
@@ -8,7 +8,7 @@ license      = { workspace = true }
 rust-version = { workspace = true }
 
 [lib]
-name = "ontos_stor_netapp_ontap"
+name = "ontos_stor_sys_netapp_ontap"
 path = "src/lib.rs"
 
 [dependencies]

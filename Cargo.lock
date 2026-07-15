@@ -109,7 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fnas-asset"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-fnas.git?tag=v1.0.9#f2bdfbac7c9a3d05efe31f74eacad11aa4055b98"
+source = "git+https://github.com/bs2910/ao-fnas.git?tag=v1.0.10#83690133fd0c637f8dc9cc3b790c8d874dae9671"
 dependencies = [
  "blake3",
  "chrono",
@@ -500,7 +500,6 @@ dependencies = [
  "ontos-saas-m365",
  "ontos-saas-salesforce",
  "ontos-saas-slack",
- "ontos-stor-netapp-ontap",
  "ontos-stor-sys-brocade-san",
  "ontos-stor-sys-ceph",
  "ontos-stor-sys-cisco-mds",
@@ -513,6 +512,7 @@ dependencies = [
  "ontos-stor-sys-huawei-oceanstor-dorado",
  "ontos-stor-sys-huawei-oceanstor-pacific",
  "ontos-stor-sys-ibm-storage-scale",
+ "ontos-stor-sys-netapp-ontap",
  "ontos-stor-sys-pure-flasharray",
  "ontos-stor-sys-pure-flashblade",
  "ontos-stor-sys-qumulo",
@@ -3043,16 +3043,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-stor-netapp-ontap"
-version = "1.0.0"
-dependencies = [
- "fnas-asset",
- "onto-core",
- "serde",
- "thiserror",
-]
-
-[[package]]
 name = "ontos-stor-sys-brocade-san"
 version = "1.0.0"
 dependencies = [
@@ -3169,6 +3159,16 @@ dependencies = [
 
 [[package]]
 name = "ontos-stor-sys-ibm-storage-scale"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-stor-sys-netapp-ontap"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3857,7 +3857,7 @@ dependencies = [
 [[package]]
 name = "wfen-lib-planner"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.9#e1000036b688b7daacb1081a2db8cd99ff3dee5b"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.10#fba41dccde472d9297b91b5c5c5186fb712c03dd"
 dependencies = [
  "serde",
  "thiserror",

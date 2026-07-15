@@ -266,7 +266,7 @@ extern crate ontos_stor_sys_hpe_clusterstor as _;
 extern crate ontos_stor_sys_huawei_oceanstor_dorado as _;
 extern crate ontos_stor_sys_huawei_oceanstor_pacific as _;
 extern crate ontos_stor_sys_ibm_storage_scale as _;
-extern crate ontos_stor_netapp_ontap as _;
+extern crate ontos_stor_sys_netapp_ontap as _;
 extern crate ontos_stor_sys_pure_flasharray as _;
 extern crate ontos_stor_sys_pure_flashblade as _;
 extern crate ontos_stor_sys_qumulo as _;

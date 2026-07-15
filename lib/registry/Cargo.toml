@@ -272,7 +272,7 @@ ontos-stor-sys-hpe-clusterstor = { path = "../systems/stor-sys/hpe-clusterstor" 
 ontos-stor-sys-huawei-oceanstor-dorado = { path = "../systems/stor-sys/huawei-oceanstor-dorado" }
 ontos-stor-sys-huawei-oceanstor-pacific = { path = "../systems/stor-sys/huawei-oceanstor-pacific" }
 ontos-stor-sys-ibm-storage-scale = { path = "../systems/stor-sys/ibm-storage-scale" }
-ontos-stor-netapp-ontap = { path = "../systems/stor-sys/netapp-ontap" }
+ontos-stor-sys-netapp-ontap = { path = "../systems/stor-sys/netapp-ontap" }
 ontos-stor-sys-pure-flasharray = { path = "../systems/stor-sys/pure-flasharray" }
 ontos-stor-sys-pure-flashblade = { path = "../systems/stor-sys/pure-flashblade" }
 ontos-stor-sys-qumulo = { path = "../systems/stor-sys/qumulo" }
