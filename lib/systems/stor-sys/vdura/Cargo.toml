@@ -1,0 +1,18 @@
+[package]
+name = "ontos-stor-sys-vdura"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — VDURA hardware appliance (formerly Panasas ActiveStor — director + storage nodes). Sister to product-lnx-srv-vdura-mp-smb (PanFS software that runs on this appliance)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_stor_sys_vdura"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

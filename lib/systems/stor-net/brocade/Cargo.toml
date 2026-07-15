@@ -1,5 +1,5 @@
 [package]
-name = "ontos-stor-brocade-san"
+name = "ontos-stor-sys-brocade-san"
 version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Brocade Fibre Channel SAN switching (Broadcom-owned post-2016 acquisition) — Gen 6 / Gen 7 / Gen 8 SAN directors + edge switches. Fabric OS (FOS) + Brocade SANnav management. Dominant FC SAN vendor.: product-fndn crate (Config + Auth + Error)."
@@ -8,7 +8,7 @@ license      = { workspace = true }
 rust-version = { workspace = true }
 
 [lib]
-name = "ontos_stor_brocade_san"
+name = "ontos_stor_sys_brocade_san"
 path = "src/lib.rs"
 
 [dependencies]

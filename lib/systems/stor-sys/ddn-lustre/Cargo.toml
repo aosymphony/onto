@@ -1,0 +1,18 @@
+[package]
+name = "ontos-stor-sys-ddn-lustre"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — DDN SFA / EXAScaler hardware appliance (HPC + AI Lustre boxes). Sister to product-ddn-lustre (DDN EXAScaler software)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_stor_sys_ddn_lustre"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "ontos-stor-sys-weka"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — WEKA hardware appliance (WEKApod / partner-built turnkey nodes). Sister to product-lnx-srv-wekafs (WekaFS software that runs on this appliance, BYO hardware, or cloud)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_stor_sys_weka"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

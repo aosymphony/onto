@@ -1,0 +1,22 @@
+[package]
+name = "ontos-stor-sys-fujitsu-eternus"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Fujitsu ETERNUS: product-fndn crate (Config + DiscoveryResult vocabulary)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_stor_sys_fujitsu_eternus"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
