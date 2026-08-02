@@ -31,7 +31,7 @@ use serde::Deserialize;
 /// Format (S3 reference):
 /// ```xml
 /// <?xml version="1.0" encoding="UTF-8"?>
-/// <LocationConstraint xmlns="http://s3.amazonaws.com/doc/2006-03-01/">eu-central-1</LocationConstraint>
+/// <LocationConstraint xmlns="http://s3.amazonaws.com/docs/2006-03-01/">eu-central-1</LocationConstraint>
 /// ```
 ///
 /// Special cases:
@@ -320,7 +320,7 @@ struct RawCommonPrefix {
 /// Format:
 /// ```xml
 /// <?xml version="1.0" encoding="UTF-8"?>
-/// <ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+/// <ListBucketResult xmlns="http://s3.amazonaws.com/docs/2006-03-01/">
 ///   <Name>my-bucket</Name>
 ///   <Prefix></Prefix>
 ///   <KeyCount>2</KeyCount>
@@ -397,14 +397,14 @@ mod tests {
     #[test]
     fn location_eu_central_1() {
         let xml = r#"<?xml version="1.0" encoding="UTF-8"?>
-<LocationConstraint xmlns="http://s3.amazonaws.com/doc/2006-03-01/">eu-central-1</LocationConstraint>"#;
+<LocationConstraint xmlns="http://s3.amazonaws.com/docs/2006-03-01/">eu-central-1</LocationConstraint>"#;
         assert_eq!(parse_bucket_location(xml), "eu-central-1");
     }
 
     #[test]
     fn location_us_east_1_empty_response() {
         let xml = r#"<?xml version="1.0" encoding="UTF-8"?>
-<LocationConstraint xmlns="http://s3.amazonaws.com/doc/2006-03-01/"></LocationConstraint>"#;
+<LocationConstraint xmlns="http://s3.amazonaws.com/docs/2006-03-01/"></LocationConstraint>"#;
         assert_eq!(parse_bucket_location(xml), "us-east-1");
     }
 
@@ -419,7 +419,7 @@ mod tests {
 
     #[test]
     fn versioning_enabled() {
-        let xml = r#"<VersioningConfiguration xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+        let xml = r#"<VersioningConfiguration xmlns="http://s3.amazonaws.com/docs/2006-03-01/">
   <Status>Enabled</Status>
 </VersioningConfiguration>"#;
         assert_eq!(parse_bucket_versioning(xml), VersioningStatus::Enabled);
@@ -597,7 +597,7 @@ mod tests {
     #[test]
     fn list_objects_v2_basic() {
         let xml = r#"<?xml version="1.0" encoding="UTF-8"?>
-<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+<ListBucketResult xmlns="http://s3.amazonaws.com/docs/2006-03-01/">
   <Name>my-bucket</Name>
   <Prefix></Prefix>
   <KeyCount>2</KeyCount>
@@ -632,7 +632,7 @@ mod tests {
     #[test]
     fn list_objects_v2_truncated_with_continuation() {
         let xml = r#"<?xml version="1.0" encoding="UTF-8"?>
-<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+<ListBucketResult xmlns="http://s3.amazonaws.com/docs/2006-03-01/">
   <Name>big-bucket</Name>
   <KeyCount>1000</KeyCount>
   <MaxKeys>1000</MaxKeys>
@@ -657,7 +657,7 @@ mod tests {
     #[test]
     fn list_objects_v2_with_common_prefixes() {
         let xml = r#"<?xml version="1.0" encoding="UTF-8"?>
-<ListBucketResult xmlns="http://s3.amazonaws.com/doc/2006-03-01/">
+<ListBucketResult xmlns="http://s3.amazonaws.com/docs/2006-03-01/">
   <Name>prefixed-bucket</Name>
   <Prefix></Prefix>
   <Delimiter>/</Delimiter>
