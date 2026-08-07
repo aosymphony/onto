@@ -109,7 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fnas-asset"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-fnas.git?tag=v1.0.24#556f84d57e57320f13bb6be1d5a504a6acc5eaef"
+source = "git+https://github.com/bs2910/ao-fnas.git?tag=v1.0.25#5e510e0fe16cb4eeff7ab47642b755541f6a4ad7"
 dependencies = [
  "blake3",
  "chrono",
@@ -3857,7 +3857,7 @@ dependencies = [
 [[package]]
 name = "wfen-lib-planner"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.24#fc9dbf0c1a7105f1465ee893ca37f6a2be7f9116"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.25#01351ffbcb86b1041030a31ce2c51eb3dd619308"
 dependencies = [
  "serde",
  "thiserror",
