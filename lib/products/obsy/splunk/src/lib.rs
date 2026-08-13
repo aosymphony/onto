@@ -101,3 +101,48 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover],
     links: &[],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: String = "nobody".into();
+        assert_eq!(default_user(), expect);
+        let expect: String = "search".into();
+        assert_eq!(default_app(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::App.rest_path(), "services/apps/local");
+        assert_eq!(ObjectType::SavedSearch.rest_path(), "servicesNS/{user}/{app}/saved/searches");
+        assert_eq!(ObjectType::Dashboard.rest_path(), "servicesNS/{user}/{app}/data/ui/views");
+        assert_eq!(ObjectType::Alert.rest_path(), "servicesNS/{user}/{app}/alerts/fired_alerts");
+        assert_eq!(ObjectType::Macro.rest_path(), "servicesNS/{user}/{app}/configs/conf-macros");
+        assert_eq!(ObjectType::Lookup.rest_path(), "servicesNS/{user}/{app}/data/lookup-table-files");
+        assert_eq!(ObjectType::Index.rest_path(), "services/data/indexes");
+        assert_eq!(ObjectType::Role.rest_path(), "services/authorization/roles");
+        assert_eq!(ObjectType::User.rest_path(), "services/authentication/users");
+        assert_eq!(ObjectType::App.asset_kind(), Some("Application"));
+        assert_eq!(ObjectType::SavedSearch.asset_kind(), Some("Query"));
+        assert_eq!(ObjectType::Dashboard.asset_kind(), Some("Dashboard"));
+        assert_eq!(ObjectType::Alert.asset_kind(), Some("Alert"));
+        assert_eq!(ObjectType::Macro.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Lookup.asset_kind(), Some("Reference"));
+        assert_eq!(ObjectType::Index.asset_kind(), Some("Store"));
+        assert_eq!(ObjectType::Role.asset_kind(), Some("Role"));
+        assert_eq!(ObjectType::User.asset_kind(), Some("Identity"));
+    }
+}

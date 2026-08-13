@@ -68,3 +68,38 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Transfer],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Partner.rest_path(), "B2BAPIs/svc/communities");
+        assert_eq!(ObjectType::Mailbox.rest_path(), "B2BAPIs/svc/mailboxes");
+        assert_eq!(ObjectType::RoutingChannel.rest_path(), "B2BAPIs/svc/routingchanneltemplates");
+        assert_eq!(ObjectType::BusinessProcess.rest_path(), "B2BAPIs/svc/businessprocessdefinitions");
+        assert_eq!(ObjectType::FileCatalogEntry.rest_path(), "B2BAPIs/svc/filegateway/arrivedfiles");
+        assert_eq!(ObjectType::Audit.rest_path(), "B2BAPIs/svc/audit/events");
+        assert_eq!(ObjectType::Partner.asset_kind(), Some("Partner"));
+        assert_eq!(ObjectType::Mailbox.asset_kind(), Some("Endpoint"));
+        assert_eq!(ObjectType::RoutingChannel.asset_kind(), Some("Channel"));
+        assert_eq!(ObjectType::BusinessProcess.asset_kind(), Some("Flow"));
+        assert_eq!(ObjectType::FileCatalogEntry.asset_kind(), Some("File"));
+        assert_eq!(ObjectType::Audit.asset_kind(), Some("Event"));
+    }
+}

@@ -99,3 +99,56 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::ProcessChain.rest_path(), "api/rest/v1/processchain");
+        assert_eq!(ObjectType::Process.rest_path(), "api/rest/v1/process");
+        assert_eq!(ObjectType::ProcessInstance.rest_path(), "api/rest/v1/processinstance");
+        assert_eq!(ObjectType::TimeWindow.rest_path(), "api/rest/v1/timewindow");
+        assert_eq!(ObjectType::Calendar.rest_path(), "api/rest/v1/calendar");
+        assert_eq!(ObjectType::Queue.rest_path(), "api/rest/v1/queue");
+        assert_eq!(ObjectType::Partition.rest_path(), "api/rest/v1/partition");
+        assert_eq!(ObjectType::ProcessServer.rest_path(), "api/rest/v1/processserver");
+        assert_eq!(ObjectType::Application.rest_path(), "api/rest/v1/application");
+        assert_eq!(ObjectType::Credential.rest_path(), "api/rest/v1/credential");
+        assert_eq!(ObjectType::Connection.rest_path(), "api/rest/v1/connection");
+        assert_eq!(ObjectType::Event.rest_path(), "api/rest/v1/event");
+        assert_eq!(ObjectType::EventDefinition.rest_path(), "api/rest/v1/eventdefinition");
+        assert_eq!(ObjectType::Constant.rest_path(), "api/rest/v1/constant");
+        assert_eq!(ObjectType::Table.rest_path(), "api/rest/v1/table");
+        assert_eq!(ObjectType::TriggerFile.rest_path(), "api/rest/v1/triggerfile");
+        assert_eq!(ObjectType::Library.rest_path(), "api/rest/v1/library");
+        assert_eq!(ObjectType::ProcessChain.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Process.asset_kind(), Some("Task"));
+        assert_eq!(ObjectType::ProcessInstance.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::TimeWindow.asset_kind(), Some("Calendar"));
+        assert_eq!(ObjectType::Calendar.asset_kind(), Some("Calendar"));
+        assert_eq!(ObjectType::Credential.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::Connection.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::Event.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::EventDefinition.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::TriggerFile.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::Constant.asset_kind(), Some("Variable"));
+        assert_eq!(ObjectType::Table.asset_kind(), Some("Variable"));
+        assert_eq!(ObjectType::Library.asset_kind(), Some("Script"));
+    }
+}

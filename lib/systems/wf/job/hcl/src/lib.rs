@@ -84,3 +84,46 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::JobStream.rest_path(), "model/jobstream");
+        assert_eq!(ObjectType::Job.rest_path(), "model/job");
+        assert_eq!(ObjectType::JobStreamInstance.rest_path(), "plan/jobstream");
+        assert_eq!(ObjectType::Workstation.rest_path(), "model/workstation");
+        assert_eq!(ObjectType::Calendar.rest_path(), "model/calendar");
+        assert_eq!(ObjectType::Resource.rest_path(), "model/resource");
+        assert_eq!(ObjectType::VariableTable.rest_path(), "model/variabletable");
+        assert_eq!(ObjectType::EventRule.rest_path(), "model/eventrule");
+        assert_eq!(ObjectType::Parameter.rest_path(), "model/parameter");
+        assert_eq!(ObjectType::Prompt.rest_path(), "model/prompt");
+        assert_eq!(ObjectType::JobStream.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Job.asset_kind(), Some("Task"));
+        assert_eq!(ObjectType::JobStreamInstance.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Workstation.asset_kind(), Some("Resource"));
+        assert_eq!(ObjectType::Resource.asset_kind(), Some("Resource"));
+        assert_eq!(ObjectType::Calendar.asset_kind(), Some("Calendar"));
+        assert_eq!(ObjectType::VariableTable.asset_kind(), Some("Variable"));
+        assert_eq!(ObjectType::Parameter.asset_kind(), Some("Variable"));
+        assert_eq!(ObjectType::EventRule.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::Prompt.asset_kind(), Some("Event"));
+    }
+}

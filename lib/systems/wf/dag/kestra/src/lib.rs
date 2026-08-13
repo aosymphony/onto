@@ -84,3 +84,38 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u32 = 100;
+        assert_eq!(default_page_size(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Flow.rest_path(), "api/v1/flows");
+        assert_eq!(ObjectType::Execution.rest_path(), "api/v1/executions");
+        assert_eq!(ObjectType::Trigger.rest_path(), "api/v1/triggers");
+        assert_eq!(ObjectType::Template.rest_path(), "api/v1/templates");
+        assert_eq!(ObjectType::Namespace.rest_path(), "api/v1/namespaces");
+        assert_eq!(ObjectType::Flow.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Execution.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Trigger.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::Template.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Namespace.asset_kind(), Some("Scope"));
+    }
+}

@@ -139,3 +139,48 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u16 = 50;
+        assert_eq!(default_per_page(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Organization.rest_path(), "organizations");
+        assert_eq!(ObjectType::Workspace.rest_path(), "organizations/{org}/workspaces");
+        assert_eq!(ObjectType::Run.rest_path(), "workspaces/{ws}/runs");
+        assert_eq!(ObjectType::StateVersion.rest_path(), "workspaces/{ws}/current-state-version");
+        assert_eq!(ObjectType::Variable.rest_path(), "workspaces/{ws}/vars");
+        assert_eq!(ObjectType::Module.rest_path(), "organizations/{org}/registry-modules");
+        assert_eq!(ObjectType::Provider.rest_path(), "organizations/{org}/registry-providers");
+        assert_eq!(ObjectType::Policy.rest_path(), "organizations/{org}/policies");
+        assert_eq!(ObjectType::Team.rest_path(), "organizations/{org}/teams");
+        assert_eq!(ObjectType::Project.rest_path(), "organizations/{org}/projects");
+        assert_eq!(ObjectType::Organization.asset_kind(), Some("Tenant"));
+        assert_eq!(ObjectType::Workspace.asset_kind(), Some("Environment"));
+        assert_eq!(ObjectType::Run.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::StateVersion.asset_kind(), Some("State"));
+        assert_eq!(ObjectType::Variable.asset_kind(), Some("Secret"));
+        assert_eq!(ObjectType::Module.asset_kind(), Some("Package"));
+        assert_eq!(ObjectType::Provider.asset_kind(), Some("Capability"));
+        assert_eq!(ObjectType::Policy.asset_kind(), Some("Policy"));
+        assert_eq!(ObjectType::Team.asset_kind(), Some("Group"));
+        assert_eq!(ObjectType::Project.asset_kind(), Some("Project"));
+    }
+}

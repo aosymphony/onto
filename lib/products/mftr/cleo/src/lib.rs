@@ -70,3 +70,40 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Transfer],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Mailbox.rest_path(), "api/mailboxes");
+        assert_eq!(ObjectType::Action.rest_path(), "api/actions");
+        assert_eq!(ObjectType::Trigger.rest_path(), "api/triggers");
+        assert_eq!(ObjectType::Schedule.rest_path(), "api/schedules");
+        assert_eq!(ObjectType::Certificate.rest_path(), "api/certificates");
+        assert_eq!(ObjectType::Application.rest_path(), "api/applications");
+        assert_eq!(ObjectType::Audit.rest_path(), "api/audit/events");
+        assert_eq!(ObjectType::Mailbox.asset_kind(), Some("Endpoint"));
+        assert_eq!(ObjectType::Action.asset_kind(), Some("Action"));
+        assert_eq!(ObjectType::Trigger.asset_kind(), Some("Trigger"));
+        assert_eq!(ObjectType::Schedule.asset_kind(), Some("Schedule"));
+        assert_eq!(ObjectType::Certificate.asset_kind(), Some("Secret"));
+        assert_eq!(ObjectType::Application.asset_kind(), Some("Application"));
+        assert_eq!(ObjectType::Audit.asset_kind(), Some("Event"));
+    }
+}

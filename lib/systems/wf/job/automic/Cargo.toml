@@ -16,3 +16,6 @@ onto-core.workspace = true
 fnas-asset.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
+
+[dev-dependencies]
+serde_json = "1"

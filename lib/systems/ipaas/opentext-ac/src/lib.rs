@@ -81,3 +81,42 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Application.rest_path(), "ac/rest/v1/applications");
+        assert_eq!(ObjectType::Workflow.rest_path(), "ac/rest/v1/workflows");
+        assert_eq!(ObjectType::Step.rest_path(), "ac/rest/v1/steps");
+        assert_eq!(ObjectType::Schedule.rest_path(), "ac/rest/v1/schedules");
+        assert_eq!(ObjectType::Run.rest_path(), "ac/rest/v1/runs");
+        assert_eq!(ObjectType::Resource.rest_path(), "ac/rest/v1/resources");
+        assert_eq!(ObjectType::Variable.rest_path(), "ac/rest/v1/variables");
+        assert_eq!(ObjectType::Trigger.rest_path(), "ac/rest/v1/triggers");
+        assert_eq!(ObjectType::Application.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Workflow.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Step.asset_kind(), Some("Task"));
+        assert_eq!(ObjectType::Schedule.asset_kind(), Some("Schedule"));
+        assert_eq!(ObjectType::Run.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Resource.asset_kind(), Some("Resource"));
+        assert_eq!(ObjectType::Variable.asset_kind(), Some("Variable"));
+        assert_eq!(ObjectType::Trigger.asset_kind(), Some("Event"));
+    }
+}

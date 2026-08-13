@@ -94,3 +94,35 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: String = "pam".into();
+        assert_eq!(default_eauth(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Minion.asset_kind(), Some("Server"));
+        assert_eq!(ObjectType::State.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Pillar.asset_kind(), Some("Config"));
+        assert_eq!(ObjectType::Grain.asset_kind(), Some("Attribute"));
+        assert_eq!(ObjectType::Job.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Schedule.asset_kind(), Some("Schedule"));
+        assert_eq!(ObjectType::Reactor.asset_kind(), Some("Trigger"));
+    }
+}

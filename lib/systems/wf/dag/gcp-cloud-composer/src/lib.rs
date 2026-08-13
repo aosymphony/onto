@@ -93,3 +93,36 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: String = "https://composer.googleapis.com".to_string();
+        assert_eq!(default_base_url(), expect);
+        let expect: String = "-".to_string();
+        assert_eq!(default_location(), expect);
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Environment.rest_path(), "v1/projects/{project}/locations/{location}/environments");
+        assert_eq!(ObjectType::Operation.rest_path(), "v1/projects/{project}/locations/{location}/operations");
+        assert_eq!(ObjectType::UserWorkload.rest_path(), "v1/projects/{project}/locations/{location}/environments/{env}/workloads");
+        assert_eq!(ObjectType::Environment.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Operation.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::UserWorkload.asset_kind(), Some("Task"));
+    }
+}

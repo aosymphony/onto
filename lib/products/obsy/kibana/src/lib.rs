@@ -100,3 +100,36 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover],
     links: &[],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Space.asset_kind(), Some("Tenant"));
+        assert_eq!(ObjectType::Dashboard.asset_kind(), Some("Dashboard"));
+        assert_eq!(ObjectType::Visualization.asset_kind(), Some("Panel"));
+        assert_eq!(ObjectType::Lens.asset_kind(), Some("Panel"));
+        assert_eq!(ObjectType::IndexPattern.asset_kind(), Some("Schema"));
+        assert_eq!(ObjectType::SavedSearch.asset_kind(), Some("Query"));
+        assert_eq!(ObjectType::Map.asset_kind(), Some("Map"));
+        assert_eq!(ObjectType::Alert.asset_kind(), Some("Alert"));
+        assert_eq!(ObjectType::Action.asset_kind(), Some("Channel"));
+        assert_eq!(ObjectType::Role.asset_kind(), Some("Role"));
+    }
+}

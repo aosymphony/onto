@@ -96,3 +96,44 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover],
     links: &[],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Project.rest_path(), "api/v1/projects");
+        assert_eq!(ObjectType::Dashboard.rest_path(), "api/v1/projects/{project}/dashboards");
+        assert_eq!(ObjectType::Datasource.rest_path(), "api/v1/projects/{project}/datasources");
+        assert_eq!(ObjectType::Variable.rest_path(), "api/v1/projects/{project}/variables");
+        assert_eq!(ObjectType::EphemeralDashboard.rest_path(), "api/v1/projects/{project}/ephemeraldashboards");
+        assert_eq!(ObjectType::GlobalDatasource.rest_path(), "api/v1/globaldatasources");
+        assert_eq!(ObjectType::GlobalVariable.rest_path(), "api/v1/globalvariables");
+        assert_eq!(ObjectType::Role.rest_path(), "api/v1/projects/{project}/roles");
+        assert_eq!(ObjectType::RoleBinding.rest_path(), "api/v1/projects/{project}/rolebindings");
+        assert_eq!(ObjectType::Project.asset_kind(), Some("Project"));
+        assert_eq!(ObjectType::Dashboard.asset_kind(), Some("Dashboard"));
+        assert_eq!(ObjectType::Datasource.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::Variable.asset_kind(), Some("Parameter"));
+        assert_eq!(ObjectType::EphemeralDashboard.asset_kind(), Some("Dashboard"));
+        assert_eq!(ObjectType::GlobalDatasource.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::GlobalVariable.asset_kind(), Some("Parameter"));
+        assert_eq!(ObjectType::Role.asset_kind(), Some("Role"));
+        assert_eq!(ObjectType::RoleBinding.asset_kind(), Some("Grant"));
+    }
+}

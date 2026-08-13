@@ -171,3 +171,48 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u16 = 50;
+        assert_eq!(default_per_page(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Group.rest_path(), "groups");
+        assert_eq!(ObjectType::Project.rest_path(), "projects");
+        assert_eq!(ObjectType::PipelineDefinition.rest_path(), "projects/{id}/repository/files/.gitlab-ci.yml");
+        assert_eq!(ObjectType::Pipeline.rest_path(), "projects/{id}/pipelines");
+        assert_eq!(ObjectType::Job.rest_path(), "projects/{id}/jobs");
+        assert_eq!(ObjectType::Schedule.rest_path(), "projects/{id}/pipeline_schedules");
+        assert_eq!(ObjectType::Variable.rest_path(), "projects/{id}/variables");
+        assert_eq!(ObjectType::Runner.rest_path(), "runners/all");
+        assert_eq!(ObjectType::Environment.rest_path(), "projects/{id}/environments");
+        assert_eq!(ObjectType::Member.rest_path(), "projects/{id}/members/all");
+        assert_eq!(ObjectType::Group.asset_kind(), Some("Group"));
+        assert_eq!(ObjectType::Project.asset_kind(), Some("Project"));
+        assert_eq!(ObjectType::PipelineDefinition.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Pipeline.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Job.asset_kind(), Some("Step"));
+        assert_eq!(ObjectType::Schedule.asset_kind(), Some("Schedule"));
+        assert_eq!(ObjectType::Variable.asset_kind(), Some("Secret"));
+        assert_eq!(ObjectType::Runner.asset_kind(), Some("Agent"));
+        assert_eq!(ObjectType::Environment.asset_kind(), Some("Environment"));
+        assert_eq!(ObjectType::Member.asset_kind(), Some("Identity"));
+    }
+}

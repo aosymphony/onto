@@ -70,3 +70,40 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Transfer],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Folder.rest_path(), "automation-api/config/server/folders");
+        assert_eq!(ObjectType::Job.rest_path(), "automation-api/config/server/jobs");
+        assert_eq!(ObjectType::Resource.rest_path(), "automation-api/config/server/resources");
+        assert_eq!(ObjectType::Calendar.rest_path(), "automation-api/config/server/calendars");
+        assert_eq!(ObjectType::Site.rest_path(), "automation-api/config/mftr/sites");
+        assert_eq!(ObjectType::TransferTask.rest_path(), "automation-api/config/mftr/transferTasks");
+        assert_eq!(ObjectType::AuditLog.rest_path(), "automation-api/audit/server/auditLog");
+        assert_eq!(ObjectType::Folder.asset_kind(), Some("Folder"));
+        assert_eq!(ObjectType::Job.asset_kind(), Some("Job"));
+        assert_eq!(ObjectType::Resource.asset_kind(), Some("Resource"));
+        assert_eq!(ObjectType::Calendar.asset_kind(), Some("Calendar"));
+        assert_eq!(ObjectType::Site.asset_kind(), Some("Endpoint"));
+        assert_eq!(ObjectType::TransferTask.asset_kind(), Some("Task"));
+        assert_eq!(ObjectType::AuditLog.asset_kind(), Some("Event"));
+    }
+}

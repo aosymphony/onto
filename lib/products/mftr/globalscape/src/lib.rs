@@ -63,3 +63,36 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Transfer],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Site.rest_path(), "admin/api/sites");
+        assert_eq!(ObjectType::EventRule.rest_path(), "admin/api/sites/{site}/eventrules");
+        assert_eq!(ObjectType::User.rest_path(), "admin/api/sites/{site}/users");
+        assert_eq!(ObjectType::Group.rest_path(), "admin/api/sites/{site}/groups");
+        assert_eq!(ObjectType::Audit.rest_path(), "admin/api/audit/events");
+        assert_eq!(ObjectType::Site.asset_kind(), Some("Endpoint"));
+        assert_eq!(ObjectType::EventRule.asset_kind(), Some("Flow"));
+        assert_eq!(ObjectType::User.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::Group.asset_kind(), Some("Group"));
+        assert_eq!(ObjectType::Audit.asset_kind(), Some("Event"));
+    }
+}

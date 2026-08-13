@@ -154,3 +154,44 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u8 = 1;
+        assert_eq!(default_depth(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Job.rest_path(), "api/json");
+        assert_eq!(ObjectType::Build.rest_path(), "api/json");
+        assert_eq!(ObjectType::Computer.rest_path(), "computer/api/json");
+        assert_eq!(ObjectType::View.rest_path(), "api/json");
+        assert_eq!(ObjectType::Queue.rest_path(), "queue/api/json");
+        assert_eq!(ObjectType::Credential.rest_path(), "credentials/api/json");
+        assert_eq!(ObjectType::User.rest_path(), "asynchPeople/api/json");
+        assert_eq!(ObjectType::Plugin.rest_path(), "pluginManager/api/json");
+        assert_eq!(ObjectType::Job.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Build.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Computer.asset_kind(), Some("Agent"));
+        assert_eq!(ObjectType::View.asset_kind(), Some("Group"));
+        assert_eq!(ObjectType::Queue.asset_kind(), Some("Queue"));
+        assert_eq!(ObjectType::Credential.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::User.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::Plugin.asset_kind(), Some("Capability"));
+    }
+}

@@ -112,3 +112,55 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u32 = 50;
+        assert_eq!(default_page_size(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a blanked
+    //! return must fail here, not surface as a wrong REST call or a
+    //! missing asset kind at a customer.
+    use super::*;
+
+    #[test]
+    fn rest_path_is_objects_slash_upper_name_for_every_variant() {
+        for t in ObjectType::ALL {
+            // the serde name IS the upper-case variant name (rename_all)
+            let name = serde_json::to_string(t).unwrap();
+            let name = name.trim_matches('"');
+            assert_eq!(t.rest_path(), format!("objects/{name}"), "{t:?}");
+        }
+    }
+
+    #[test]
+    fn asset_kind_table_is_exact() {
+        use ObjectType as T;
+        let expect = [
+            (T::Jobs, Some("Task")), (T::Jobi, Some("Task")),
+            (T::Jobp, Some("Definition")), (T::Jsch, Some("Definition")),
+            (T::Cale, Some("Calendar")), (T::Evnt, Some("Event")),
+            (T::Vara, Some("Variable")),
+            (T::Login, Some("Connection")), (T::Conn, Some("Connection")),
+            (T::Queue, Some("Resource")), (T::Host, Some("Resource")),
+            (T::Sync, Some("Resource")),
+            (T::Call, None), (T::Notification, None), (T::Usrg, None),
+            (T::Pkg, None),
+        ];
+        assert_eq!(expect.len(), ObjectType::ALL.len());
+        for (t, kind) in expect {
+            assert_eq!(t.asset_kind(), kind, "{t:?}");
+        }
+    }
+}

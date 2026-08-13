@@ -101,3 +101,46 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover],
     links: &[],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Organization.rest_path(), "api/orgs");
+        assert_eq!(ObjectType::Folder.rest_path(), "api/folders");
+        assert_eq!(ObjectType::Dashboard.rest_path(), "api/search?type=dash-db");
+        assert_eq!(ObjectType::Datasource.rest_path(), "api/datasources");
+        assert_eq!(ObjectType::AlertRule.rest_path(), "api/v1/provisioning/alert-rules");
+        assert_eq!(ObjectType::ContactPoint.rest_path(), "api/v1/provisioning/contact-points");
+        assert_eq!(ObjectType::NotificationPolicy.rest_path(), "api/v1/provisioning/policies");
+        assert_eq!(ObjectType::Team.rest_path(), "api/teams/search");
+        assert_eq!(ObjectType::ServiceAccount.rest_path(), "api/serviceaccounts/search");
+        assert_eq!(ObjectType::Annotation.rest_path(), "api/annotations");
+        assert_eq!(ObjectType::Organization.asset_kind(), Some("Tenant"));
+        assert_eq!(ObjectType::Folder.asset_kind(), Some("Group"));
+        assert_eq!(ObjectType::Dashboard.asset_kind(), Some("Dashboard"));
+        assert_eq!(ObjectType::Datasource.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::AlertRule.asset_kind(), Some("Alert"));
+        assert_eq!(ObjectType::ContactPoint.asset_kind(), Some("Channel"));
+        assert_eq!(ObjectType::NotificationPolicy.asset_kind(), Some("Policy"));
+        assert_eq!(ObjectType::Team.asset_kind(), Some("Group"));
+        assert_eq!(ObjectType::ServiceAccount.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::Annotation.asset_kind(), Some("Event"));
+    }
+}

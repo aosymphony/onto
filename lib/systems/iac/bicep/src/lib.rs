@@ -116,3 +116,36 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Deployment.rest_path(), "subscriptions/{sub}/resourcegroups/{rg}/providers/Microsoft.Resources/deployments");
+        assert_eq!(ObjectType::DeploymentStack.rest_path(), "subscriptions/{sub}/resourcegroups/{rg}/providers/Microsoft.Resources/deploymentStacks");
+        assert_eq!(ObjectType::Resource.rest_path(), "subscriptions/{sub}/resources");
+        assert_eq!(ObjectType::Module.rest_path(), "subscriptions/{sub}/resourcegroups/{rg}/providers/Microsoft.ContainerRegistry/registries");
+        assert_eq!(ObjectType::ModuleRegistry.rest_path(), "subscriptions/{sub}/resourcegroups/{rg}/providers/Microsoft.ContainerRegistry/registries");
+        assert_eq!(ObjectType::Deployment.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::DeploymentStack.asset_kind(), Some("Environment"));
+        assert_eq!(ObjectType::Resource.asset_kind(), Some("Resource"));
+        assert_eq!(ObjectType::Module.asset_kind(), Some("Package"));
+        assert_eq!(ObjectType::ModuleRegistry.asset_kind(), Some("Registry"));
+    }
+}

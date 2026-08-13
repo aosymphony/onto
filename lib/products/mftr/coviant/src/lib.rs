@@ -63,3 +63,36 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Transfer],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Transaction.rest_path(), "diplomat/api/transactions");
+        assert_eq!(ObjectType::Partner.rest_path(), "diplomat/api/partners");
+        assert_eq!(ObjectType::Schedule.rest_path(), "diplomat/api/schedules");
+        assert_eq!(ObjectType::Connector.rest_path(), "diplomat/api/connectors");
+        assert_eq!(ObjectType::Audit.rest_path(), "diplomat/api/audit");
+        assert_eq!(ObjectType::Transaction.asset_kind(), Some("Flow"));
+        assert_eq!(ObjectType::Partner.asset_kind(), Some("Partner"));
+        assert_eq!(ObjectType::Schedule.asset_kind(), Some("Schedule"));
+        assert_eq!(ObjectType::Connector.asset_kind(), Some("Endpoint"));
+        assert_eq!(ObjectType::Audit.asset_kind(), Some("Event"));
+    }
+}

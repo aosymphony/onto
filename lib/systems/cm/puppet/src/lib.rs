@@ -91,3 +91,40 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Node.rest_path(), "pdb/query/v4/nodes");
+        assert_eq!(ObjectType::NodeGroup.rest_path(), "classifier-api/v1/groups");
+        assert_eq!(ObjectType::Environment.rest_path(), "pdb/query/v4/environments");
+        assert_eq!(ObjectType::PuppetClass.rest_path(), "classifier-api/v1/classes");
+        assert_eq!(ObjectType::Report.rest_path(), "pdb/query/v4/reports");
+        assert_eq!(ObjectType::HieraData.rest_path(), "pdb/query/v4/facts");
+        assert_eq!(ObjectType::OrchestratorJob.rest_path(), "orchestrator/v1/jobs");
+        assert_eq!(ObjectType::Node.asset_kind(), Some("Server"));
+        assert_eq!(ObjectType::NodeGroup.asset_kind(), Some("Group"));
+        assert_eq!(ObjectType::Environment.asset_kind(), Some("Environment"));
+        assert_eq!(ObjectType::PuppetClass.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Report.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::HieraData.asset_kind(), Some("Config"));
+        assert_eq!(ObjectType::OrchestratorJob.asset_kind(), Some("Job"));
+    }
+}

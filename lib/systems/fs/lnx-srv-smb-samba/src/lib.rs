@@ -101,3 +101,15 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: Vec<SmbDialect> = vec![SmbDialect::Smb2, SmbDialect::Smb21, SmbDialect::Smb30, SmbDialect::Smb311];
+        assert_eq!(default_dialects(), expect);
+    }
+}

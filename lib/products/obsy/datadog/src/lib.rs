@@ -103,3 +103,44 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover],
     links: &[],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Dashboard.rest_path(), "api/v1/dashboard");
+        assert_eq!(ObjectType::Monitor.rest_path(), "api/v1/monitor");
+        assert_eq!(ObjectType::Slo.rest_path(), "api/v1/slo");
+        assert_eq!(ObjectType::Notebook.rest_path(), "api/v1/notebooks");
+        assert_eq!(ObjectType::Synthetic.rest_path(), "api/v1/synthetics/tests");
+        assert_eq!(ObjectType::Metric.rest_path(), "api/v2/metrics");
+        assert_eq!(ObjectType::Event.rest_path(), "api/v1/events");
+        assert_eq!(ObjectType::ServiceLevelObjective.rest_path(), "api/v2/slo");
+        assert_eq!(ObjectType::Pipeline.rest_path(), "api/v1/logs/config/pipelines");
+        assert_eq!(ObjectType::Dashboard.asset_kind(), Some("Dashboard"));
+        assert_eq!(ObjectType::Monitor.asset_kind(), Some("Alert"));
+        assert_eq!(ObjectType::Slo.asset_kind(), Some("SLO"));
+        assert_eq!(ObjectType::Notebook.asset_kind(), Some("Notebook"));
+        assert_eq!(ObjectType::Synthetic.asset_kind(), Some("Synthetic"));
+        assert_eq!(ObjectType::Metric.asset_kind(), Some("Metric"));
+        assert_eq!(ObjectType::Event.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::ServiceLevelObjective.asset_kind(), Some("SLO"));
+        assert_eq!(ObjectType::Pipeline.asset_kind(), Some("Pipeline"));
+    }
+}

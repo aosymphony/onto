@@ -207,3 +207,42 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u32 = 100;
+        assert_eq!(default_page_size(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::ProcessingTemplate.asset_kind(), "Definition");
+        assert_eq!(ObjectType::ProcessingTemplateDependency.asset_kind(), "Dependency");
+        assert_eq!(ObjectType::ProcessingTimeTrigger.asset_kind(), "Calendar");
+        assert_eq!(ObjectType::ProcessingEvent.asset_kind(), "Event");
+        assert_eq!(ObjectType::ProcessingTemplateAction.asset_kind(), "Task");
+        assert_eq!(ObjectType::Agent.asset_kind(), "Agent");
+        assert_eq!(ObjectType::ServerNode.asset_kind(), "Node");
+        assert_eq!(ObjectType::ServerNodeGroup.asset_kind(), "NodeGroup");
+        assert_eq!(ObjectType::Endpoint.asset_kind(), "Connection");
+        assert_eq!(ObjectType::Domain.asset_kind(), "Scope");
+        assert_eq!(ObjectType::Folder.asset_kind(), "Folder");
+        assert_eq!(ObjectType::Tag.asset_kind(), "Tag");
+        assert_eq!(ObjectType::Resource.asset_kind(), "Resource");
+        assert_eq!(ObjectType::DataSource.asset_kind(), "Connection");
+    }
+}

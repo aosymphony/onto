@@ -82,3 +82,23 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate],
     links: &[],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: Vec<Workload> = vec![Workload::Exchange, Workload::OneDrive, Workload::SharePoint];
+        assert_eq!(default_workloads(), expect);
+        let expect: String = "https://graph.microsoft.com/v1.0".into();
+        assert_eq!(default_graph_url(), expect);
+        let expect: String = "https://login.microsoftonline.com".into();
+        assert_eq!(default_auth_url(), expect);
+        let expect: u32 = 100;
+        assert_eq!(default_page_size(), expect);
+        let expect: u32 = 4;
+        assert_eq!(default_concurrent(), expect);
+    }
+}

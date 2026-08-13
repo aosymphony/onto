@@ -93,3 +93,44 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u32 = 100;
+        assert_eq!(default_page_size(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Flow.rest_path(), "api/flows");
+        assert_eq!(ObjectType::Deployment.rest_path(), "api/deployments");
+        assert_eq!(ObjectType::FlowRun.rest_path(), "api/flow_runs");
+        assert_eq!(ObjectType::WorkPool.rest_path(), "api/work_pools");
+        assert_eq!(ObjectType::WorkQueue.rest_path(), "api/work_queues");
+        assert_eq!(ObjectType::Block.rest_path(), "api/block_documents");
+        assert_eq!(ObjectType::ConcurrencyLimit.rest_path(), "api/concurrency_limits");
+        assert_eq!(ObjectType::Variable.rest_path(), "api/variables");
+        assert_eq!(ObjectType::Flow.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Deployment.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::FlowRun.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::WorkPool.asset_kind(), Some("Queue"));
+        assert_eq!(ObjectType::WorkQueue.asset_kind(), Some("Queue"));
+        assert_eq!(ObjectType::Block.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::ConcurrencyLimit.asset_kind(), Some("Policy"));
+        assert_eq!(ObjectType::Variable.asset_kind(), Some("Variable"));
+    }
+}

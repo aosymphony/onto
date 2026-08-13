@@ -77,3 +77,42 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Transfer],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Account.rest_path(), "api/v2/accounts");
+        assert_eq!(ObjectType::Partner.rest_path(), "api/v2/partners");
+        assert_eq!(ObjectType::TransferSite.rest_path(), "api/v2/transferSites");
+        assert_eq!(ObjectType::TransferFlow.rest_path(), "api/v2/transferFlows");
+        assert_eq!(ObjectType::TransferAction.rest_path(), "api/v2/transferActions");
+        assert_eq!(ObjectType::Schedule.rest_path(), "api/v2/schedules");
+        assert_eq!(ObjectType::Certificate.rest_path(), "api/v2/certificates");
+        assert_eq!(ObjectType::Audit.rest_path(), "api/v2/auditEvents");
+        assert_eq!(ObjectType::Account.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::Partner.asset_kind(), Some("Partner"));
+        assert_eq!(ObjectType::TransferSite.asset_kind(), Some("Endpoint"));
+        assert_eq!(ObjectType::TransferFlow.asset_kind(), Some("Flow"));
+        assert_eq!(ObjectType::TransferAction.asset_kind(), Some("Action"));
+        assert_eq!(ObjectType::Schedule.asset_kind(), Some("Schedule"));
+        assert_eq!(ObjectType::Certificate.asset_kind(), Some("Secret"));
+        assert_eq!(ObjectType::Audit.asset_kind(), Some("Event"));
+    }
+}

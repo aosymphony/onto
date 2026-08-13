@@ -122,3 +122,44 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Organization.rest_path(), "user/organizations");
+        assert_eq!(ObjectType::Project.rest_path(), "user/stacks");
+        assert_eq!(ObjectType::Stack.rest_path(), "stacks/{org}/{project}");
+        assert_eq!(ObjectType::Resource.rest_path(), "stacks/{org}/{project}/{stack}/export");
+        assert_eq!(ObjectType::Update.rest_path(), "stacks/{org}/{project}/{stack}/updates");
+        assert_eq!(ObjectType::Schedule.rest_path(), "preview/{org}/{project}/{stack}/deployments/schedules");
+        assert_eq!(ObjectType::Webhook.rest_path(), "orgs/{org}/hooks");
+        assert_eq!(ObjectType::Policy.rest_path(), "orgs/{org}/policygroups");
+        assert_eq!(ObjectType::Team.rest_path(), "orgs/{org}/teams");
+        assert_eq!(ObjectType::Organization.asset_kind(), Some("Tenant"));
+        assert_eq!(ObjectType::Project.asset_kind(), Some("Project"));
+        assert_eq!(ObjectType::Stack.asset_kind(), Some("Environment"));
+        assert_eq!(ObjectType::Resource.asset_kind(), Some("Resource"));
+        assert_eq!(ObjectType::Update.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Schedule.asset_kind(), Some("Schedule"));
+        assert_eq!(ObjectType::Webhook.asset_kind(), Some("Webhook"));
+        assert_eq!(ObjectType::Policy.asset_kind(), Some("Policy"));
+        assert_eq!(ObjectType::Team.asset_kind(), Some("Group"));
+    }
+}

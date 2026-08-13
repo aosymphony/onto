@@ -112,3 +112,40 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: String = "https://api.astronomer.io".to_string();
+        assert_eq!(default_base_url(), expect);
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Organization.rest_path(), "platform/v1beta1/organizations");
+        assert_eq!(ObjectType::Workspace.rest_path(), "platform/v1beta1/organizations/{org_id}/workspaces");
+        assert_eq!(ObjectType::Cluster.rest_path(), "platform/v1beta1/organizations/{org_id}/clusters");
+        assert_eq!(ObjectType::Deployment.rest_path(), "platform/v1beta1/organizations/{org_id}/deployments");
+        assert_eq!(ObjectType::User.rest_path(), "iam/v1beta1/organizations/{org_id}/users");
+        assert_eq!(ObjectType::ApiKey.rest_path(), "iam/v1beta1/organizations/{org_id}/tokens");
+        assert_eq!(ObjectType::Organization.asset_kind(), Some("Scope"));
+        assert_eq!(ObjectType::Workspace.asset_kind(), Some("Scope"));
+        assert_eq!(ObjectType::Cluster.asset_kind(), Some("Node"));
+        assert_eq!(ObjectType::Deployment.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::User.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::ApiKey.asset_kind(), Some("Identity"));
+    }
+}

@@ -112,3 +112,39 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: String = "https://management.azure.com".to_string();
+        assert_eq!(default_base_url(), expect);
+        let expect: String = "2018-06-01".to_string();
+        assert_eq!(default_api_version(), expect);
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Pipeline.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Dataset.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::LinkedService.asset_kind(), Some("Connection"));
+        assert_eq!(ObjectType::Trigger.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::IntegrationRuntime.asset_kind(), Some("Agent"));
+        assert_eq!(ObjectType::DataFlow.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::PipelineRun.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::TriggerRun.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::ActivityRun.asset_kind(), Some("Task"));
+    }
+}

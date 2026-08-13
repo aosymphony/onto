@@ -110,3 +110,48 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+        let expect: u32 = 100;
+        assert_eq!(default_page_size(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Process.rest_path(), "bpm/process");
+        assert_eq!(ObjectType::Case.rest_path(), "bpm/case");
+        assert_eq!(ObjectType::Task.rest_path(), "bpm/humanTask");
+        assert_eq!(ObjectType::User.rest_path(), "identity/user");
+        assert_eq!(ObjectType::Role.rest_path(), "identity/role");
+        assert_eq!(ObjectType::Group.rest_path(), "identity/group");
+        assert_eq!(ObjectType::Organization.rest_path(), "identity/membership");
+        assert_eq!(ObjectType::Application.rest_path(), "living/application");
+        assert_eq!(ObjectType::Form.rest_path(), "form/mapping");
+        assert_eq!(ObjectType::Connector.rest_path(), "bpm/connectorInstance");
+        assert_eq!(ObjectType::Process.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Case.asset_kind(), Some("Run"));
+        assert_eq!(ObjectType::Task.asset_kind(), Some("Task"));
+        assert_eq!(ObjectType::User.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::Role.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::Group.asset_kind(), Some("Identity"));
+        assert_eq!(ObjectType::Organization.asset_kind(), Some("Scope"));
+        assert_eq!(ObjectType::Application.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Form.asset_kind(), Some("Task"));
+        assert_eq!(ObjectType::Connector.asset_kind(), Some("Connection"));
+    }
+}

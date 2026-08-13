@@ -131,3 +131,49 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
     links: &[fnas_asset::RelationshipKind::HostedOn],
 }}
+
+#[cfg(test)]
+mod default_pins {
+    //! Pin the serde default values: a mutated default (0, 1, "")
+    //! must fail a test, not silently change parsed configs.
+    use super::*;
+    #[test]
+    fn defaults_hold() {
+        let expect: u64 = 30;
+        assert_eq!(default_timeout_secs(), expect);
+    }
+}
+
+#[cfg(test)]
+mod mapping_pins {
+    //! Pin the per-variant mappings: a deleted match arm or a
+    //! blanked return must fail here, not surface as a wrong
+    //! REST call or a missing asset kind downstream.
+    use super::*;
+    #[test]
+    fn tables_are_exact() {
+        assert_eq!(ObjectType::Task.rest_path(), "uc/resources/task");
+        assert_eq!(ObjectType::Workflow.rest_path(), "uc/resources/workflow");
+        assert_eq!(ObjectType::Calendar.rest_path(), "uc/resources/calendar");
+        assert_eq!(ObjectType::Trigger.rest_path(), "uc/resources/trigger");
+        assert_eq!(ObjectType::Variable.rest_path(), "uc/resources/variable");
+        assert_eq!(ObjectType::Agent.rest_path(), "uc/resources/agent");
+        assert_eq!(ObjectType::AgentCluster.rest_path(), "uc/resources/agentcluster");
+        assert_eq!(ObjectType::BusinessService.rest_path(), "uc/resources/businessservice");
+        assert_eq!(ObjectType::Credential.rest_path(), "uc/resources/credential");
+        assert_eq!(ObjectType::DatabaseConnection.rest_path(), "uc/resources/databaseconnection");
+        assert_eq!(ObjectType::EmailTemplate.rest_path(), "uc/resources/emailtemplate");
+        assert_eq!(ObjectType::SapConnection.rest_path(), "uc/resources/sapconnection");
+        assert_eq!(ObjectType::PeoplesoftConnection.rest_path(), "uc/resources/peoplesoftconnection");
+        assert_eq!(ObjectType::VirtualResource.rest_path(), "uc/resources/virtualresource");
+        assert_eq!(ObjectType::TaskInstance.rest_path(), "uc/resources/taskinstance");
+        assert_eq!(ObjectType::EmailConnection.rest_path(), "uc/resources/emailconnection");
+        assert_eq!(ObjectType::Task.asset_kind(), Some("Task"));
+        assert_eq!(ObjectType::Workflow.asset_kind(), Some("Definition"));
+        assert_eq!(ObjectType::Calendar.asset_kind(), Some("Calendar"));
+        assert_eq!(ObjectType::Trigger.asset_kind(), Some("Event"));
+        assert_eq!(ObjectType::Variable.asset_kind(), Some("Variable"));
+        assert_eq!(ObjectType::EmailTemplate.asset_kind(), Some("Script"));
+        assert_eq!(ObjectType::TaskInstance.asset_kind(), Some("Run"));
+    }
+}
