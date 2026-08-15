@@ -2413,6 +2413,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-net-huawei"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-net-juniper"
 version = "1.0.0"
 dependencies = [
@@ -3483,6 +3493,7 @@ dependencies = [
  "fnas-asset",
  "onto-core",
  "serde",
+ "serde_json",
  "thiserror",
 ]
 
