@@ -1,0 +1,12 @@
+# Asset template: db/postgres — instantiated per discovered instance.
+kind: db/postgres
+config:
+  version:          {type: string}
+  port:             {type: int, targetable: true, actuation: set}
+  max_connections:  {type: int, targetable: true, actuation: set}
+  archive_mode:     {type: "enum:on|off", targetable: true, actuation: set}
+status:
+  accepting_connections: {type: "enum:yes|no", targetable: true, actuation: operate}
+  active_connections:    {type: int}
+  replication_lag_bytes: {type: int}
+  xact_commit_total:     {type: counter}

@@ -1,0 +1,11 @@
+# Asset template: vm/vsphere — instantiated per discovered VM.
+kind: vm/vsphere
+config:
+  cpu_count:  {type: int, targetable: true, actuation: set}
+  memory_mb:  {type: int, targetable: true, actuation: set}
+  hw_version: {type: string}
+  guest_os:   {type: string}
+status:
+  power_state:  {type: "enum:on|off|suspended", targetable: true, actuation: operate}
+  tools_status: {type: string}
+  uptime_secs:  {type: counter}
