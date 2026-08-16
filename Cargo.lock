@@ -519,15 +519,15 @@ dependencies = [
  "ontos-stor-sys-vast",
  "ontos-stor-sys-vdura",
  "ontos-stor-sys-weka",
- "ontos-vm-harvester",
- "ontos-vm-hyperv",
- "ontos-vm-kubevirt",
- "ontos-vm-libvirt",
- "ontos-vm-nutanix",
- "ontos-vm-opennebula",
- "ontos-vm-openshift-virt",
- "ontos-vm-proxmox",
- "ontos-vm-vsphere",
+ "ontos-virt-harvester",
+ "ontos-virt-hyperv",
+ "ontos-virt-kubevirt",
+ "ontos-virt-libvirt",
+ "ontos-virt-nutanix",
+ "ontos-virt-opennebula",
+ "ontos-virt-openshift-virt",
+ "ontos-virt-proxmox",
+ "ontos-virt-vsphere",
  "ontos-wf-cicd-github-actions",
  "ontos-wf-cicd-gitlab",
  "ontos-wf-cicd-jenkins",
@@ -3248,7 +3248,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-harvester"
+name = "ontos-virt-harvester"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3258,7 +3258,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-hyperv"
+name = "ontos-virt-hyperv"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3268,7 +3268,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-kubevirt"
+name = "ontos-virt-kubevirt"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3278,7 +3278,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-libvirt"
+name = "ontos-virt-libvirt"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3288,7 +3288,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-nutanix"
+name = "ontos-virt-nutanix"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3298,7 +3298,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-opennebula"
+name = "ontos-virt-opennebula"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3308,7 +3308,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-openshift-virt"
+name = "ontos-virt-openshift-virt"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3318,7 +3318,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-proxmox"
+name = "ontos-virt-proxmox"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3328,7 +3328,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-vm-vsphere"
+name = "ontos-virt-vsphere"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",

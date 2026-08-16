@@ -1,0 +1,18 @@
+[package]
+name = "ontos-virt-openshift-virt"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — IBM OVE / OpenShift Virtualization: product-fndn crate (Config, Error). Shell-based via oc / kubectl."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_virt_openshift_virt"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

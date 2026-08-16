@@ -1,0 +1,46 @@
+//! # product-vsphere
+//!
+//! Vendor: Broadcom (formerly VMware). Product-fndn crate
+//! for VMware vSphere / vCenter — REST API at `/api/vcenter/*`.
+//! Native auth is Basic for session creation, then bearer session
+//! token; `Auth::Basic` is the most common starting state.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+pub use fnas_asset::HttpServiceAuth as Auth;
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Config {
+    /// vCenter base URL — e.g. `https://vcenter.example.com`.
+    pub base_url: String,
+    pub auth: Auth,
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("auth: {0}")]
+    Auth(String),
+    #[error("transport ({0}): {1}")]
+    Transport(String, String),
+    #[error("vCenter API ({phase}): status={status}, body={body}")]
+    Api { phase: String, status: u16, body: String },
+    #[error("parse ({0}): {1}")]
+    Parse(String, String),
+    #[error("json ({0}): {1}")]
+    Json(String, String),
+}
+
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-virt-vsphere",
+    category: "vm",
+    vendor: "vsphere",
+    object_kinds: &[fnas_asset::AssetKind::Compute(fnas_asset::ComputeKind::VirtualMachine)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable, fnas_asset::KnownCapability::Migratable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Migrate],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
+}}
