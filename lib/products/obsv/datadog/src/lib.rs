@@ -96,7 +96,7 @@ mod tests {
 // ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
 onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-obsv-datadog",
-    category: "obsy",
+    category: "obsv",
     vendor: "datadog",
     object_kinds: &[],
     capabilities: &[fnas_asset::KnownCapability::Discoverable],

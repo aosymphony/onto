@@ -52,7 +52,7 @@ The ~304 crates are grouped into product categories under `ontos/`:
 | `idp` | identity providers | `cloud` | cloud accounts |
 | `fabric` | interconnect fabrics | `vm` | hypervisors |
 | `saas` | SaaS apps | `ipaas` | integration PaaS |
-| `obsy` | observability | `iac` | infra-as-code |
+| `obsv` | observability | `iac` | infra-as-code |
 | `cm` | config management | `stor-net` | storage networking |
 
 Each crate is a leaf: it depends only on `fnas-asset` (from `ao-fndn`)

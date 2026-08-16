@@ -94,7 +94,7 @@ mod tests {
 // ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
 onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-obsv-grafana",
-    category: "obsy",
+    category: "obsv",
     vendor: "grafana",
     object_kinds: &[],
     capabilities: &[fnas_asset::KnownCapability::Discoverable],
