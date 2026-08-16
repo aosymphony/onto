@@ -1,0 +1,21 @@
+[package]
+name = "ontos-fs-lnx-srv-nss-ncp"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — NCP server side of Novell NSS on OES — trustee assignments + IRFs resolved against eDirectory: product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_lnx_srv_nss_ncp"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fnas-asset.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

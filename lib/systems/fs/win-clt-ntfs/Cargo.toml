@@ -1,0 +1,21 @@
+[package]
+name = "ontos-fs-win-clt-ntfs"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — NTFS read from a CLIENT over SMB (identity mapped, share-level masking) — sister to win-srv-ntfs: product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_fs_win_clt_ntfs"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+fnas-asset.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

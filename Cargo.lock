@@ -1634,6 +1634,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-fs-lnx-srv-nss-ncp"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-fs-lnx-srv-smb-ksmbd"
 version = "1.0.0"
 dependencies = [
@@ -1650,6 +1661,17 @@ dependencies = [
  "fnas-asset",
  "onto-core",
  "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-fs-lnx-srv-ssh"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 
@@ -1914,6 +1936,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-fs-win-clt-ntfs"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-fs-win-exfat"
 version = "1.0.0"
 dependencies = [
@@ -1940,6 +1973,17 @@ dependencies = [
  "fnas-asset",
  "onto-core",
  "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-fs-win-srv-ntfs"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 
