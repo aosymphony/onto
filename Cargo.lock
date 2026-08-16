@@ -109,6 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fnas-asset"
 version = "1.0.0"
+source = "git+https://github.com/bs2910/ao-fnas.git?tag=v1.0.27#ba722d22b0cf53cea813d3e55e2ff5a3e80afd14"
 dependencies = [
  "blake3",
  "chrono",
