@@ -67,12 +67,12 @@ extern crate ontos_db_mysql as _;
 extern crate ontos_db_ora_adb as _;
 extern crate ontos_db_ora_exa as _;
 extern crate ontos_db_ora_oda as _;
-extern crate ontos_db_oracle as _;
+extern crate ontos_db_ora as _;
 extern crate ontos_db_pg_aurora as _;
 extern crate ontos_db_pg_cloudsql as _;
 extern crate ontos_db_pg_flexible as _;
 extern crate ontos_db_pg_rds as _;
-extern crate ontos_db_postgres as _;
+extern crate ontos_db_pg as _;
 extern crate ontos_db_sap_hana as _;
 extern crate ontos_fabric_cxl as _;
 extern crate ontos_fabric_infiniband as _;
@@ -333,7 +333,7 @@ mod tests {
     #[test]
     fn representative_slice_present() {
         let ids: Vec<_> = onto_core::all().map(|o| o.id).collect();
-        for want in ["ontos-db-postgres","ontos-stor-netapp-ontap","ontos-wl-slurm","ontos-stor-ibm-storage-scale"] {
+        for want in ["ontos-db-pg","ontos-stor-netapp-ontap","ontos-wl-slurm","ontos-stor-ibm-storage-scale"] {
             assert!(ids.contains(&want), "missing {want}");
         }
     }

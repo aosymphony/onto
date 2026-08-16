@@ -1,0 +1,18 @@
+[package]
+name = "ontos-db-pg"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — PostgreSQL: product-fndn crate (Config, ObjectKind, Error). Shell-based via psql/pg_dump; uses RunnerKind."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_pg"
+path = "src/lib.rs"
+
+[dependencies]
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+onto-core.workspace = true

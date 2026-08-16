@@ -17,7 +17,7 @@ fndn floor stays lean.
 ## Surfaces
 
 - **Library** — depend on the `ontos-<cat>-<id>` crates (e.g.
-  `ontos-db-oracle`, `ontos-wf-cicd-gitlab`). Each provides `Config`
+  `ontos-db-ora`, `ontos-wf-cicd-gitlab`). Each provides `Config`
   + `Auth` + `Error` for one external product and nothing else; an
   emitter/extractor pulls in exactly the products it speaks to. No CLI,
   no GUI, no binaries — this repo ships types, not commands.

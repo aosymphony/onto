@@ -1,0 +1,21 @@
+[package]
+name = "ontos-db-ora-rac"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Oracle RAC — several instances over one shared database: product-fndn crate (Config + Error)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_db_ora_rac"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

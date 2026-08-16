@@ -20,7 +20,7 @@
 //! use onto_core::{register_ontos, OntosType};
 //!
 //! register_ontos! { OntosType {
-//!     id: "ontos-db-postgres",
+//!     id: "ontos-db-pg",
 //!     category: "db",
 //!     vendor: "postgres",
 //!     object_kinds: &[AssetKind::Data(DataKind::Database)],
@@ -57,7 +57,7 @@ pub use inventory;
 /// and submitted into the link-time registry.
 #[derive(Debug, Clone)]
 pub struct OntosType {
-    /// Crate id, e.g. `"ontos-db-postgres"`.
+    /// Crate id, e.g. `"ontos-db-pg"`.
     pub id: &'static str,
     /// Category segment, e.g. `"db"`.
     pub category: &'static str,

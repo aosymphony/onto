@@ -68,9 +68,9 @@ pub enum Error {
 
 // ── ontology registration ──
 onto_core::register_ontos! { onto_core::OntosType {
-    id: "ontos-db-postgres",
+    id: "ontos-db-pg",
     category: "db",
-    vendor: "postgres",
+    vendor: "pg",
     object_kinds: &[fnas_asset::AssetKind::Data(fnas_asset::DataKind::Database)],
     capabilities: &[
         fnas_asset::KnownCapability::Discoverable,

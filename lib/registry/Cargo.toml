@@ -73,12 +73,12 @@ ontos-db-mysql = { path = "../systems/db/mysql" }
 ontos-db-ora-adb = { path = "../systems/db/ora-adb" }
 ontos-db-ora-exa = { path = "../systems/db/ora-exa" }
 ontos-db-ora-oda = { path = "../systems/db/ora-oda" }
-ontos-db-oracle = { path = "../systems/db/oracle" }
+ontos-db-ora = { path = "../systems/db/ora" }
 ontos-db-pg-aurora = { path = "../systems/db/pg-aurora" }
 ontos-db-pg-cloudsql = { path = "../systems/db/pg-cloudsql" }
 ontos-db-pg-flexible = { path = "../systems/db/pg-flexible" }
 ontos-db-pg-rds = { path = "../systems/db/pg-rds" }
-ontos-db-postgres = { path = "../systems/db/postgres" }
+ontos-db-pg = { path = "../systems/db/pg" }
 ontos-db-sap-hana = { path = "../systems/db/sap-hana" }
 ontos-fabric-cxl = { path = "../systems/fabric/cxl" }
 ontos-fabric-infiniband = { path = "../systems/fabric/infiniband" }

@@ -42,9 +42,9 @@ pub enum Error {
 
 // ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
 onto_core::register_ontos! { onto_core::OntosType {
-    id: "ontos-db-oracle",
+    id: "ontos-db-ora",
     category: "db",
-    vendor: "oracle",
+    vendor: "ora",
     object_kinds: &[fnas_asset::AssetKind::Data(fnas_asset::DataKind::Database)],
     capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Extractable, fnas_asset::KnownCapability::Emittable, fnas_asset::KnownCapability::Protectable, fnas_asset::KnownCapability::Migratable],
     actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Emit, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Migrate],

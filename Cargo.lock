@@ -310,15 +310,15 @@ dependencies = [
  "ontos-db-mysql-azureflex",
  "ontos-db-mysql-cloudsql",
  "ontos-db-mysql-rds",
+ "ontos-db-ora",
  "ontos-db-ora-adb",
  "ontos-db-ora-exa",
  "ontos-db-ora-oda",
- "ontos-db-oracle",
+ "ontos-db-pg",
  "ontos-db-pg-aurora",
  "ontos-db-pg-cloudsql",
  "ontos-db-pg-flexible",
  "ontos-db-pg-rds",
- "ontos-db-postgres",
  "ontos-db-sap-hana",
  "ontos-fabric-cxl",
  "ontos-fabric-infiniband",
@@ -1054,12 +1054,34 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-db-mongodb-sharded"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-db-mssql"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
  "onto-core",
  "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-db-mssql-ag"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 
@@ -1144,6 +1166,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-db-ora"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-db-ora-adb"
 version = "1.0.0"
 dependencies = [
@@ -1164,6 +1196,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-db-ora-exa-rac"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-db-ora-oda"
 version = "1.0.0"
 dependencies = [
@@ -1174,7 +1217,18 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-db-oracle"
+name = "ontos-db-ora-rac"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-db-pg"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -1214,17 +1268,18 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-db-pg-rds"
+name = "ontos-db-pg-patroni"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
  "onto-core",
  "serde",
+ "serde_json",
  "thiserror",
 ]
 
 [[package]]
-name = "ontos-db-postgres"
+name = "ontos-db-pg-rds"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
