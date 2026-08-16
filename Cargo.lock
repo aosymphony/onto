@@ -3136,6 +3136,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-stor-sys-hitachi-vsp"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-stor-sys-hpe-clusterstor"
 version = "1.0.0"
 dependencies = [
@@ -3174,6 +3185,17 @@ dependencies = [
  "fnas-asset",
  "onto-core",
  "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-stor-sys-lenovo-infinibox"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 

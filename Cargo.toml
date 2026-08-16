@@ -266,6 +266,8 @@ members = [
     "lib/systems/stor-sys/dell-powerscale",
     "lib/systems/stor-sys/fujitsu-eternus",
     "lib/systems/stor-sys/hitachi-hnas",
+    "lib/systems/stor-sys/hitachi-vsp",
+    "lib/systems/stor-sys/lenovo-infinibox",
     "lib/systems/stor-sys/hpe-clusterstor",
     "lib/systems/stor-sys/huawei-oceanstor-dorado",
     "lib/systems/stor-sys/huawei-oceanstor-pacific",

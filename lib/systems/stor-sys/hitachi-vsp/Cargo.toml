@@ -1,0 +1,22 @@
+[package]
+name = "ontos-stor-sys-hitachi-vsp"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Hitachi Vantara Virtual Storage Platform (VSP 5000 / E / F / G — enterprise block; Configuration Manager REST): product-fndn crate (Config + Error + attributes)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_stor_sys_hitachi_vsp"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fnas-asset.workspace = true
+serde = { workspace = true, features = ["derive"] }
+serde_json.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

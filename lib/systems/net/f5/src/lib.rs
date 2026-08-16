@@ -30,7 +30,9 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-net-f5",
     category: "net",
     vendor: "f5",
-    object_kinds: &[fnas_asset::AssetKind::Network(fnas_asset::NetworkKind::Switch)],
+    // a load balancer, not a switch — the Phase-4 category default was Switch for the
+    // whole net class, which is wrong for the edge sub-tier.
+    object_kinds: &[fnas_asset::AssetKind::Network(fnas_asset::NetworkKind::LoadBalancer)],
     capabilities: &[fnas_asset::KnownCapability::Discoverable],
     actions: &[fnas_asset::KnownAction::Discover],
     links: &[fnas_asset::RelationshipKind::ConnectedTo],

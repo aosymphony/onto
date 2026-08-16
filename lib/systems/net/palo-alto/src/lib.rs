@@ -30,7 +30,9 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-net-palo-alto",
     category: "net",
     vendor: "palo-alto",
-    object_kinds: &[fnas_asset::AssetKind::Network(fnas_asset::NetworkKind::Switch)],
+    // a firewall, not a switch — the Phase-4 category default was Switch for the
+    // whole net class, which is wrong for the edge sub-tier.
+    object_kinds: &[fnas_asset::AssetKind::Network(fnas_asset::NetworkKind::Firewall)],
     capabilities: &[fnas_asset::KnownCapability::Discoverable],
     actions: &[fnas_asset::KnownAction::Discover],
     links: &[fnas_asset::RelationshipKind::ConnectedTo],
