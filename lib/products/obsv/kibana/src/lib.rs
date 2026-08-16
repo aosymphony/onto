@@ -92,7 +92,7 @@ mod tests {
 
 // ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
 onto_core::register_ontos! { onto_core::OntosType {
-    id: "ontos-obsy-kibana",
+    id: "ontos-obsv-kibana",
     category: "obsy",
     vendor: "kibana",
     object_kinds: &[],

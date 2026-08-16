@@ -1,14 +1,14 @@
 [package]
-name = "ontos-obsy-datadog"
+name = "ontos-obsv-grafana"
 version      = "1.0.0"
 edition      = { workspace = true }
-description  = "AO Platform — Datadog product-fndn crate. REST is at https://api.<site>/api/ (datadoghq.com / eu / us3 / us5 / gov) covering dashboards / monitors / SLOs / notebooks / synthetics / events / metrics."
+description  = "AO Platform — Grafana Labs Grafana product-fndn crate. REST surface is <base>/api/ covering organisations / folders / dashboards / datasources / alert-rules / contact-points / teams / annotations."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
 
 [lib]
-name = "ontos_obsy_datadog"
+name = "ontos_obsv_grafana"
 path = "src/lib.rs"
 
 [dependencies]

@@ -88,7 +88,7 @@ mod tests {
 
 // ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
 onto_core::register_ontos! { onto_core::OntosType {
-    id: "ontos-obsy-perses",
+    id: "ontos-obsv-perses",
     category: "obsy",
     vendor: "perses",
     object_kinds: &[],

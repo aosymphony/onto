@@ -93,7 +93,7 @@ mod tests {
 
 // ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
 onto_core::register_ontos! { onto_core::OntosType {
-    id: "ontos-obsy-splunk",
+    id: "ontos-obsv-splunk",
     category: "obsy",
     vendor: "splunk",
     object_kinds: &[],

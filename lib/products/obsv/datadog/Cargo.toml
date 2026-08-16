@@ -1,14 +1,14 @@
 [package]
-name = "ontos-obsy-kibana"
+name = "ontos-obsv-datadog"
 version      = "1.0.0"
 edition      = { workspace = true }
-description  = "AO Platform — Elastic Kibana product-fndn crate. REST surface is the Saved Objects API at <base>/api/saved_objects/ + ancillary surfaces for spaces / alerts / index-patterns. Covers OpenSearch Dashboards via shape compatibility."
+description  = "AO Platform — Datadog product-fndn crate. REST is at https://api.<site>/api/ (datadoghq.com / eu / us3 / us5 / gov) covering dashboards / monitors / SLOs / notebooks / synthetics / events / metrics."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
 
 [lib]
-name = "ontos_obsy_kibana"
+name = "ontos_obsv_datadog"
 path = "src/lib.rs"
 
 [dependencies]

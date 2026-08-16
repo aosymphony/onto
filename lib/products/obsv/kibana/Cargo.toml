@@ -1,14 +1,14 @@
 [package]
-name = "ontos-obsy-perses"
+name = "ontos-obsv-kibana"
 version      = "1.0.0"
 edition      = { workspace = true }
-description  = "AO Platform — CNCF Perses product-fndn crate. REST is at <base>/api/v1/ covering projects / dashboards / datasources / variables / ephemeral-dashboards."
+description  = "AO Platform — Elastic Kibana product-fndn crate. REST surface is the Saved Objects API at <base>/api/saved_objects/ + ancillary surfaces for spaces / alerts / index-patterns. Covers OpenSearch Dashboards via shape compatibility."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
 
 [lib]
-name = "ontos_obsy_perses"
+name = "ontos_obsv_kibana"
 path = "src/lib.rs"
 
 [dependencies]

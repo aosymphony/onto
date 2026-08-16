@@ -454,11 +454,11 @@ dependencies = [
  "ontos-objstor-srv-onefs-mp-s3",
  "ontos-objstor-srv-qumulo-mp-s3",
  "ontos-objstor-srv-weka-s3",
- "ontos-obsy-datadog",
- "ontos-obsy-grafana",
- "ontos-obsy-kibana",
- "ontos-obsy-perses",
- "ontos-obsy-splunk",
+ "ontos-obsv-datadog",
+ "ontos-obsv-grafana",
+ "ontos-obsv-kibana",
+ "ontos-obsv-perses",
+ "ontos-obsv-splunk",
  "ontos-orc-aks",
  "ontos-orc-eks",
  "ontos-orc-gke",
@@ -2593,7 +2593,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-obsy-datadog"
+name = "ontos-obsv-datadog"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -2603,7 +2603,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-obsy-grafana"
+name = "ontos-obsv-grafana"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -2613,7 +2613,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-obsy-kibana"
+name = "ontos-obsv-kibana"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -2623,7 +2623,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-obsy-perses"
+name = "ontos-obsv-perses"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -2633,7 +2633,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-obsy-splunk"
+name = "ontos-obsv-splunk"
 version = "1.0.0"
 dependencies = [
  "fnas-asset",
@@ -3937,3 +3937,11 @@ name = "zmij"
 version = "1.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa"
+
+[[patch.unused]]
+name = "fndn-obsv"
+version = "1.0.0"
+
+[[patch.unused]]
+name = "fndn-obsv-metrics"
+version = "1.0.0"

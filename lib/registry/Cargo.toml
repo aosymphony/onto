@@ -214,11 +214,11 @@ ontos-objstor-srv-hcp-vm = { path = "../systems/objstor/srv-hcp-vm" }
 ontos-objstor-srv-onefs-mp-s3 = { path = "../systems/objstor/srv-onefs-mp-s3" }
 ontos-objstor-srv-qumulo-mp-s3 = { path = "../systems/objstor/srv-qumulo-mp-s3" }
 ontos-objstor-srv-weka-s3 = { path = "../systems/objstor/srv-weka-s3" }
-ontos-obsy-datadog = { path = "../products/obsy/datadog" }
-ontos-obsy-grafana = { path = "../products/obsy/grafana" }
-ontos-obsy-kibana = { path = "../products/obsy/kibana" }
-ontos-obsy-perses = { path = "../products/obsy/perses" }
-ontos-obsy-splunk = { path = "../products/obsy/splunk" }
+ontos-obsv-datadog = { path = "../products/obsv/datadog" }
+ontos-obsv-grafana = { path = "../products/obsv/grafana" }
+ontos-obsv-kibana = { path = "../products/obsv/kibana" }
+ontos-obsv-perses = { path = "../products/obsv/perses" }
+ontos-obsv-splunk = { path = "../products/obsv/splunk" }
 ontos-orc-aks = { path = "../systems/orc/aks" }
 ontos-orc-eks = { path = "../systems/orc/eks" }
 ontos-orc-gke = { path = "../systems/orc/gke" }

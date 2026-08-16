@@ -1,5 +1,5 @@
 [package]
-name = "ontos-obsy-splunk"
+name = "ontos-obsv-splunk"
 version      = "1.0.0"
 edition      = { workspace = true }
 description  = "AO Platform — Cisco Splunk product-fndn crate. REST is at <base>/servicesNS/{user}/{app}/... covering apps / saved-searches / dashboards / alerts / lookups / macros / indexes / roles."
@@ -8,7 +8,7 @@ license      = { workspace = true }
 rust-version = { workspace = true }
 
 [lib]
-name = "ontos_obsy_splunk"
+name = "ontos_obsv_splunk"
 path = "src/lib.rs"
 
 [dependencies]
