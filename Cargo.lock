@@ -2556,6 +2556,50 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-objstor-minio"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-objstor-minio-aistor"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-objstor-netapp-storagegrid"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-objstor-nvidia-aistore"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-objstor-s3"
 version = "1.0.0"
 dependencies = [

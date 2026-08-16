@@ -1,0 +1,71 @@
+//! # product-minio-aistor
+//!
+//! Vendor: MinIO Inc. Product-fndn crate for **AIStor** — MinIO's
+//! commercial AI/ML-oriented distribution. S3-compatible like its
+//! sibling [`ontos_objstor_minio`], listed separately because the
+//! licensing and the admin surface differ, and an estate has to know
+//! which one it is running.
+
+#![forbid(unsafe_code)]
+
+use serde::{Deserialize, Serialize};
+use thiserror::Error;
+
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+pub struct Config {
+    /// S3 endpoint (`https://<host>:<port>`).
+    pub endpoint: String,
+    /// Region string the deployment answers to; many self-hosted
+    /// gateways accept anything and some require `us-east-1`.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub region: Option<String>,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub access_key_id_env: Option<String>,
+    /// Env var holding the secret — never the secret itself.
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub secret_access_key_env: Option<String>,
+
+}
+
+#[derive(Debug, Error)]
+pub enum Error {
+    #[error("HTTP error: {0}")]
+    Http(String),
+    #[error("auth error (HTTP {status}): {message}")]
+    Auth { status: u16, message: String },
+    #[error("S3 API returned HTTP {status}: {message}")]
+    Server { status: u16, message: String },
+    #[error("parse: {0}")]
+    Parse(String),
+    #[error("malformed config: {0}")]
+    Config(String),
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn credentials_are_named_by_env_var_never_carried() {
+        let c = Config {
+            endpoint: "https://s3.example:9000".into(),
+            access_key_id_env: Some("AO_S3_KEY".into()),
+            secret_access_key_env: Some("AO_S3_SECRET".into()),
+            ..Default::default()
+        };
+        let j = serde_json::to_string(&c).unwrap();
+        assert!(j.contains("AO_S3_SECRET"), "the VAR NAME is config");
+        assert!(!j.contains("region"), "an unset option is absent, not null");
+    }
+}
+
+// ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+onto_core::register_ontos! { onto_core::OntosType {
+    id: "ontos-objstor-minio-aistor",
+    category: "objstor",
+    vendor: "minio-aistor",
+    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Bucket)],
+    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
+    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
+    links: &[fnas_asset::RelationshipKind::HostedOn],
+}}
