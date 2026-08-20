@@ -30,7 +30,7 @@ ao-onto/
 │                         e.g. ontos/db/oracle, ontos/wf/cicd/gitlab —
 │                         each exposes Config + Auth (asset::HttpServiceAuth)
 │                         + Error for that product
-├── scripts/              generate.sh — man pages, cli.yaml, API docs
+├── scripts/              deploy.sh generate — man pages, cli.yaml, API docs
 ├── Makefile              build / test / doc / fmt / clippy
 └── Cargo.toml            workspace
 ```
