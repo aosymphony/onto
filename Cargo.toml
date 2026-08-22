@@ -221,6 +221,7 @@ members = [
     "lib/systems/msg/pulsar",
     "lib/systems/msg/rabbitmq",
     "lib/systems/net/arista",
+    "lib/systems/net/sonic",
     "lib/systems/net/huawei",
     "lib/systems/net/cisco",
     "lib/systems/net/cumulus",
