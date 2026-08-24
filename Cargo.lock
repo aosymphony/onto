@@ -109,7 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fnas-asset"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-fnas.git?tag=v1.0.37#5aeca05e09634427eb2ea90cb596ea3ea772fa8e"
+source = "git+https://github.com/bs2910/ao-fnas.git?tag=v1.0.38#feeba786f1d04883a3bc9b71dbaca884e902262d"
 dependencies = [
  "blake3",
  "chrono",
@@ -2543,6 +2543,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-net-sonic"
+version = "1.0.0"
+dependencies = [
+ "fnas-asset",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-net-sonicwall"
 version = "1.0.0"
 dependencies = [
@@ -4033,7 +4043,6 @@ dependencies = [
 [[package]]
 name = "wfen-lib-planner"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.37#56708af79b03be7ea0c1d47e84397760d0f8e016"
 dependencies = [
  "serde",
  "thiserror",
