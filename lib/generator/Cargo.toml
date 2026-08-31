@@ -15,6 +15,6 @@ path = "src/lib.rs"
 onto-core.workspace = true
 onto-registry = { path = "../registry" }
 fnas-asset.workspace = true
-wfen-lib-planner = { git = "https://github.com/bs2910/ao-wfen.git", tag = "v1.0.38" }
+wfen-lib-planner = { git = "https://github.com/bs2910/ao-wfen.git", tag = "v1.0.39" }
 thiserror = "2"
 serde = { workspace = true, features = ["derive"] }
