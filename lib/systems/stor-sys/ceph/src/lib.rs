@@ -188,16 +188,16 @@ mod tests {
 }
 
 /// Storage-product characteristics — see
-/// [`fnas_asset::StorAttribute`] for the vocabulary.
-pub const ATTRIBUTES: &[fnas_asset::StorAttribute] = &[
-    fnas_asset::StorAttribute::Block,
-    fnas_asset::StorAttribute::File,
-    fnas_asset::StorAttribute::Object,
-    fnas_asset::StorAttribute::Multiprotocol,
-    fnas_asset::StorAttribute::Distributed,
-    fnas_asset::StorAttribute::SoftwareDefined,
-    fnas_asset::StorAttribute::Enterprise,
-    fnas_asset::StorAttribute::Hpc,
+/// [`iasf_entity::StorAttribute`] for the vocabulary.
+pub const ATTRIBUTES: &[iasf_entity::StorAttribute] = &[
+    iasf_entity::StorAttribute::Block,
+    iasf_entity::StorAttribute::File,
+    iasf_entity::StorAttribute::Object,
+    iasf_entity::StorAttribute::Multiprotocol,
+    iasf_entity::StorAttribute::Distributed,
+    iasf_entity::StorAttribute::SoftwareDefined,
+    iasf_entity::StorAttribute::Enterprise,
+    iasf_entity::StorAttribute::Hpc,
 ];
 
 
@@ -206,8 +206,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-stor-ceph",
     category: "stor",
     vendor: "ceph",
-    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Volume), fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Filesystem), fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Bucket)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Snapshot, fnas_asset::KnownAction::SnapDiff, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
-    links: &[fnas_asset::RelationshipKind::HostedOn, fnas_asset::RelationshipKind::ConnectedTo],
+    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Volume), iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem), iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Bucket)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Snapshot, iasf_entity::KnownAction::SnapDiff, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
+    links: &[iasf_entity::RelationshipKind::HostedOn, iasf_entity::RelationshipKind::ConnectedTo],
 }}

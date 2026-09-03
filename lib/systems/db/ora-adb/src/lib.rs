@@ -81,10 +81,10 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-db-ora-adb",
     category: "db",
     vendor: "ora-adb",
-    object_kinds: &[fnas_asset::AssetKind::Data(fnas_asset::DataKind::Database)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Extractable, fnas_asset::KnownCapability::Emittable, fnas_asset::KnownCapability::Protectable, fnas_asset::KnownCapability::Migratable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Emit, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Migrate],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Data(iasf_entity::DataKind::Database)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Extractable, iasf_entity::KnownCapability::Emittable, iasf_entity::KnownCapability::Protectable, iasf_entity::KnownCapability::Migratable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Extract, iasf_entity::KnownAction::Emit, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Migrate],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}
 
 #[cfg(test)]

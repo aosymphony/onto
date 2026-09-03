@@ -54,19 +54,19 @@ pub struct Config {
     pub hypervisor: Hypervisor,
 }
 
-pub const ATTRIBUTES: &[fnas_asset::FsAttribute] = &[
-    fnas_asset::FsAttribute::Server,
-    fnas_asset::FsAttribute::Distributed,
-    fnas_asset::FsAttribute::NonPosix,
-    fnas_asset::FsAttribute::Snapshot,
-    fnas_asset::FsAttribute::Replication,
-    fnas_asset::FsAttribute::Compression,
-    fnas_asset::FsAttribute::Deduplication,
-    fnas_asset::FsAttribute::Encryption,
-    fnas_asset::FsAttribute::Tiering,
-    fnas_asset::FsAttribute::Quotas,
-    fnas_asset::FsAttribute::Enterprise,
-    fnas_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
+    iasf_entity::FsAttribute::Server,
+    iasf_entity::FsAttribute::Distributed,
+    iasf_entity::FsAttribute::NonPosix,
+    iasf_entity::FsAttribute::Snapshot,
+    iasf_entity::FsAttribute::Replication,
+    iasf_entity::FsAttribute::Compression,
+    iasf_entity::FsAttribute::Deduplication,
+    iasf_entity::FsAttribute::Encryption,
+    iasf_entity::FsAttribute::Tiering,
+    iasf_entity::FsAttribute::Quotas,
+    iasf_entity::FsAttribute::Enterprise,
+    iasf_entity::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]
@@ -98,8 +98,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-objstor-srv-hcp-vm",
     category: "objstor",
     vendor: "srv-hcp-vm",
-    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Bucket)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Bucket)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

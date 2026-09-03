@@ -10,13 +10,13 @@
 //! [`AssetKind`]s the ontos manifests as, what it supports
 //! ([`KnownCapability`]), which executor [`KnownAction`]s apply, and which
 //! [`RelationshipKind`]s it participates in. The action ⇄ capability gate
-//! lives in `fnas_asset` ([`KnownAction::required_capability`]); an ontos
+//! lives in `iasf_entity` ([`KnownAction::required_capability`]); an ontos
 //! declares its capabilities and the applicable actions follow.
 //!
 //! ## Registering an ontos
 //!
 //! ```ignore
-//! use fnas_asset::{AssetKind, DataKind, KnownAction, KnownCapability, RelationshipKind};
+//! use iasf_entity::{AssetKind, DataKind, KnownAction, KnownCapability, RelationshipKind};
 //! use onto_core::{register_ontos, OntosType};
 //!
 //! register_ontos! { OntosType {
@@ -44,7 +44,7 @@
 //! depends on the ontos crates it wants visible is what pulls them into the
 //! graph (see the package-structure registry note).
 
-use fnas_asset::{AssetKind, KnownAction, KnownCapability, RelationshipKind};
+use iasf_entity::{AssetKind, KnownAction, KnownCapability, RelationshipKind};
 
 // Re-export so the `register_ontos!` macro resolves `$crate::inventory`
 // from any downstream crate without it depending on `inventory` directly.
@@ -113,7 +113,7 @@ register_ontos! { OntosType {
     id: "ontos-test-fixture",
     category: "test",
     vendor: "fixture",
-    object_kinds: &[AssetKind::Data(fnas_asset::DataKind::Database)],
+    object_kinds: &[AssetKind::Data(iasf_entity::DataKind::Database)],
     capabilities: &[KnownCapability::Discoverable, KnownCapability::Protectable],
     actions: &[KnownAction::Discover, KnownAction::Protect],
     links: &[RelationshipKind::HostedOn],

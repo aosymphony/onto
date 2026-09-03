@@ -52,13 +52,13 @@ fn default_versions() -> Vec<NfsVersion> {
     vec![NfsVersion::V3, NfsVersion::V42]
 }
 
-pub const ATTRIBUTES: &[fnas_asset::FsAttribute] = &[
-    fnas_asset::FsAttribute::Server,
-    fnas_asset::FsAttribute::Posix,
-    fnas_asset::FsAttribute::PosixAcls,
-    fnas_asset::FsAttribute::Quotas,
-    fnas_asset::FsAttribute::General,
-    fnas_asset::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
+    iasf_entity::FsAttribute::Server,
+    iasf_entity::FsAttribute::Posix,
+    iasf_entity::FsAttribute::PosixAcls,
+    iasf_entity::FsAttribute::Quotas,
+    iasf_entity::FsAttribute::General,
+    iasf_entity::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]
@@ -87,10 +87,10 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-lnx-srv-nfs-kernel",
     category: "fs",
     vendor: "lnx-srv-nfs-kernel",
-    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Filesystem)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}
 
 #[cfg(test)]

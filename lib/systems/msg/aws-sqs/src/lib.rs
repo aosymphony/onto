@@ -59,8 +59,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-msg-aws-sqs",
     category: "msg",
     vendor: "aws-sqs",
-    object_kinds: &[fnas_asset::AssetKind::Data(fnas_asset::DataKind::Queue)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Extractable, fnas_asset::KnownCapability::Migratable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Data(iasf_entity::DataKind::Queue)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Extractable, iasf_entity::KnownCapability::Migratable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Extract, iasf_entity::KnownAction::Migrate],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

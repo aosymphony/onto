@@ -55,7 +55,7 @@ The ~304 crates are grouped into product categories under `ontos/`:
 | `obsv` | observability | `iac` | infra-as-code |
 | `cm` | config management | `stor-net` | storage networking |
 
-Each crate is a leaf: it depends only on `fnas-asset` (from `ao-fndn`)
+Each crate is a leaf: it depends only on `iasf-lib-entity` (from `ao-fndn`)
 plus `serde` / `thiserror`.
 
 ## Dependencies / Dependents
@@ -68,7 +68,7 @@ dependents out-neighbours.
 **The Rust graph** — repos (families) importing each other's crates by
 git tag:
 
-- **rust-dependencies:** `ao-fnas` — the `fnas-asset` crate, for the
+- **rust-dependencies:** `ao-fnas` — the `iasf-lib-entity` crate, for the
   shared `HttpServiceAuth` / `RunnerKind` primitives the per-product
   types reuse — and `ao-wfen` (`wfen-lib-planner`, consumed by the
   generator crate). Nothing else cross-repo.

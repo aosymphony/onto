@@ -15,4 +15,4 @@ path = "src/lib.rs"
 onto-core.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-fnas-asset.workspace = true
+iasf-lib-entity.workspace = true

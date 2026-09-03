@@ -13,10 +13,10 @@
 //! * [`ObjectType`] — the closed taxonomy of CA WLA object kinds
 //!   the discoverer can enumerate.
 //! * [`Auth`] — re-export of the canonical
-//!   [`fnas_asset::HttpServiceAuth`]; CA WLA natively uses Basic + Bearer
+//!   [`iasf_entity::HttpServiceAuth`]; CA WLA natively uses Basic + Bearer
 //!   but operators are free to plug in any canonical variant.
 //! * [`Error`] — vendor-scoped error type, convertible into
-//!   [`fnas_asset::CredentialKind`]-agnostic generic discovery errors at
+//!   [`iasf_entity::CredentialKind`]-agnostic generic discovery errors at
 //!   the discoverer boundary.
 //!
 //! ## Why a dedicated vendor crate
@@ -46,7 +46,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fnas_asset::HttpServiceAuth as Auth;
+pub use iasf_entity::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -130,10 +130,10 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-wf-job-ca-wla",
     category: "wf",
     vendor: "ca-wla",
-    object_kinds: &[fnas_asset::AssetKind::Application(fnas_asset::ApplicationKind::Workflow(fnas_asset::WorkflowKind::Definition))],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Extractable, fnas_asset::KnownCapability::Migratable, fnas_asset::KnownCapability::Schedulable, fnas_asset::KnownCapability::Orchestratable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Application(iasf_entity::ApplicationKind::Workflow(iasf_entity::WorkflowKind::Definition))],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Extractable, iasf_entity::KnownCapability::Migratable, iasf_entity::KnownCapability::Schedulable, iasf_entity::KnownCapability::Orchestratable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Extract, iasf_entity::KnownAction::Migrate, iasf_entity::KnownAction::Schedule, iasf_entity::KnownAction::Orchestrate],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}
 
 #[cfg(test)]

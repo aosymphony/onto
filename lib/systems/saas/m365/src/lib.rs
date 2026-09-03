@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fnas_asset::HttpServiceAuth as Auth;
+pub use iasf_entity::HttpServiceAuth as Auth;
 
 /// Microsoft 365 connection / Graph-API config.
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -78,8 +78,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "saas",
     vendor: "m365",
     object_kinds: &[],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Extractable, fnas_asset::KnownCapability::Migratable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Extract, fnas_asset::KnownAction::Migrate],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Extractable, iasf_entity::KnownCapability::Migratable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Extract, iasf_entity::KnownAction::Migrate],
     links: &[],
 }}
 

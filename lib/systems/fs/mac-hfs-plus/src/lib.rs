@@ -43,15 +43,15 @@ pub struct Config {
 }
 
 
-pub const ATTRIBUTES: &[fnas_asset::FsAttribute] = &[
-    fnas_asset::FsAttribute::Local,
-    fnas_asset::FsAttribute::SingleHost,
-    fnas_asset::FsAttribute::Posix,
-    fnas_asset::FsAttribute::NtAcls,
-    fnas_asset::FsAttribute::Xattrs,
-    fnas_asset::FsAttribute::Forks,
-    fnas_asset::FsAttribute::General,
-    fnas_asset::FsAttribute::Mac,
+pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
+    iasf_entity::FsAttribute::Local,
+    iasf_entity::FsAttribute::SingleHost,
+    iasf_entity::FsAttribute::Posix,
+    iasf_entity::FsAttribute::NtAcls,
+    iasf_entity::FsAttribute::Xattrs,
+    iasf_entity::FsAttribute::Forks,
+    iasf_entity::FsAttribute::General,
+    iasf_entity::FsAttribute::Mac,
 ];
 
 #[derive(Debug, Error)]
@@ -86,8 +86,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-mac-hfs-plus",
     category: "fs",
     vendor: "mac-hfs-plus",
-    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Filesystem)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

@@ -12,7 +12,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fnas_asset::RunnerKind;
+pub use iasf_entity::RunnerKind;
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
 pub struct Config {
@@ -56,8 +56,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-virt-opennebula",
     category: "vm",
     vendor: "opennebula",
-    object_kinds: &[fnas_asset::AssetKind::Compute(fnas_asset::ComputeKind::VirtualMachine)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable, fnas_asset::KnownCapability::Migratable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Migrate],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Compute(iasf_entity::ComputeKind::VirtualMachine)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable, iasf_entity::KnownCapability::Migratable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Migrate],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

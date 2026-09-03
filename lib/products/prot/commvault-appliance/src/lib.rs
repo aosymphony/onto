@@ -48,8 +48,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-prot-commvault-appliance",
     category: "prot",
     vendor: "commvault-appliance",
-    object_kinds: &[fnas_asset::AssetKind::Application(fnas_asset::ApplicationKind::BackupSystem)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Application(iasf_entity::ApplicationKind::BackupSystem)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

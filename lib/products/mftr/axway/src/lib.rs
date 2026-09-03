@@ -5,7 +5,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fnas_asset::HttpServiceAuth as Auth;
+pub use iasf_entity::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -73,9 +73,9 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "mftr",
     vendor: "axway",
     object_kinds: &[],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Transferable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Transfer],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Transferable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Transfer],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}
 
 #[cfg(test)]

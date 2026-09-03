@@ -9,7 +9,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use fnas_asset::HttpServiceAuth as Auth;
+pub use iasf_entity::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -97,8 +97,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "obsv",
     vendor: "grafana",
     object_kinds: &[],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable],
-    actions: &[fnas_asset::KnownAction::Discover],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable],
+    actions: &[iasf_entity::KnownAction::Discover],
     links: &[],
 }}
 

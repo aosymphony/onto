@@ -31,8 +31,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fabric-nvlink",
     category: "fabric",
     vendor: "nvlink",
-    object_kinds: &[fnas_asset::AssetKind::Network(fnas_asset::NetworkKind::Switch)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable],
-    actions: &[fnas_asset::KnownAction::Discover],
-    links: &[fnas_asset::RelationshipKind::ConnectedTo],
+    object_kinds: &[iasf_entity::AssetKind::Network(iasf_entity::NetworkKind::Switch)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable],
+    actions: &[iasf_entity::KnownAction::Discover],
+    links: &[iasf_entity::RelationshipKind::ConnectedTo],
 }}

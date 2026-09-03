@@ -12,7 +12,7 @@ name = "ontos_db_pg"
 path = "src/lib.rs"
 
 [dependencies]
-fnas-asset.workspace = true
+iasf-lib-entity.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
 onto-core.workspace = true

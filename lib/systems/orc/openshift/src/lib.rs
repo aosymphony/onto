@@ -128,7 +128,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "orc",
     vendor: "openshift",
     object_kinds: &[],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Schedulable, fnas_asset::KnownCapability::Orchestratable, fnas_asset::KnownCapability::WorkloadManageable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Schedule, fnas_asset::KnownAction::Orchestrate, fnas_asset::KnownAction::ManageWorkload],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Schedulable, iasf_entity::KnownCapability::Orchestratable, iasf_entity::KnownCapability::WorkloadManageable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Schedule, iasf_entity::KnownAction::Orchestrate, iasf_entity::KnownAction::ManageWorkload],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

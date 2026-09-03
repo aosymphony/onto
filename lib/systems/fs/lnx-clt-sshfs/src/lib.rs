@@ -32,13 +32,13 @@ pub struct Config {
     pub identity_file: Option<PathBuf>,
 }
 
-pub const ATTRIBUTES: &[fnas_asset::FsAttribute] = &[
-    fnas_asset::FsAttribute::Client,
-    fnas_asset::FsAttribute::Posix,
-    fnas_asset::FsAttribute::PosixAcls,
-    fnas_asset::FsAttribute::General,
-    fnas_asset::FsAttribute::Lnx,
-    fnas_asset::FsAttribute::Mac,
+pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
+    iasf_entity::FsAttribute::Client,
+    iasf_entity::FsAttribute::Posix,
+    iasf_entity::FsAttribute::PosixAcls,
+    iasf_entity::FsAttribute::General,
+    iasf_entity::FsAttribute::Lnx,
+    iasf_entity::FsAttribute::Mac,
 ];
 
 #[derive(Debug, Error)]
@@ -67,8 +67,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-lnx-clt-sshfs",
     category: "fs",
     vendor: "lnx-clt-sshfs",
-    object_kinds: &[fnas_asset::AssetKind::Storage(fnas_asset::StorageKind::Filesystem)],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable, fnas_asset::KnownCapability::Protectable],
-    actions: &[fnas_asset::KnownAction::Discover, fnas_asset::KnownAction::Protect, fnas_asset::KnownAction::Pack, fnas_asset::KnownAction::Unpack],
-    links: &[fnas_asset::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

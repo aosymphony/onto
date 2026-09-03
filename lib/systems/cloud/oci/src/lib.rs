@@ -32,7 +32,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "cloud",
     vendor: "oci",
     object_kinds: &[],
-    capabilities: &[fnas_asset::KnownCapability::Discoverable],
-    actions: &[fnas_asset::KnownAction::Discover],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable],
+    actions: &[iasf_entity::KnownAction::Discover],
     links: &[],
 }}
