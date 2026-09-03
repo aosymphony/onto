@@ -68,7 +68,7 @@ dependents out-neighbours.
 **The Rust graph** — repos (families) importing each other's crates by
 git tag:
 
-- **rust-dependencies:** `ao-fnas` — the `iasf-lib-entity` crate, for the
+- **rust-dependencies:** `ao-iasf` — the `iasf-lib-entity` crate, for the
   shared `HttpServiceAuth` / `RunnerKind` primitives the per-product
   types reuse — and `ao-wfen` (`wfen-lib-planner`, consumed by the
   generator crate). Nothing else cross-repo.
