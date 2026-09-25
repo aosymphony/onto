@@ -121,18 +121,25 @@ pub fn generate(req: &GenRequest) -> Result<LogicalWorkflow, GenError> {
                         reason: "endpoint is not packable (no Pack action)".into(),
                     });
                 }
-                let mut cmd = format!("aoex pacm pack --source {vendor} --target {}", req.target);
+                // THE MODE IS REQUIRED AND IT NAMES THE CARD (user-ruled
+                // 2026-09-25): `--mode full|delta` selects `pack-<mode>.yaml`,
+                // so it cannot be left implicit. This generator also emitted
+                // `--delta`, which pacm has never accepted as a flag — the
+                // mode has always been a value of `--mode`. A generated
+                // command has to be one that runs.
+                let incremental = req.incremental && o.actions.contains(&KnownAction::SnapDiff);
+                let mut cmd = format!(
+                    "aoex pacm pack --mode {} --source {vendor} --target {}",
+                    if incremental { "delta" } else { "full" },
+                    req.target
+                );
                 if o.actions.contains(&KnownAction::Snapshot) {
                     cmd.push_str(" --snapshot");
                 }
-                if req.incremental {
-                    if o.actions.contains(&KnownAction::SnapDiff) {
-                        cmd.push_str(" --delta");
-                    } else {
-                        notes.push(format!(
-                            "{id}: incremental requested but no snap-diff — full walk (no --delta)"
-                        ));
-                    }
+                if req.incremental && !incremental {
+                    notes.push(format!(
+                        "{id}: incremental requested but no snap-diff — a full pack instead"
+                    ));
                 }
                 if req.operation.retained() {
                     cmd.push_str(" --retention");
@@ -256,7 +263,9 @@ mod tests {
         let wf = generate(&req(Operation::Backup, &["ontos-stor-netapp-ontap"], true)).unwrap();
         let cmd = &wf.steps[0].command;
         assert!(cmd.contains("--snapshot"), "ontap snapshots: {cmd}");
-        assert!(cmd.contains("--delta"), "ontap snapdiff: {cmd}");
+        // the mode is a VALUE of `--mode`, never a `--delta` flag of its own —
+        // the old assertion passed on a command pacm would have rejected
+        assert!(cmd.contains("--mode delta"), "ontap snapdiff: {cmd}");
         assert!(wf.notes.is_empty());
     }
 
@@ -316,7 +325,7 @@ mod tests {
         let wf = generate(&req(Operation::Backup, &["ontos-stor-netapp-ontap"], true)).unwrap();
         let yaml = to_wfen_yaml(&wf);
         assert!(yaml.contains("wfkind: dag"));
-        assert!(yaml.contains("command: aoex pacm pack --source netapp-ontap"));
+        assert!(yaml.contains("command: aoex pacm pack --mode delta --source netapp-ontap"));
     }
 
     #[test]
