@@ -157,7 +157,7 @@ dependencies = [
 [[package]]
 name = "iasf-lib-entity"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-iasf.git?tag=v1.0.62#51092fdbad66c8b8a380196d2e731731fc7a9c17"
+source = "git+https://github.com/bs2910/ao-iasf.git?tag=v1.0.63#69b86bffc5d7de6f196f8f17a13acb6e71ea3d6c"
 dependencies = [
  "blake3",
  "chrono",
@@ -4043,7 +4043,7 @@ dependencies = [
 [[package]]
 name = "wfen-lib-planner"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.62#91c7dd30edff414c68474a93b0f7b3a4f3623a0d"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.63#e38180560631b7072b5a9fb1cdaff67c2a54c1df"
 dependencies = [
  "serde",
  "thiserror",
