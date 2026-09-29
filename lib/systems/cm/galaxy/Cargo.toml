@@ -1,0 +1,18 @@
+[package]
+name = "ontos-cm-galaxy"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Ansible Galaxy (galaxy_ng) and Red Hat Automation Hub — the content registry of Ansible collections, roles and execution environments. REST at <base>/api/galaxy/v3 and the legacy <base>/api/v1 roles."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cm_galaxy"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+iasf-lib-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

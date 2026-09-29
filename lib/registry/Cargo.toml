@@ -45,6 +45,10 @@ ontos-cloud-ibm-cloud = { path = "../systems/cloud/ibm-cloud" }
 ontos-cloud-linode = { path = "../systems/cloud/linode" }
 ontos-cloud-oci = { path = "../systems/cloud/oci" }
 ontos-cm-ansible = { path = "../systems/cm/ansible" }
+ontos-cm-orcharhino = { path = "../systems/cm/orcharhino" }
+ontos-cm-satellite = { path = "../systems/cm/satellite" }
+ontos-cm-galaxy = { path = "../systems/cm/galaxy" }
+ontos-cm-foreman = { path = "../systems/cm/foreman" }
 ontos-cm-chef = { path = "../systems/cm/chef" }
 ontos-cm-puppet = { path = "../systems/cm/puppet" }
 ontos-cm-salt = { path = "../systems/cm/salt" }
@@ -303,6 +307,8 @@ ontos-wf-dag-gcp-cloud-composer = { path = "../systems/wf/dag/gcp-cloud-composer
 ontos-wf-dag-kestra = { path = "../systems/wf/dag/kestra" }
 ontos-wf-dag-prefect = { path = "../systems/wf/dag/prefect" }
 ontos-wf-itom-opentext-oo = { path = "../systems/wf/itom/opentext-oo" }
+ontos-wf-itom-opentext-dca = { path = "../systems/wf/itom/opentext-dca" }
+ontos-wf-itom-opentext-sa = { path = "../systems/wf/itom/opentext-sa" }
 ontos-wf-job-activebatch = { path = "../systems/wf/job/activebatch" }
 ontos-wf-job-anow = { path = "../systems/wf/job/anow" }
 ontos-wf-job-automic = { path = "../systems/wf/job/automic" }

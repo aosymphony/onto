@@ -1,0 +1,18 @@
+[package]
+name = "ontos-wf-itom-opentext-sa"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — OpenText Server Automation (SA, the Opsware core; formerly HP / Micro Focus SA; now a module of Automation Center): OS provisioning, patching, audit and compliance, configuration management and script execution across Windows, Linux and UNIX. REST at <base>/rest."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_itom_opentext_sa"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+iasf-lib-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

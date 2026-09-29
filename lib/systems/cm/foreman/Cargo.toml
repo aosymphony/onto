@@ -1,0 +1,18 @@
+[package]
+name = "ontos-cm-foreman"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Foreman with the Katello plugin — the lifecycle-management core that Red Hat Satellite and ATIX orcharhino are built on. REST at <base>/api/v2 (Foreman), <base>/katello/api/v2 (Katello) and <base>/foreman_tasks/api (tasks, recurring logics)."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cm_foreman"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+iasf-lib-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true

@@ -1,0 +1,19 @@
+[package]
+name = "ontos-cm-satellite"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Red Hat Satellite — Foreman + Katello as Red Hat ships and supports it (Satellite 6.x). Same REST surface as ontos-cm-foreman, whose types this re-exports."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cm_satellite"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+iasf-lib-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+ontos-cm-foreman = { path = "../foreman" }

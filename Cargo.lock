@@ -284,8 +284,12 @@ dependencies = [
  "ontos-cloud-oci",
  "ontos-cm-ansible",
  "ontos-cm-chef",
+ "ontos-cm-foreman",
+ "ontos-cm-galaxy",
+ "ontos-cm-orcharhino",
  "ontos-cm-puppet",
  "ontos-cm-salt",
+ "ontos-cm-satellite",
  "ontos-ctr-docker",
  "ontos-ctr-podman",
  "ontos-db-ase",
@@ -540,7 +544,9 @@ dependencies = [
  "ontos-wf-dag-gcp-cloud-composer",
  "ontos-wf-dag-kestra",
  "ontos-wf-dag-prefect",
+ "ontos-wf-itom-opentext-dca",
  "ontos-wf-itom-opentext-oo",
+ "ontos-wf-itom-opentext-sa",
  "ontos-wf-job-activebatch",
  "ontos-wf-job-anow",
  "ontos-wf-job-automic",
@@ -884,6 +890,37 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-cm-foreman"
+version = "1.0.0"
+dependencies = [
+ "iasf-lib-entity",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-cm-galaxy"
+version = "1.0.0"
+dependencies = [
+ "iasf-lib-entity",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-cm-orcharhino"
+version = "1.0.0"
+dependencies = [
+ "iasf-lib-entity",
+ "onto-core",
+ "ontos-cm-foreman",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-cm-puppet"
 version = "1.0.0"
 dependencies = [
@@ -899,6 +936,17 @@ version = "1.0.0"
 dependencies = [
  "iasf-lib-entity",
  "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-cm-satellite"
+version = "1.0.0"
+dependencies = [
+ "iasf-lib-entity",
+ "onto-core",
+ "ontos-cm-foreman",
  "serde",
  "thiserror",
 ]
@@ -3633,7 +3681,27 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-wf-itom-opentext-dca"
+version = "1.0.0"
+dependencies = [
+ "iasf-lib-entity",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-wf-itom-opentext-oo"
+version = "1.0.0"
+dependencies = [
+ "iasf-lib-entity",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-wf-itom-opentext-sa"
 version = "1.0.0"
 dependencies = [
  "iasf-lib-entity",

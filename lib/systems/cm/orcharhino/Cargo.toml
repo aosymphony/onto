@@ -1,0 +1,19 @@
+[package]
+name = "ontos-cm-orcharhino"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — ATIX orcharhino — the Foreman/Katello distribution by ATIX (multi-OS: SLES, Debian/Ubuntu, RHEL clones). Same REST surface as ontos-cm-foreman, whose types this re-exports."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_cm_orcharhino"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+iasf-lib-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
+ontos-cm-foreman = { path = "../foreman" }

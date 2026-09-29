@@ -1,0 +1,18 @@
+[package]
+name = "ontos-wf-itom-opentext-dca"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — OpenText Data Center Automation (DCA; the SaaS variant is OpenText Core Automation Center Premium, 'DCA Premium'): compliance and vulnerability risk management on top of Server Automation — CVE-annotated patch dashboards and remediation against SLOs. REST at <base>/dca/api."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_itom_opentext_dca"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+iasf-lib-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
