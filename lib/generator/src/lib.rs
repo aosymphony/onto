@@ -129,7 +129,7 @@ pub fn generate(req: &GenRequest) -> Result<LogicalWorkflow, GenError> {
                 // command has to be one that runs.
                 let incremental = req.incremental && o.actions.contains(&KnownAction::SnapDiff);
                 let mut cmd = format!(
-                    "aoex pacm pack --mode {} --src {vendor} --tgt {}",
+                    "aoex pacm pack --mode {} --source {vendor} --target {}",
                     if incremental { "delta" } else { "full" },
                     req.target
                 );
@@ -163,7 +163,7 @@ pub fn generate(req: &GenRequest) -> Result<LogicalWorkflow, GenError> {
                 steps.push(Step {
                     id: format!("unpack-{vendor}"),
                     command: format!(
-                        "aoex pacm unpack --src {} --tgt {vendor}",
+                        "aoex pacm unpack --source {} --target {vendor}",
                         req.target
                     ),
                     depends_on: vec![],
@@ -325,7 +325,7 @@ mod tests {
         let wf = generate(&req(Operation::Backup, &["ontos-stor-netapp-ontap"], true)).unwrap();
         let yaml = to_wfen_yaml(&wf);
         assert!(yaml.contains("wfkind: dag"));
-        assert!(yaml.contains("command: aoex pacm pack --mode delta --src netapp-ontap"));
+        assert!(yaml.contains("command: aoex pacm pack --mode delta --source netapp-ontap"));
     }
 
     #[test]
