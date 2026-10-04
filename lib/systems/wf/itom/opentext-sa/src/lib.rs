@@ -8,7 +8,7 @@
 //!
 //! The objects a migration needs: managed SERVERS and device groups, the
 //! policies (software, patch, audit), SCRIPTS (server scripts / OGSH), and
-//! JOBS — their definitions, schedules and runs — which become wfty/wfen
+//! JOBS — their definitions, schedules and runs — which become wfen
 //! workflows. REST under `rest/` on the SA core (the paths below follow
 //! the SA REST API's resource names and must be confirmed against the
 //! target release; the SOAP web-services API is not modelled). Auth:
