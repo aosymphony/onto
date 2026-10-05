@@ -12,7 +12,7 @@ emitters that consume them live in `ao-disc` / `ao-extr` / `ao-emit` /
 distinct concern from vendor-independent canonical types) so the
 fndn floor stays lean.
 
-> **Library** · surfaces: **library**
+> **substrate** · surfaces: **library**
 
 ## Surfaces
 
