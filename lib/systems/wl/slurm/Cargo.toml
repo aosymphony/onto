@@ -14,5 +14,5 @@ path = "src/lib.rs"
 [dependencies]
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true
-iasf-lib-entity.workspace = true
+fndn-asset-entity.workspace = true
 onto-core.workspace = true

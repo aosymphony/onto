@@ -13,7 +13,7 @@ path = "src/lib.rs"
 
 [dependencies]
 onto-core.workspace = true
-iasf-lib-entity.workspace = true
+fndn-asset-entity.workspace = true
 serde = { workspace = true, features = ["derive"] }
 serde_json.workspace = true
 thiserror.workspace = true

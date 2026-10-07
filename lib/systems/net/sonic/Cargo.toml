@@ -9,6 +9,6 @@ rust-version = { workspace = true }
 
 [dependencies]
 onto-core.workspace = true
-iasf-lib-entity.workspace = true
+fndn-asset-entity.workspace = true
 serde = { workspace = true, features = ["derive"] }
 thiserror.workspace = true

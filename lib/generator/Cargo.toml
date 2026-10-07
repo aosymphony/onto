@@ -14,7 +14,7 @@ path = "src/lib.rs"
 [dependencies]
 onto-core.workspace = true
 onto-registry = { path = "../registry" }
-iasf-lib-entity.workspace = true
+fndn-asset-entity.workspace = true
 wfen-lib-planner = { git = "https://github.com/bs2910/ao-wfen.git", tag = "v1.0.66" }
 thiserror = "2"
 serde = { workspace = true, features = ["derive"] }
