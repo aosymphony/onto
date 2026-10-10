@@ -106,19 +106,19 @@ pub enum Error {
 // ── ontology registration ──
 // MODELING GAP: no AssetKind fits a workload manager (ApplicationKind has no
 // Scheduler/WorkloadManager arm) -> object_kinds left empty; the capability +
-// action description is the meaningful part. Fix: add to iasf_entity.
+// action description is the meaningful part. Fix: add to asif_entity.
 onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-wl-slurm",
     category: "wl",
     vendor: "slurm",
     object_kinds: &[],
     capabilities: &[
-        iasf_entity::KnownCapability::Schedulable,
-        iasf_entity::KnownCapability::WorkloadManageable,
+        asif_entity::KnownCapability::Schedulable,
+        asif_entity::KnownCapability::WorkloadManageable,
     ],
     actions: &[
-        iasf_entity::KnownAction::Schedule,
-        iasf_entity::KnownAction::ManageWorkload,
+        asif_entity::KnownAction::Schedule,
+        asif_entity::KnownAction::ManageWorkload,
     ],
     links: &[],
 }}

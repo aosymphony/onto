@@ -71,14 +71,14 @@ pub enum AccessPath {
 }
 
 
-pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
-    iasf_entity::FsAttribute::Server,
-    iasf_entity::FsAttribute::Posix,
-    iasf_entity::FsAttribute::NtAcls,
-    iasf_entity::FsAttribute::Xattrs,
-    iasf_entity::FsAttribute::InheritedRightsFilters,
-    iasf_entity::FsAttribute::General,
-    iasf_entity::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[asif_entity::FsAttribute] = &[
+    asif_entity::FsAttribute::Server,
+    asif_entity::FsAttribute::Posix,
+    asif_entity::FsAttribute::NtAcls,
+    asif_entity::FsAttribute::Xattrs,
+    asif_entity::FsAttribute::InheritedRightsFilters,
+    asif_entity::FsAttribute::General,
+    asif_entity::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]
@@ -109,8 +109,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-lnx-srv-nss",
     category: "fs",
     vendor: "lnx-srv-nss",
-    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[asif_entity::AssetKind::Storage(asif_entity::StorageKind::Filesystem)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Protectable],
+    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Protect, asif_entity::KnownAction::Pack, asif_entity::KnownAction::Unpack],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}

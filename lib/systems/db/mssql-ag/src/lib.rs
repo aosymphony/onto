@@ -60,8 +60,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-db-mssql-ag",
     category: "db",
     vendor: "mssql-ag",
-    object_kinds: &[iasf_entity::AssetKind::Data(iasf_entity::DataKind::Database)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[asif_entity::AssetKind::Data(asif_entity::DataKind::Database)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Protectable],
+    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Protect, asif_entity::KnownAction::Pack, asif_entity::KnownAction::Unpack],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}

@@ -25,7 +25,7 @@ extern crate onto_registry as _;
 
 use std::collections::BTreeMap;
 
-use iasf_entity::KnownAction;
+use asif_entity::KnownAction;
 use onto_core::OntosType;
 
 /// What the operator wants done. backup/archive/restore/migration are the

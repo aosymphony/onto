@@ -76,8 +76,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-win-clt-ntfs",
     category: "fs",
     vendor: "win-clt-ntfs",
-    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable],
-    actions: &[iasf_entity::KnownAction::Discover],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[asif_entity::AssetKind::Storage(asif_entity::StorageKind::Filesystem)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable],
+    actions: &[asif_entity::KnownAction::Discover],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}

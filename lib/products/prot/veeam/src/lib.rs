@@ -10,7 +10,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use iasf_entity::HttpServiceAuth as Auth;
+pub use asif_entity::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -36,8 +36,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-prot-veeam",
     category: "prot",
     vendor: "veeam",
-    object_kinds: &[iasf_entity::AssetKind::Application(iasf_entity::ApplicationKind::BackupSystem)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[asif_entity::AssetKind::Application(asif_entity::ApplicationKind::BackupSystem)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Protectable],
+    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Protect],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}

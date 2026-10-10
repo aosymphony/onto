@@ -43,11 +43,11 @@ pub struct Config {
     pub dav_ext_loaded: bool,
 }
 
-pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
-    iasf_entity::FsAttribute::Server,
-    iasf_entity::FsAttribute::NonPosix,
-    iasf_entity::FsAttribute::General,
-    iasf_entity::FsAttribute::Lnx,
+pub const ATTRIBUTES: &[asif_entity::FsAttribute] = &[
+    asif_entity::FsAttribute::Server,
+    asif_entity::FsAttribute::NonPosix,
+    asif_entity::FsAttribute::General,
+    asif_entity::FsAttribute::Lnx,
 ];
 
 #[derive(Debug, Error)]
@@ -70,8 +70,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-lnx-srv-webdav-nginx-dav",
     category: "fs",
     vendor: "lnx-srv-webdav-nginx-dav",
-    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[asif_entity::AssetKind::Storage(asif_entity::StorageKind::Filesystem)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Protectable],
+    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Protect, asif_entity::KnownAction::Pack, asif_entity::KnownAction::Unpack],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}

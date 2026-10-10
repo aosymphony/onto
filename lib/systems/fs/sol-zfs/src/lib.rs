@@ -33,7 +33,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use iasf_entity::RunnerKind;
+pub use asif_entity::RunnerKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -50,20 +50,20 @@ pub struct Config {
 }
 
 
-pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
-    iasf_entity::FsAttribute::Local,
-    iasf_entity::FsAttribute::SingleHost,
-    iasf_entity::FsAttribute::Posix,
-    iasf_entity::FsAttribute::PosixAcls,
-    iasf_entity::FsAttribute::NtAcls,
-    iasf_entity::FsAttribute::Xattrs,
-    iasf_entity::FsAttribute::Snapshot,
-    iasf_entity::FsAttribute::Replication,
-    iasf_entity::FsAttribute::Compression,
-    iasf_entity::FsAttribute::Deduplication,
-    iasf_entity::FsAttribute::Encryption,
-    iasf_entity::FsAttribute::Quotas,
-    iasf_entity::FsAttribute::General,
+pub const ATTRIBUTES: &[asif_entity::FsAttribute] = &[
+    asif_entity::FsAttribute::Local,
+    asif_entity::FsAttribute::SingleHost,
+    asif_entity::FsAttribute::Posix,
+    asif_entity::FsAttribute::PosixAcls,
+    asif_entity::FsAttribute::NtAcls,
+    asif_entity::FsAttribute::Xattrs,
+    asif_entity::FsAttribute::Snapshot,
+    asif_entity::FsAttribute::Replication,
+    asif_entity::FsAttribute::Compression,
+    asif_entity::FsAttribute::Deduplication,
+    asif_entity::FsAttribute::Encryption,
+    asif_entity::FsAttribute::Quotas,
+    asif_entity::FsAttribute::General,
 ];
 
 #[derive(Debug, Error)]
@@ -102,8 +102,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-sol-zfs",
     category: "fs",
     vendor: "sol-zfs",
-    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[asif_entity::AssetKind::Storage(asif_entity::StorageKind::Filesystem)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Protectable],
+    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Protect, asif_entity::KnownAction::Pack, asif_entity::KnownAction::Unpack],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}

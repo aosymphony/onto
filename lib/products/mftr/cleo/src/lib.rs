@@ -3,7 +3,7 @@
 #![forbid(unsafe_code)]
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
-pub use iasf_entity::HttpServiceAuth as Auth;
+pub use asif_entity::HttpServiceAuth as Auth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -66,9 +66,9 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "mftr",
     vendor: "cleo",
     object_kinds: &[],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Transferable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Transfer],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Transferable],
+    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Transfer],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}
 
 #[cfg(test)]

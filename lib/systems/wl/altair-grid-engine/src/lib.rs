@@ -76,7 +76,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "wl",
     vendor: "altair-grid-engine",
     object_kinds: &[],
-    capabilities: &[iasf_entity::KnownCapability::Schedulable, iasf_entity::KnownCapability::WorkloadManageable],
-    actions: &[iasf_entity::KnownAction::Schedule, iasf_entity::KnownAction::ManageWorkload],
+    capabilities: &[asif_entity::KnownCapability::Schedulable, asif_entity::KnownCapability::WorkloadManageable],
+    actions: &[asif_entity::KnownAction::Schedule, asif_entity::KnownAction::ManageWorkload],
     links: &[],
 }}

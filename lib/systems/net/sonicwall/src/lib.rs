@@ -32,8 +32,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     vendor: "sonicwall",
     // a firewall, not a switch — the Phase-4 category default was Switch for the
     // whole net class, which is wrong for the edge sub-tier.
-    object_kinds: &[iasf_entity::AssetKind::Network(iasf_entity::NetworkKind::Firewall)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable],
-    actions: &[iasf_entity::KnownAction::Discover],
-    links: &[iasf_entity::RelationshipKind::ConnectedTo],
+    object_kinds: &[asif_entity::AssetKind::Network(asif_entity::NetworkKind::Firewall)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable],
+    actions: &[asif_entity::KnownAction::Discover],
+    links: &[asif_entity::RelationshipKind::ConnectedTo],
 }}

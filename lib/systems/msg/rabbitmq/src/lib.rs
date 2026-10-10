@@ -43,7 +43,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use iasf_entity::HttpServiceAuth as ManagementAuth;
+pub use asif_entity::HttpServiceAuth as ManagementAuth;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -99,10 +99,10 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-msg-rabbitmq",
     category: "msg",
     vendor: "rabbitmq",
-    object_kinds: &[iasf_entity::AssetKind::Data(iasf_entity::DataKind::Queue)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Extractable, iasf_entity::KnownCapability::Migratable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Extract, iasf_entity::KnownAction::Migrate],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[asif_entity::AssetKind::Data(asif_entity::DataKind::Queue)],
+    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Extractable, asif_entity::KnownCapability::Migratable],
+    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Extract, asif_entity::KnownAction::Migrate],
+    links: &[asif_entity::RelationshipKind::HostedOn],
 }}
 
 #[cfg(test)]

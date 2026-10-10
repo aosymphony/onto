@@ -32,7 +32,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "cloud",
     vendor: "azure",
     object_kinds: &[],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable],
-    actions: &[iasf_entity::KnownAction::Discover],
+    capabilities: &[asif_entity::KnownCapability::Discoverable],
+    actions: &[asif_entity::KnownAction::Discover],
     links: &[],
 }}
