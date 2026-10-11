@@ -74,7 +74,7 @@ git tag:
   generator crate). Nothing else cross-repo.
 - **rust-dependents:** downstream repos (families) that
   discover/extract/emit against external systems — `ao-disc`,
-  `ao-emit`, `ao-extr`, plus the library repo `ao-wfdp` — each
+  `ao-emit`, `ao-extr` — each
   consuming the handful of `ontos-*` crates for the products it
   integrates with.
 
