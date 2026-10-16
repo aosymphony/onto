@@ -9,14 +9,12 @@
 
 // Force-link every ontos crate (their registrations self-submit via inventory).
 extern crate ontos_bpms_activiti as _;
-extern crate ontos_bpms_appian as _;
 extern crate ontos_bpms_bizagi as _;
 extern crate ontos_bpms_bonita as _;
 extern crate ontos_bpms_camunda as _;
 extern crate ontos_bpms_flowable as _;
 extern crate ontos_bpms_ibm_baw as _;
 extern crate ontos_bpms_jbpm as _;
-extern crate ontos_bpms_nintex as _;
 extern crate ontos_bpms_oracle_bpm as _;
 extern crate ontos_bpms_pega as _;
 extern crate ontos_bpms_sap_bpa as _;

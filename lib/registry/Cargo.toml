@@ -15,14 +15,12 @@ path = "src/lib.rs"
 onto-core.workspace = true
 fndn-asset-entity.workspace = true
 ontos-bpms-activiti = { path = "../systems/bpms/activiti" }
-ontos-bpms-appian = { path = "../systems/bpms/appian" }
 ontos-bpms-bizagi = { path = "../systems/bpms/bizagi" }
 ontos-bpms-bonita = { path = "../systems/bpms/bonita" }
 ontos-bpms-camunda = { path = "../systems/bpms/camunda" }
 ontos-bpms-flowable = { path = "../systems/bpms/flowable" }
 ontos-bpms-ibm-baw = { path = "../systems/bpms/ibm-baw" }
 ontos-bpms-jbpm = { path = "../systems/bpms/jbpm" }
-ontos-bpms-nintex = { path = "../systems/bpms/nintex" }
 ontos-bpms-oracle-bpm = { path = "../systems/bpms/oracle-bpm" }
 ontos-bpms-pega = { path = "../systems/bpms/pega" }
 ontos-bpms-sap-bpa = { path = "../systems/bpms/sap-bpa" }
