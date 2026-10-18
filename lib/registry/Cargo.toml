@@ -311,6 +311,7 @@ ontos-wf-job-activebatch = { path = "../systems/wf/job/activebatch" }
 ontos-wf-job-anow = { path = "../systems/wf/job/anow" }
 ontos-wf-job-automic = { path = "../systems/wf/job/automic" }
 ontos-wf-job-autosys = { path = "../systems/wf/job/autosys" }
+ontos-wf-job-batchman = { path = "../systems/wf/job/batchman" }
 ontos-wf-job-ca-wla = { path = "../systems/wf/job/ca-wla" }
 ontos-wf-job-controlm = { path = "../systems/wf/job/controlm" }
 ontos-wf-job-flux = { path = "../systems/wf/job/flux" }

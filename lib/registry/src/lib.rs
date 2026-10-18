@@ -305,6 +305,7 @@ extern crate ontos_wf_job_activebatch as _;
 extern crate ontos_wf_job_anow as _;
 extern crate ontos_wf_job_automic as _;
 extern crate ontos_wf_job_autosys as _;
+extern crate ontos_wf_job_batchman as _;
 extern crate ontos_wf_job_ca_wla as _;
 extern crate ontos_wf_job_controlm as _;
 extern crate ontos_wf_job_flux as _;

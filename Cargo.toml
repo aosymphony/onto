@@ -327,6 +327,7 @@ members = [
     "lib/systems/wf/job/anow",
     "lib/systems/wf/job/automic",
     "lib/systems/wf/job/autosys",
+    "lib/systems/wf/job/batchman",
     "lib/systems/wf/job/ca-wla",
     "lib/systems/wf/job/controlm",
     "lib/systems/wf/job/flux",
