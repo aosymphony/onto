@@ -2,7 +2,7 @@
 name = "ontos-wf-dag-argo-workflows"
 version      = "1.0.0"
 edition      = { workspace = true }
-description  = "AO Platform — Argo Workflows (Kubernetes-native workflow engine): product-fndn crate."
+description  = "AO Platform — Argo Workflows (CNCF Kubernetes-native workflow engine: Workflow, WorkflowTemplate, ClusterWorkflowTemplate, CronWorkflow): product-fndn crate. Argo Server REST at <base>/api/v1 (workflow-templates, cluster-workflow-templates, cron-workflows, workflows), Bearer auth, listOptions paging."
 authors      = { workspace = true }
 license      = { workspace = true }
 rust-version = { workspace = true }
