@@ -304,6 +304,7 @@ ontos-wf-dag-dolphinscheduler = { path = "../systems/wf/dag/dolphinscheduler" }
 ontos-wf-dag-gcp-cloud-composer = { path = "../systems/wf/dag/gcp-cloud-composer" }
 ontos-wf-dag-kestra = { path = "../systems/wf/dag/kestra" }
 ontos-wf-dag-prefect = { path = "../systems/wf/dag/prefect" }
+ontos-wf-dag-temporal = { path = "../systems/wf/dag/temporal" }
 ontos-wf-itom-opentext-oo = { path = "../systems/wf/itom/opentext-oo" }
 ontos-wf-itom-opentext-dca = { path = "../systems/wf/itom/opentext-dca" }
 ontos-wf-itom-opentext-sa = { path = "../systems/wf/itom/opentext-sa" }

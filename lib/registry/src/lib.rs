@@ -298,6 +298,7 @@ extern crate ontos_wf_dag_dolphinscheduler as _;
 extern crate ontos_wf_dag_gcp_cloud_composer as _;
 extern crate ontos_wf_dag_kestra as _;
 extern crate ontos_wf_dag_prefect as _;
+extern crate ontos_wf_dag_temporal as _;
 extern crate ontos_wf_itom_opentext_oo as _;
 extern crate ontos_wf_itom_opentext_dca as _;
 extern crate ontos_wf_itom_opentext_sa as _;

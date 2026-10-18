@@ -320,6 +320,7 @@ members = [
     "lib/systems/wf/dag/gcp-cloud-composer",
     "lib/systems/wf/dag/kestra",
     "lib/systems/wf/dag/prefect",
+    "lib/systems/wf/dag/temporal",
     "lib/systems/wf/itom/opentext-oo",
     "lib/systems/wf/itom/opentext-dca",
     "lib/systems/wf/itom/opentext-sa",

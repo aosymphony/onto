@@ -1,0 +1,18 @@
+[package]
+name = "ontos-wf-dag-temporal"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — Temporal (temporal.io durable execution: workflows and activities as SDK code, schedules as server objects): product-fndn crate. Temporal HTTP API (server >= 1.22, grpc-gateway JSON) at <base>/api/v1 (namespaces, schedules, workflow executions; task queues and workflow types as seen in executions), optional Bearer API key, nextPageToken paging."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_temporal"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fndn-asset-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
