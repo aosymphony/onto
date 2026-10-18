@@ -109,7 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fndn-asset-entity"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-fndn.git?tag=v1.0.69#554289943192cada8f00ea2d031dd0f818e00712"
+source = "git+https://github.com/bs2910/ao-fndn.git?tag=v1.0.70#554289943192cada8f00ea2d031dd0f818e00712"
 dependencies = [
  "blake3",
  "chrono",
@@ -253,14 +253,12 @@ dependencies = [
  "fndn-asset-entity",
  "onto-core",
  "ontos-bpms-activiti",
- "ontos-bpms-appian",
  "ontos-bpms-bizagi",
  "ontos-bpms-bonita",
  "ontos-bpms-camunda",
  "ontos-bpms-flowable",
  "ontos-bpms-ibm-baw",
  "ontos-bpms-jbpm",
- "ontos-bpms-nintex",
  "ontos-bpms-oracle-bpm",
  "ontos-bpms-pega",
  "ontos-bpms-sap-bpa",
@@ -580,16 +578,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "ontos-bpms-appian"
-version = "1.0.0"
-dependencies = [
- "fndn-asset-entity",
- "onto-core",
- "serde",
- "thiserror",
-]
-
-[[package]]
 name = "ontos-bpms-bizagi"
 version = "1.0.0"
 dependencies = [
@@ -641,16 +629,6 @@ dependencies = [
 
 [[package]]
 name = "ontos-bpms-jbpm"
-version = "1.0.0"
-dependencies = [
- "fndn-asset-entity",
- "onto-core",
- "serde",
- "thiserror",
-]
-
-[[package]]
-name = "ontos-bpms-nintex"
 version = "1.0.0"
 dependencies = [
  "fndn-asset-entity",
@@ -4111,7 +4089,7 @@ dependencies = [
 [[package]]
 name = "wfen-lib-planner"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.69#4f4fb100230ca5814a94b25db048298cb13f9f28"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.70#4e2f2729b1c5677d5fb007c25cc942e2e9c11cf7"
 dependencies = [
  "serde",
  "thiserror",
