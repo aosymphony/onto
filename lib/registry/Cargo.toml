@@ -283,6 +283,7 @@ ontos-stor-sys-vdura = { path = "../systems/stor-sys/vdura" }
 ontos-stor-sys-weka = { path = "../systems/stor-sys/weka" }
 ontos-ctr-docker = { path = "../systems/ctr/docker" }
 ontos-ctr-podman = { path = "../systems/ctr/podman" }
+ontos-ipaas-azure-logic-apps = { path = "../systems/ipaas/azure-logic-apps" }
 ontos-virt-harvester = { path = "../systems/virt/harvester" }
 ontos-virt-hyperv = { path = "../systems/virt/hyperv" }
 ontos-virt-kubevirt = { path = "../systems/virt/kubevirt" }
@@ -292,12 +293,15 @@ ontos-virt-nutanix = { path = "../systems/virt/nutanix" }
 ontos-virt-opennebula = { path = "../systems/virt/opennebula" }
 ontos-virt-proxmox = { path = "../systems/virt/proxmox" }
 ontos-virt-vsphere = { path = "../systems/virt/vsphere" }
+ontos-wf-cicd-azure-devops = { path = "../systems/wf/cicd/azure-devops" }
 ontos-wf-cicd-github-actions = { path = "../systems/wf/cicd/github-actions" }
 ontos-wf-cicd-gitlab = { path = "../systems/wf/cicd/gitlab" }
 ontos-wf-cicd-jenkins = { path = "../systems/wf/cicd/jenkins" }
 ontos-wf-dag-airflow = { path = "../systems/wf/dag/airflow" }
+ontos-wf-dag-argo-workflows = { path = "../systems/wf/dag/argo-workflows" }
 ontos-wf-dag-astro = { path = "../systems/wf/dag/astro" }
 ontos-wf-dag-aws-mwaa = { path = "../systems/wf/dag/aws-mwaa" }
+ontos-wf-dag-aws-step-functions = { path = "../systems/wf/dag/aws-step-functions" }
 ontos-wf-dag-azure-data-factory = { path = "../systems/wf/dag/azure-data-factory" }
 ontos-wf-dag-dagster = { path = "../systems/wf/dag/dagster" }
 ontos-wf-dag-dolphinscheduler = { path = "../systems/wf/dag/dolphinscheduler" }
