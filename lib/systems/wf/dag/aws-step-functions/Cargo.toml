@@ -1,0 +1,18 @@
+[package]
+name = "ontos-wf-dag-aws-step-functions"
+version      = "1.0.0"
+edition      = { workspace = true }
+description  = "AO Platform — AWS Step Functions (Amazon States Language state machines): product-fndn crate."
+authors      = { workspace = true }
+license      = { workspace = true }
+rust-version = { workspace = true }
+
+[lib]
+name = "ontos_wf_dag_aws_step_functions"
+path = "src/lib.rs"
+
+[dependencies]
+onto-core.workspace = true
+fndn-asset-entity.workspace = true
+serde = { workspace = true, features = ["derive"] }
+thiserror.workspace = true
