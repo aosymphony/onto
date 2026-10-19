@@ -109,7 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fndn-asset-entity"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-fndn.git?tag=v1.0.70#554289943192cada8f00ea2d031dd0f818e00712"
+source = "git+https://github.com/bs2910/ao-fndn.git?tag=v1.0.71#554289943192cada8f00ea2d031dd0f818e00712"
 dependencies = [
  "blake3",
  "chrono",
@@ -405,6 +405,7 @@ dependencies = [
  "ontos-idp-okta",
  "ontos-idp-onelogin",
  "ontos-idp-ping-identity",
+ "ontos-ipaas-azure-logic-apps",
  "ontos-ipaas-make",
  "ontos-ipaas-n8n",
  "ontos-ipaas-opentext-ac",
@@ -530,18 +531,22 @@ dependencies = [
  "ontos-virt-openshift-virt",
  "ontos-virt-proxmox",
  "ontos-virt-vsphere",
+ "ontos-wf-cicd-azure-devops",
  "ontos-wf-cicd-github-actions",
  "ontos-wf-cicd-gitlab",
  "ontos-wf-cicd-jenkins",
  "ontos-wf-dag-airflow",
+ "ontos-wf-dag-argo-workflows",
  "ontos-wf-dag-astro",
  "ontos-wf-dag-aws-mwaa",
+ "ontos-wf-dag-aws-step-functions",
  "ontos-wf-dag-azure-data-factory",
  "ontos-wf-dag-dagster",
  "ontos-wf-dag-dolphinscheduler",
  "ontos-wf-dag-gcp-cloud-composer",
  "ontos-wf-dag-kestra",
  "ontos-wf-dag-prefect",
+ "ontos-wf-dag-temporal",
  "ontos-wf-itom-opentext-dca",
  "ontos-wf-itom-opentext-oo",
  "ontos-wf-itom-opentext-sa",
@@ -549,6 +554,7 @@ dependencies = [
  "ontos-wf-job-anow",
  "ontos-wf-job-automic",
  "ontos-wf-job-autosys",
+ "ontos-wf-job-batchman",
  "ontos-wf-job-ca-wla",
  "ontos-wf-job-controlm",
  "ontos-wf-job-flux",
@@ -2199,6 +2205,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-ipaas-azure-logic-apps"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset-entity",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-ipaas-make"
 version = "1.0.0"
 dependencies = [
@@ -3539,6 +3556,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-wf-cicd-azure-devops"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset-entity",
+ "onto-core",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-wf-cicd-github-actions"
 version = "1.0.0"
 dependencies = [
@@ -3579,6 +3607,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "ontos-wf-dag-argo-workflows"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset-entity",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
 name = "ontos-wf-dag-astro"
 version = "1.0.0"
 dependencies = [
@@ -3595,6 +3633,17 @@ dependencies = [
  "fndn-asset-entity",
  "onto-core",
  "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-wf-dag-aws-step-functions"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset-entity",
+ "onto-core",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 
@@ -3650,6 +3699,16 @@ dependencies = [
 
 [[package]]
 name = "ontos-wf-dag-prefect"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset-entity",
+ "onto-core",
+ "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-wf-dag-temporal"
 version = "1.0.0"
 dependencies = [
  "fndn-asset-entity",
@@ -3726,6 +3785,17 @@ dependencies = [
  "fndn-asset-entity",
  "onto-core",
  "serde",
+ "thiserror",
+]
+
+[[package]]
+name = "ontos-wf-job-batchman"
+version = "1.0.0"
+dependencies = [
+ "fndn-asset-entity",
+ "onto-core",
+ "serde",
+ "serde_json",
  "thiserror",
 ]
 
@@ -4089,7 +4159,7 @@ dependencies = [
 [[package]]
 name = "wfen-lib-planner"
 version = "1.0.0"
-source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.70#4e2f2729b1c5677d5fb007c25cc942e2e9c11cf7"
+source = "git+https://github.com/bs2910/ao-wfen.git?tag=v1.0.71#b8c751442e0992f28d232d3ef3eaab08d17d9792"
 dependencies = [
  "serde",
  "thiserror",
