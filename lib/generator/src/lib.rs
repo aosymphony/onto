@@ -124,12 +124,12 @@ pub fn generate(req: &GenRequest) -> Result<LogicalWorkflow, GenError> {
                 // THE MODE IS REQUIRED AND IT NAMES THE CARD (user-ruled
                 // 2026-09-25): `--mode full|delta` selects `pack-<mode>.yaml`,
                 // so it cannot be left implicit. This generator also emitted
-                // `--delta`, which pacm has never accepted as a flag — the
+                // `--delta`, which pkmg has never accepted as a flag — the
                 // mode has always been a value of `--mode`. A generated
                 // command has to be one that runs.
                 let incremental = req.incremental && o.actions.contains(&KnownAction::SnapDiff);
                 let mut cmd = format!(
-                    "aoex pacm pack --mode {} --source {vendor} --target {}",
+                    "aoex pkmg pack --mode {} --source {vendor} --target {}",
                     if incremental { "delta" } else { "full" },
                     req.target
                 );
@@ -163,7 +163,7 @@ pub fn generate(req: &GenRequest) -> Result<LogicalWorkflow, GenError> {
                 steps.push(Step {
                     id: format!("unpack-{vendor}"),
                     command: format!(
-                        "aoex pacm unpack --source {} --target {vendor}",
+                        "aoex pkmg unpack --source {} --target {vendor}",
                         req.target
                     ),
                     depends_on: vec![],
@@ -264,7 +264,7 @@ mod tests {
         let cmd = &wf.steps[0].command;
         assert!(cmd.contains("--snapshot"), "ontap snapshots: {cmd}");
         // the mode is a VALUE of `--mode`, never a `--delta` flag of its own —
-        // the old assertion passed on a command pacm would have rejected
+        // the old assertion passed on a command pkmg would have rejected
         assert!(cmd.contains("--mode delta"), "ontap snapdiff: {cmd}");
         assert!(wf.notes.is_empty());
     }
@@ -325,7 +325,7 @@ mod tests {
         let wf = generate(&req(Operation::Backup, &["ontos-stor-netapp-ontap"], true)).unwrap();
         let yaml = to_wfen_yaml(&wf);
         assert!(yaml.contains("wfkind: dag"));
-        assert!(yaml.contains("command: aoex pacm pack --mode delta --source netapp-ontap"));
+        assert!(yaml.contains("command: aoex pkmg pack --mode delta --source netapp-ontap"));
     }
 
     #[test]
