@@ -47,13 +47,13 @@ pub enum Error {
 }
 
 /// Storage-product characteristics — see
-/// [`asif_entity::StorAttribute`] for the vocabulary. InfiniBox serves
+/// [`iasf_entity::StorAttribute`] for the vocabulary. InfiniBox serves
 /// both block and file from one array.
-pub const ATTRIBUTES: &[asif_entity::StorAttribute] = &[
-    asif_entity::StorAttribute::Block,
-    asif_entity::StorAttribute::File,
-    asif_entity::StorAttribute::Appliance,
-    asif_entity::StorAttribute::Enterprise,
+pub const ATTRIBUTES: &[iasf_entity::StorAttribute] = &[
+    iasf_entity::StorAttribute::Block,
+    iasf_entity::StorAttribute::File,
+    iasf_entity::StorAttribute::Appliance,
+    iasf_entity::StorAttribute::Enterprise,
 ];
 
 #[cfg(test)]
@@ -73,8 +73,8 @@ mod tests {
 
     #[test]
     fn attributes_cover_both_access_models() {
-        assert!(ATTRIBUTES.contains(&asif_entity::StorAttribute::Block));
-        assert!(ATTRIBUTES.contains(&asif_entity::StorAttribute::File));
+        assert!(ATTRIBUTES.contains(&iasf_entity::StorAttribute::Block));
+        assert!(ATTRIBUTES.contains(&iasf_entity::StorAttribute::File));
     }
 }
 
@@ -83,8 +83,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-stor-lenovo-infinibox",
     category: "stor",
     vendor: "lenovo-infinibox",
-    object_kinds: &[asif_entity::AssetKind::Storage(asif_entity::StorageKind::Volume)],
-    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Protectable],
-    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Protect, asif_entity::KnownAction::Snapshot, asif_entity::KnownAction::Pack, asif_entity::KnownAction::Unpack],
-    links: &[asif_entity::RelationshipKind::HostedOn, asif_entity::RelationshipKind::ConnectedTo],
+    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Volume)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Snapshot, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
+    links: &[iasf_entity::RelationshipKind::HostedOn, iasf_entity::RelationshipKind::ConnectedTo],
 }}

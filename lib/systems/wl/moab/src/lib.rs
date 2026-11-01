@@ -73,7 +73,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "wl",
     vendor: "moab",
     object_kinds: &[],
-    capabilities: &[asif_entity::KnownCapability::Schedulable, asif_entity::KnownCapability::WorkloadManageable],
-    actions: &[asif_entity::KnownAction::Schedule, asif_entity::KnownAction::ManageWorkload],
+    capabilities: &[iasf_entity::KnownCapability::Schedulable, iasf_entity::KnownCapability::WorkloadManageable],
+    actions: &[iasf_entity::KnownAction::Schedule, iasf_entity::KnownAction::ManageWorkload],
     links: &[],
 }}

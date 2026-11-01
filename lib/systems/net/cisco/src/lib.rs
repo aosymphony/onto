@@ -31,8 +31,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-net-cisco",
     category: "net",
     vendor: "cisco",
-    object_kinds: &[asif_entity::AssetKind::Network(asif_entity::NetworkKind::Switch)],
-    capabilities: &[asif_entity::KnownCapability::Discoverable],
-    actions: &[asif_entity::KnownAction::Discover],
-    links: &[asif_entity::RelationshipKind::ConnectedTo],
+    object_kinds: &[iasf_entity::AssetKind::Network(iasf_entity::NetworkKind::Switch)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable],
+    actions: &[iasf_entity::KnownAction::Discover],
+    links: &[iasf_entity::RelationshipKind::ConnectedTo],
 }}

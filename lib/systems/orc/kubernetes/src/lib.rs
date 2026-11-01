@@ -14,7 +14,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use asif_entity::RunnerKind;
+pub use iasf_entity::RunnerKind;
 
 /// Default list of resource kinds enumerated when the caller
 /// doesn't supply one. Backup-relevant only — excludes Secrets
@@ -69,7 +69,7 @@ onto_core::register_ontos! { onto_core::OntosType {
     category: "orc",
     vendor: "kubernetes",
     object_kinds: &[],
-    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Schedulable, asif_entity::KnownCapability::Orchestratable, asif_entity::KnownCapability::WorkloadManageable],
-    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Schedule, asif_entity::KnownAction::Orchestrate, asif_entity::KnownAction::ManageWorkload],
-    links: &[asif_entity::RelationshipKind::HostedOn],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Schedulable, iasf_entity::KnownCapability::Orchestratable, iasf_entity::KnownCapability::WorkloadManageable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Schedule, iasf_entity::KnownAction::Orchestrate, iasf_entity::KnownAction::ManageWorkload],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}

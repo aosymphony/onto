@@ -48,8 +48,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-prot-rubrik-appliance",
     category: "prot",
     vendor: "rubrik-appliance",
-    object_kinds: &[asif_entity::AssetKind::Application(asif_entity::ApplicationKind::BackupSystem)],
-    capabilities: &[asif_entity::KnownCapability::Discoverable, asif_entity::KnownCapability::Protectable],
-    actions: &[asif_entity::KnownAction::Discover, asif_entity::KnownAction::Protect],
-    links: &[asif_entity::RelationshipKind::HostedOn],
+    object_kinds: &[iasf_entity::AssetKind::Application(iasf_entity::ApplicationKind::BackupSystem)],
+    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
+    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect],
+    links: &[iasf_entity::RelationshipKind::HostedOn],
 }}
