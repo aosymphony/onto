@@ -109,6 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fndn-asset-entity"
 version = "1.0.0"
+source = "git+https://github.com/aosymphony/fndn.git?tag=v1.0.74#42b0c46d852211a6b448eefc586bd879c3022f6e"
 dependencies = [
  "blake3",
  "chrono",
@@ -574,7 +575,3 @@ name = "zmij"
 version = "1.0.21"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa"
-
-[[patch.unused]]
-name = "wfen-lib-planner"
-version = "1.0.0"
