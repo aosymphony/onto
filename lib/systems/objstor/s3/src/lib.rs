@@ -45,8 +45,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-objstor-s3",
     category: "objstor",
     vendor: "s3",
-    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Bucket)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[ifas_entity::AssetKind::Storage(ifas_entity::StorageKind::Bucket)],
+    capabilities: &[ifas_entity::KnownCapability::Discoverable, ifas_entity::KnownCapability::Protectable],
+    actions: &[ifas_entity::KnownAction::Discover, ifas_entity::KnownAction::Protect, ifas_entity::KnownAction::Pack, ifas_entity::KnownAction::Unpack],
+    links: &[ifas_entity::RelationshipKind::HostedOn],
 }}

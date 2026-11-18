@@ -36,7 +36,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use iasf_entity::RunnerKind;
+pub use ifas_entity::RunnerKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -55,22 +55,22 @@ pub struct Config {
 }
 
 
-pub const ATTRIBUTES: &[iasf_entity::FsAttribute] = &[
-    iasf_entity::FsAttribute::Local,
-    iasf_entity::FsAttribute::SingleHost,
-    iasf_entity::FsAttribute::Posix,
-    iasf_entity::FsAttribute::PosixAcls,
-    iasf_entity::FsAttribute::NtAcls,
-    iasf_entity::FsAttribute::Xattrs,
-    iasf_entity::FsAttribute::Snapshot,
-    iasf_entity::FsAttribute::Replication,
-    iasf_entity::FsAttribute::Compression,
-    iasf_entity::FsAttribute::Deduplication,
-    iasf_entity::FsAttribute::Encryption,
-    iasf_entity::FsAttribute::Quotas,
-    iasf_entity::FsAttribute::General,
-    iasf_entity::FsAttribute::Lnx,
-    iasf_entity::FsAttribute::Mac,
+pub const ATTRIBUTES: &[ifas_entity::FsAttribute] = &[
+    ifas_entity::FsAttribute::Local,
+    ifas_entity::FsAttribute::SingleHost,
+    ifas_entity::FsAttribute::Posix,
+    ifas_entity::FsAttribute::PosixAcls,
+    ifas_entity::FsAttribute::NtAcls,
+    ifas_entity::FsAttribute::Xattrs,
+    ifas_entity::FsAttribute::Snapshot,
+    ifas_entity::FsAttribute::Replication,
+    ifas_entity::FsAttribute::Compression,
+    ifas_entity::FsAttribute::Deduplication,
+    ifas_entity::FsAttribute::Encryption,
+    ifas_entity::FsAttribute::Quotas,
+    ifas_entity::FsAttribute::General,
+    ifas_entity::FsAttribute::Lnx,
+    ifas_entity::FsAttribute::Mac,
 ];
 
 #[derive(Debug, Error)]
@@ -109,8 +109,8 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-lnx-zfs",
     category: "fs",
     vendor: "lnx-zfs",
-    object_kinds: &[iasf_entity::AssetKind::Storage(iasf_entity::StorageKind::Filesystem)],
-    capabilities: &[iasf_entity::KnownCapability::Discoverable, iasf_entity::KnownCapability::Protectable],
-    actions: &[iasf_entity::KnownAction::Discover, iasf_entity::KnownAction::Protect, iasf_entity::KnownAction::Pack, iasf_entity::KnownAction::Unpack],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    object_kinds: &[ifas_entity::AssetKind::Storage(ifas_entity::StorageKind::Filesystem)],
+    capabilities: &[ifas_entity::KnownCapability::Discoverable, ifas_entity::KnownCapability::Protectable],
+    actions: &[ifas_entity::KnownAction::Discover, ifas_entity::KnownAction::Protect, ifas_entity::KnownAction::Pack, ifas_entity::KnownAction::Unpack],
+    links: &[ifas_entity::RelationshipKind::HostedOn],
 }}

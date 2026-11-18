@@ -5,7 +5,7 @@ the schema each taxonomy coordinate instantiates when discovery finds
 a real system — declared config + status attributes with type and
 per-attribute targetability/actuation. One yaml per system,
 `templates/<class>/<system>.yaml`, kind = the onto coordinate.
-Consumed via `iasf_estate::AssetTemplate` (instantiate / check_given).
+Consumed via `ifas_estate::AssetTemplate` (instantiate / check_given).
 Instances live in the register (current), the obsv lake (history) and
 git-versioned config/estates (given targets) — templates live HERE,
 beside the taxonomy they model.

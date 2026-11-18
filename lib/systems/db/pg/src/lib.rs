@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
-pub use iasf_entity::RunnerKind;
+pub use ifas_entity::RunnerKind;
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Config {
@@ -71,20 +71,20 @@ onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-db-pg",
     category: "db",
     vendor: "pg",
-    object_kinds: &[iasf_entity::AssetKind::Data(iasf_entity::DataKind::Database)],
+    object_kinds: &[ifas_entity::AssetKind::Data(ifas_entity::DataKind::Database)],
     capabilities: &[
-        iasf_entity::KnownCapability::Discoverable,
-        iasf_entity::KnownCapability::Extractable,
-        iasf_entity::KnownCapability::Emittable,
-        iasf_entity::KnownCapability::Protectable,
-        iasf_entity::KnownCapability::Migratable,
+        ifas_entity::KnownCapability::Discoverable,
+        ifas_entity::KnownCapability::Extractable,
+        ifas_entity::KnownCapability::Emittable,
+        ifas_entity::KnownCapability::Protectable,
+        ifas_entity::KnownCapability::Migratable,
     ],
     actions: &[
-        iasf_entity::KnownAction::Discover,
-        iasf_entity::KnownAction::Extract,
-        iasf_entity::KnownAction::Emit,
-        iasf_entity::KnownAction::Protect,
-        iasf_entity::KnownAction::Migrate,
+        ifas_entity::KnownAction::Discover,
+        ifas_entity::KnownAction::Extract,
+        ifas_entity::KnownAction::Emit,
+        ifas_entity::KnownAction::Protect,
+        ifas_entity::KnownAction::Migrate,
     ],
-    links: &[iasf_entity::RelationshipKind::HostedOn],
+    links: &[ifas_entity::RelationshipKind::HostedOn],
 }}
