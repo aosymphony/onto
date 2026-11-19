@@ -33,3 +33,8 @@ serde_json = "1"
 thiserror = "2"
 inventory = "0.3"
 onto-core = { path = "lib/core" }
+
+# cargo machete finds a dependency by its package name; these are imported
+# by their [lib] name
+[workspace.metadata.cargo-machete.renamed]
+fndn-asset-entity = "ifas_entity"
