@@ -109,7 +109,7 @@ checksum = "5baebc0774151f905a1a2cc41989300b1e6fbb29aff0ceffa1064fdd3088d582"
 [[package]]
 name = "fndn-asset-entity"
 version = "1.0.0"
-source = "git+https://github.com/aosymphony/fndn.git?tag=v1.1.54#feef42ea5785ae8bed40d3a58d4b9c6d1d9f9c4b"
+source = "git+https://github.com/aosymphony/fndn.git?tag=v1.1.55#8649e0605b5dbb5ce5d701233ffc6d2ce45c6055"
 dependencies = [
  "blake3",
  "chrono",
