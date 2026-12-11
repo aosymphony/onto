@@ -26,7 +26,7 @@ authors      = ["AOmation GmbH <info@aomation.de>"]
 readme       = "README.md"
 
 [workspace.dependencies]
-fndn-asset-entity = { git = "https://github.com/aosymphony/fndn.git", tag = "v1.1.52" }
+fndn-asset-entity = { git = "https://github.com/aosymphony/fndn.git", tag = "v1.1.54" }
 quick-xml = "0.37"
 serde = "1"
 serde_json = "1"
