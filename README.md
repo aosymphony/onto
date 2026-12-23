@@ -1,4 +1,4 @@
-# ao-onto — per-external-product Config/Auth/Error vocabulary
+# onto — per-external-product Config/Auth/Error vocabulary
 
 **Supplies the typed `Config` / `Auth` / `Error` vocabulary for every
 external product the AO platform integrates with.** One small
