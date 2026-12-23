@@ -49,6 +49,7 @@ use ifas_entity::{AssetKind, KnownAction, KnownCapability, RelationshipKind};
 // Re-export so the `register_ontos!` macro resolves `$crate::inventory`
 // from any downstream crate without it depending on `inventory` directly.
 pub use inventory;
+pub use serde_json;
 
 pub mod crosswalk;
 pub mod meta;
@@ -90,6 +91,73 @@ macro_rules! register_ontos {
     ($t:expr) => {
         $crate::inventory::submit! { $t }
     };
+}
+
+/// THE CONFIGURATION CHECK of an ontos: its `Config` type registered with
+/// the parser that reads it, so a given configuration is checked against
+/// the vocabulary without the caller linking the type.
+pub struct ConfigCheck {
+    /// The ontos id, e.g. `"ontos-db-pg"`.
+    pub id: &'static str,
+    /// The Rust type name of the configuration (for a message).
+    pub type_name: &'static str,
+    /// Parse a JSON document as the configuration.
+    pub check: fn(&serde_json::Value) -> Result<(), String>,
+}
+
+inventory::collect!(ConfigCheck);
+
+/// Register an ontos's `Config` for [`check_config`]:
+/// `onto_core::register_config!("ontos-db-pg", Config);`
+#[macro_export]
+macro_rules! register_config {
+    ($id:expr, $ty:ty) => {
+        $crate::inventory::submit! { $crate::ConfigCheck {
+            id: $id,
+            type_name: ::core::stringify!($ty),
+            check: |v| $crate::serde_json::from_value::<$ty>(v.clone()).map(|_| ()).map_err(|e| e.to_string()),
+        } }
+    };
+}
+
+/// Why a configuration was not accepted.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum ConfigError {
+    /// No ontos of that id registered a configuration.
+    UnknownOntos { id: String },
+    /// The document is not a configuration of that ontos (the parser's words:
+    /// a missing field, a wrong type, an unknown variant).
+    Invalid { id: String, why: String },
+}
+
+impl std::fmt::Display for ConfigError {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            ConfigError::UnknownOntos { id } => write!(f, "{id}: no ontos of that id has a configuration"),
+            ConfigError::Invalid { id, why } => write!(f, "{id}: not a configuration of this ontos — {why}"),
+        }
+    }
+}
+
+impl std::error::Error for ConfigError {}
+
+/// Every registered configuration check.
+pub fn config_checks() -> impl Iterator<Item = &'static ConfigCheck> {
+    inventory::iter::<ConfigCheck>()
+}
+
+/// CHECK A CONFIGURATION: is `config` (JSON) a configuration of the ontos
+/// `id`? The ontos's own parser decides — what passes here is what the
+/// consumers of the vocabulary read.
+pub fn check_config(id: &str, config: &serde_json::Value) -> Result<(), ConfigError> {
+    let c = config_checks().find(|c| c.id == id).ok_or_else(|| ConfigError::UnknownOntos { id: id.to_string() })?;
+    (c.check)(config).map_err(|why| ConfigError::Invalid { id: id.to_string(), why })
+}
+
+/// [`check_config`] of a JSON text.
+pub fn check_config_text(id: &str, json: &str) -> Result<(), ConfigError> {
+    let v: serde_json::Value = serde_json::from_str(json).map_err(|e| ConfigError::Invalid { id: id.to_string(), why: format!("not JSON: {e}") })?;
+    check_config(id, &v)
 }
 
 /// Every registered ontos, collected at link time.
@@ -201,8 +269,34 @@ register_ontos! { OntosType {
 }}
 
 #[cfg(test)]
+#[derive(serde::Deserialize)]
+#[allow(dead_code)]
+struct FixtureConfig {
+    endpoint: String,
+    #[serde(default)]
+    port: u16,
+}
+
+#[cfg(test)]
+register_config!("ontos-test-fixture", FixtureConfig);
+
+#[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_configuration_is_checked_by_the_ontos_parser() {
+        assert!(check_config_text("ontos-test-fixture", r#"{"endpoint":"https://h","port":8443}"#).is_ok());
+        assert!(check_config_text("ontos-test-fixture", r#"{"endpoint":"https://h"}"#).is_ok(), "a defaulted field may be left out");
+        let e = check_config_text("ontos-test-fixture", r#"{"port":1}"#).unwrap_err();
+        assert!(matches!(&e, ConfigError::Invalid { why, .. } if why.contains("endpoint")), "{e}");
+        let e = check_config_text("ontos-test-fixture", r#"{"endpoint":"h","port":"x"}"#).unwrap_err();
+        assert!(e.to_string().starts_with("ontos-test-fixture: not a configuration of this ontos"), "{e}");
+        assert!(matches!(check_config_text("ontos-test-fixture", "{not json"), Err(ConfigError::Invalid { why, .. }) if why.starts_with("not JSON")));
+        assert_eq!(check_config_text("ontos-none", "{}"), Err(ConfigError::UnknownOntos { id: "ontos-none".into() }));
+        let c = config_checks().find(|c| c.id == "ontos-test-fixture").unwrap();
+        assert_eq!(c.type_name, "FixtureConfig");
+    }
 
     #[test]
     fn fixture_is_collected_at_link_time() {
