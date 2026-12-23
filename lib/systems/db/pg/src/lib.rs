@@ -94,6 +94,14 @@ onto_core::register_ontos! { onto_core::OntosType {
     links: &[ifas_entity::RelationshipKind::HostedOn],
 }}
 
+// Versions (PostgreSQL 13 to 18 (the community-supported majors)), stability, identity.
+onto_core::register_ontos_meta! { onto_core::OntosMeta {
+    id: "ontos-db-pg",
+    stability: onto_core::Stability::Stable,
+    versions: &[onto_core::VersionRange { from: "13", to: Some("18") }],
+    identity: &["host", "port", "system_identifier"],
+}}
+
 // Debug without secrets: passwords, tokens and DSN passwords print redacted.
 ifas_entity::redacted_debug!(Config { dsn: dsn, schemas: plain, executor: plain });
 onto_core::dsn_config!(Config);

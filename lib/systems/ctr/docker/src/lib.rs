@@ -65,3 +65,11 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[ifas_entity::KnownAction::Discover, ifas_entity::KnownAction::Protect, ifas_entity::KnownAction::Migrate],
     links: &[ifas_entity::RelationshipKind::HostedOn],
 }}
+
+// Versions (Docker Engine 24.0 and later (API 1.43+)), stability, identity.
+onto_core::register_ontos_meta! { onto_core::OntosMeta {
+    id: "ontos-ctr-docker",
+    stability: onto_core::Stability::Experimental,
+    versions: &[onto_core::VersionRange { from: "24.0", to: None }],
+    identity: &["host", "container_id"],
+}}

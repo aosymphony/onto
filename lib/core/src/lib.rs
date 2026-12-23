@@ -50,6 +50,9 @@ use ifas_entity::{AssetKind, KnownAction, KnownCapability, RelationshipKind};
 // from any downstream crate without it depending on `inventory` directly.
 pub use inventory;
 
+pub mod meta;
+pub use meta::{identity_keys, meta, stability, version_supported, OntosMeta, Stability, VersionRange};
+
 /// A registered object type — one *ontos*: the symbolic description of one
 /// external system / asset / configuration-item kind.
 ///
