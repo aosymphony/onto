@@ -58,6 +58,16 @@ The ~304 crates are grouped into product categories under `ontos/`:
 Each crate is a leaf: it depends only on `fndn-asset-entity` (from `ao-fndn`)
 plus `serde` / `thiserror`.
 
+## Secrets
+
+- A `Config` or `Auth` never prints a secret: `Debug` shows `<redacted>` for a password, token, key, client secret, assertion and for the password inside a connection string or URL (`ifas_entity::redacted_debug!`, `HttpServiceAuth`'s own `Debug`).
+- A secret field may hold a reference instead of the value — the fleet's grammar: `env:NAME`, `file:/abs/path` (mode 0600), `vault:<connection>/<path>#<field>` (a field of a secret in OpenBao), `safe://<backend>/<path>#<field>`, `credential:<name>`. A reference is no secret and stays readable in `Debug`.
+- `HttpServiceAuth::resolve_refs` swaps the references for the values right before the call; `ifas_entity::FleetResolver` is the fleet's resolution path (`vault:` and `safe://` through safe's resolver, with AO's policy and audit line).
+- `HttpServiceAuth::inline_secrets` names the fields that still hold a value inline.
+- A connection string names its password by reference: `postgres://ao@db1/ao?password_ref=vault:bao/ao/pg%23password` (`#` written `%23`).
+- `onto_core::DsnConfig` (implemented by every `Config` with a `dsn`): `dsn_without_password` is what a client may get on its command line, `resolve_password` the password to hand over out of band (`PGPASSWORD`, `MYSQL_PWD`, a 0600 option file), `dsn_shown` the form for a log, `secret_findings` what a configuration check reports (an inline password, another inline secret parameter, a reference that does not parse).
+- A password written inline (`user:pass@`, `password=`) still works and is reported by `secret_findings`.
+
 ## Dependencies / Dependents
 
 This repo (a library repo — no family CLI) sits in the fleet's two

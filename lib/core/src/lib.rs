@@ -106,6 +106,81 @@ pub fn get(id: &str) -> Option<&'static OntosType> {
     all().find(|o| o.id == id)
 }
 
+
+/// A product configuration that reaches its product through a connection
+/// string (`dsn`). The DSN is handed to the client WITHOUT a password
+/// ([`DsnConfig::dsn_without_password`]); the password comes from the
+/// reference the DSN names with `password_ref=` (`env:`, `file:`,
+/// `vault:<connection>/<path>#<field>` for OpenBao) and is passed to the
+/// client out of band (PGPASSWORD, MYSQL_PWD, a 0600 option file), never
+/// on its command line. A password written inline still works but is
+/// reported by [`DsnConfig::secret_findings`].
+pub trait DsnConfig {
+    /// The connection string as configured.
+    fn dsn(&self) -> &str;
+
+    /// The DSN taken apart; an unparsable `password_ref=` is an error.
+    fn dsn_parts(&self) -> Result<ifas_entity::DsnParts, ifas_entity::SecretError> {
+        ifas_entity::split_dsn(self.dsn())
+    }
+
+    /// The DSN without any password or `password_ref=` — what the client
+    /// gets on its command line and what a log may show.
+    fn dsn_without_password(&self) -> String {
+        ifas_entity::secret::dsn_without_password(self.dsn())
+    }
+
+    /// The DSN for a log, a report or an error: no password, no
+    /// `password_ref=`, every other secret parameter redacted.
+    fn dsn_shown(&self) -> String {
+        ifas_entity::secret::redact_dsn(&self.dsn_without_password())
+    }
+
+    /// The password: the reference resolved when the DSN names one, else
+    /// the inline password, else none.
+    fn resolve_password(
+        &self,
+        resolver: &dyn ifas_entity::SecretResolver,
+    ) -> Result<Option<ifas_entity::SecretString>, ifas_entity::SecretError> {
+        let p = self.dsn_parts()?;
+        match (p.password_ref, p.inline_password) {
+            (Some(r), _) => resolver.resolve(&r).map(Some),
+            (None, inline) => Ok(inline),
+        }
+    }
+
+    /// What a configuration check reports: an inline password, an
+    /// unparsable reference.
+    fn secret_findings(&self) -> Vec<String> {
+        match self.dsn_parts() {
+            Ok(p) => {
+                let mut v = Vec::new();
+                if p.inline_password.is_some() {
+                    v.push("dsn carries the password inline — name it with password_ref=vault:<connection>/<path>%23<field> (OpenBao) or env:/file:".to_string());
+                }
+                if ifas_entity::secret::dsn_has_password(&p.dsn) {
+                    v.push(format!("dsn carries another secret parameter inline: {}", ifas_entity::secret::redact_dsn(&p.dsn)));
+                }
+                v
+            }
+            Err(e) => vec![format!("password_ref: {e}")],
+        }
+    }
+}
+
+/// Implement [`DsnConfig`] for a config whose connection string is the
+/// field `dsn`.
+#[macro_export]
+macro_rules! dsn_config {
+    ($ty:ty) => {
+        impl $crate::DsnConfig for $ty {
+            fn dsn(&self) -> &str {
+                &self.dsn
+            }
+        }
+    };
+}
+
 // A self-registered ontos used to prove the registry wiring end-to-end
 // (collected in this crate's own link graph during tests).
 #[cfg(test)]
@@ -188,5 +263,37 @@ mod tests {
         ids.sort_unstable();
         ids.dedup();
         assert_eq!(ids.len(), total, "duplicate ontos id in the registry");
+    }
+
+    struct Pg {
+        dsn: String,
+    }
+    dsn_config!(Pg);
+
+    #[test]
+    fn dsn_config_keeps_the_password_off_the_command_line() {
+        struct Fixed;
+        impl ifas_entity::SecretResolver for Fixed {
+            fn resolve(&self, _: &ifas_entity::SecretRef) -> Result<ifas_entity::SecretString, ifas_entity::SecretError> {
+                Ok("from-bao".into())
+            }
+        }
+        let by_ref = Pg { dsn: "postgres://ao@db1/ao?password_ref=vault:bao/ao/pg%23password".into() };
+        assert_eq!(by_ref.dsn_without_password(), "postgres://ao@db1/ao");
+        assert_eq!(by_ref.resolve_password(&Fixed).unwrap().unwrap().expose(), "from-bao");
+        assert!(by_ref.secret_findings().is_empty());
+        let inline = Pg { dsn: "postgres://ao:hunter2@db1/ao".into() };
+        assert_eq!(inline.dsn_without_password(), "postgres://ao@db1/ao");
+        assert_eq!(inline.resolve_password(&Fixed).unwrap().unwrap().expose(), "hunter2");
+        assert_eq!(inline.secret_findings().len(), 1);
+        let none = Pg { dsn: "postgres://ao@db1/ao".into() };
+        assert!(none.resolve_password(&Fixed).unwrap().is_none());
+        assert!(none.secret_findings().is_empty());
+        // a password holding `@` or `/` is taken whole; a bad reference is a finding, never a leak
+        let odd = Pg { dsn: "postgres://ao:hun/t@er2@db1/ao?sslpassword=k3y&password_ref=nonsense".into() };
+        assert_eq!(odd.dsn_without_password(), "postgres://ao@db1/ao?sslpassword=k3y");
+        assert!(!odd.dsn_shown().contains("k3y") && !odd.dsn_shown().contains("er2"));
+        assert!(odd.resolve_password(&Fixed).is_err());
+        assert_eq!(odd.secret_findings().len(), 1);
     }
 }

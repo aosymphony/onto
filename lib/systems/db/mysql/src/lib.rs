@@ -2,7 +2,7 @@
 //!
 //! Vendor: Oracle Corporation. Product-fndn crate for
 //! **MySQL** — discovered via the `mysql` / `mysqldump` CLI
-//! tools. Auth lives in the DSN per MySQL convention; CLI
+//! tools. Auth is named in the DSN by reference (`password_ref=`); CLI
 //! credentials can also come from `~/.my.cnf`.
 
 #![forbid(unsafe_code)]
@@ -12,9 +12,14 @@ use thiserror::Error;
 
 pub use ifas_entity::RunnerKind;
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Clone, Serialize, Deserialize)]
 pub struct Config {
-    /// MySQL DSN — `mysql://user[:pass]@host:port/dbname`.
+    /// MySQL DSN — `mysql://user@host:port/dbname`, without a password:
+    /// the password is named by `password_ref=` (`vault:<connection>/<path>%23<field>`
+    /// in OpenBao, `env:NAME`, `file:/path`) and reaches the client as
+    /// `MYSQL_PWD` or an option file, never on its command line
+    /// ([`onto_core::DsnConfig`]). An inline `user:pass@` is reported by
+    /// `DsnConfig::secret_findings`.
     pub dsn: String,
     /// Schemas to discover. Empty = all non-system (excludes
     /// `mysql`, `information_schema`, `performance_schema`,
@@ -71,3 +76,28 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[ifas_entity::KnownAction::Discover, ifas_entity::KnownAction::Extract, ifas_entity::KnownAction::Emit, ifas_entity::KnownAction::Protect, ifas_entity::KnownAction::Migrate],
     links: &[ifas_entity::RelationshipKind::HostedOn],
 }}
+
+// Debug without secrets: passwords, tokens and DSN passwords print redacted.
+ifas_entity::redacted_debug!(Config { dsn: dsn, schemas: plain, executor: plain });
+onto_core::dsn_config!(Config);
+
+#[cfg(test)]
+mod secret_tests {
+    use super::*;
+    use onto_core::DsnConfig;
+
+    #[test]
+    fn debug_and_dsn_keep_the_password_out() {
+        let c = Config {
+            dsn: "mysql://ao:hunter2@db1/ao".into(),
+            schemas: vec![],
+            executor: RunnerKind::default(),
+        };
+        assert!(!format!("{c:?}").contains("hunter2"));
+        assert!(!c.dsn_without_password().contains("hunter2"));
+        assert_eq!(c.secret_findings().len(), 1);
+        let r = Config { dsn: "mysql://ao@db1/ao?password_ref=env:AO_DB_PW".into(), ..c };
+        assert!(r.secret_findings().is_empty());
+        assert_eq!(r.dsn_without_password(), "mysql://ao@db1/ao");
+    }
+}
