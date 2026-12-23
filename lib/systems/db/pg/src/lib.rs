@@ -98,6 +98,11 @@ onto_core::register_ontos! { onto_core::OntosType {
 ifas_entity::redacted_debug!(Config { dsn: dsn, schemas: plain, executor: plain });
 onto_core::dsn_config!(Config);
 
+/// What a caller of this configuration needs to hand the client its
+/// password beside the command line: the DSN contract and the fleet's resolver.
+pub use ifas_entity::{FleetResolver, SecretResolver, SecretString};
+pub use onto_core::DsnConfig;
+
 #[cfg(test)]
 mod secret_tests {
     use super::*;
