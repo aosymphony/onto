@@ -2,8 +2,9 @@
 
 **Supplies the typed `Config` / `Auth` / `Error` vocabulary for every
 external product the AO platform integrates with.** One small
-`product-fndn` crate per vendor/product (~304 crates under
-`ontos/<cat>/<id>/`) exposes a serde `Config` describing how to address
+`product-fndn` crate per vendor/product (343 crates under
+`lib/systems/<cat>/<id>/` and `lib/products/<group>/<id>/`, 8 of them in
+this open part) exposes a serde `Config` describing how to address
 that product, an `Auth` type (commonly the canonical
 `asset::HttpServiceAuth` alias), and a product-specific `Error`. These
 crates are **vocabulary only** — the discoverers, extractors, and
@@ -26,10 +27,14 @@ fndn floor stays lean.
 
 ```
 ao-onto/
-├── ontos/<cat>/<id>/   one product-fndn crate per external product,
-│                         e.g. ontos/db/oracle, ontos/wf/cicd/gitlab —
-│                         each exposes Config + Auth (asset::HttpServiceAuth)
-│                         + Error for that product
+├── lib/core/             onto-core: the registry (OntosType), versions,
+│                         stability and identity keys (OntosMeta), the DSN
+│                         rules, the OWL export, the crosswalk
+├── lib/systems/<cat>/<id>/  one product-fndn crate per external product,
+│                         e.g. lib/systems/db/pg — each exposes Config +
+│                         Auth (asset::HttpServiceAuth) + Error
+├── templates/            attribute templates per kind
+├── docs/md/              vocabulary.md — the family document
 ├── scripts/              deploy.sh generate — man pages, cli.yaml, API docs
 ├── Makefile              build / test / doc / fmt / clippy
 └── Cargo.toml            workspace
@@ -38,7 +43,7 @@ ao-onto/
 Layout follows [`../ao/LAYOUT-conventions.md`](../ao/LAYOUT-conventions.md)
 (a Library: no `cli/`, `deploy/`, or man pages).
 
-The ~304 crates are grouped into product categories under `ontos/`:
+The 343 crates are grouped into product categories (the closed part `cl/onto` holds 335 of them, the registry and the generator):
 
 | Cat | What | Cat | What |
 |---|---|---|---|
@@ -67,6 +72,13 @@ plus `serde` / `thiserror`.
 - A connection string names its password by reference: `postgres://ao@db1/ao?password_ref=vault:bao/ao/pg%23password` (`#` written `%23`).
 - `onto_core::DsnConfig` (implemented by every `Config` with a `dsn`): `dsn_without_password` is what a client may get on its command line, `resolve_password` the password to hand over out of band (`PGPASSWORD`, `MYSQL_PWD`, a 0600 option file), `dsn_shown` the form for a log, `secret_findings` what a configuration check reports (an inline password, another inline secret parameter, a reference that does not parse).
 - A password written inline (`user:pass@`, `password=`) still works and is reported by `secret_findings`.
+
+## Versions, stability, identity, ontology, crosswalk
+
+- `onto_core::register_ontos_meta!` declares the supported product versions, the stability level (experimental, stable, deprecated) and the identity keys of an ontos; `version_supported`, `stability`, `identity_keys` read them.
+- `onto_core::owl::to_turtle()` writes the vocabulary as OWL 2 in Turtle (capabilities, actions and relations as properties).
+- `onto_core::crosswalk(id)` names the OpenTelemetry value, the CIM class and the CSDM class of an ontos.
+- The family document: [`docs/md/vocabulary.md`](docs/md/vocabulary.md).
 
 ## Dependencies / Dependents
 
