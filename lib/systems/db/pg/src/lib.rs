@@ -3,7 +3,8 @@
 //! Vendor: PostgreSQL Global Development Group (community).
 //! Product-fndn crate for **PostgreSQL** — discovered via
 //! the `psql` / `pg_dump` CLI tools (not REST). Auth lives in
-//! the DSN per Postgres convention; `executor: RunnerKind`
+//! the DSN as a reference (`password_ref=`), never the password
+//! itself; `executor: RunnerKind`
 //! says where to run the CLI.
 
 #![forbid(unsafe_code)]
@@ -13,11 +14,15 @@ use thiserror::Error;
 
 pub use ifas_entity::RunnerKind;
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Clone, Serialize, Deserialize)]
 pub struct Config {
-    /// PG DSN — `postgres://user[:pass]@host:port/dbname[?...]`.
-    /// Auth (password, sslmode, hostaddr, etc.) is encoded in
-    /// the DSN per Postgres convention.
+    /// PG DSN — `postgres://user@host:port/dbname[?...]`, without a
+    /// password: the password is named by the AO parameter
+    /// `password_ref=` (`vault:<connection>/<path>%23<field>` in OpenBao,
+    /// `env:NAME`, `file:/path`) and reaches psql as `PGPASSWORD`, never
+    /// on its command line ([`onto_core::DsnConfig`]). An inline
+    /// `user:pass@` still works and is reported by
+    /// `DsnConfig::secret_findings`.
     pub dsn: String,
     /// Schemas to discover. Empty = all non-system (excludes
     /// `pg_catalog`, `information_schema`, `pg_toast`).
@@ -88,3 +93,33 @@ onto_core::register_ontos! { onto_core::OntosType {
     ],
     links: &[ifas_entity::RelationshipKind::HostedOn],
 }}
+
+// Debug without secrets: passwords, tokens and DSN passwords print redacted.
+ifas_entity::redacted_debug!(Config { dsn: dsn, schemas: plain, executor: plain });
+onto_core::dsn_config!(Config);
+
+/// What a caller of this configuration needs to hand the client its
+/// password beside the command line: the DSN contract and the fleet's resolver.
+pub use ifas_entity::{FleetResolver, SecretResolver, SecretString};
+pub use onto_core::DsnConfig;
+
+#[cfg(test)]
+mod secret_tests {
+    use super::*;
+    use onto_core::DsnConfig;
+
+    #[test]
+    fn debug_and_dsn_keep_the_password_out() {
+        let c = Config {
+            dsn: "postgres://ao:hunter2@db1/ao".into(),
+            schemas: vec![],
+            executor: RunnerKind::default(),
+        };
+        assert!(!format!("{c:?}").contains("hunter2"));
+        assert!(!c.dsn_without_password().contains("hunter2"));
+        assert_eq!(c.secret_findings().len(), 1);
+        let r = Config { dsn: "postgres://ao@db1/ao?password_ref=env:AO_DB_PW".into(), ..c };
+        assert!(r.secret_findings().is_empty());
+        assert_eq!(r.dsn_without_password(), "postgres://ao@db1/ao");
+    }
+}
