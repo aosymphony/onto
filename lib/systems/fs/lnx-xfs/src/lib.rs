@@ -94,3 +94,11 @@ onto_core::register_ontos! { onto_core::OntosType {
     actions: &[ifas_entity::KnownAction::Discover, ifas_entity::KnownAction::Protect, ifas_entity::KnownAction::Pack, ifas_entity::KnownAction::Unpack],
     links: &[ifas_entity::RelationshipKind::HostedOn],
 }}
+
+// Versions (xfsprogs 5.0 and later), stability, identity.
+onto_core::register_ontos_meta! { onto_core::OntosMeta {
+    id: "ontos-fs-lnx-xfs",
+    stability: onto_core::Stability::Experimental,
+    versions: &[onto_core::VersionRange { from: "5.0", to: None }],
+    identity: &["host", "fs_uuid"],
+}}

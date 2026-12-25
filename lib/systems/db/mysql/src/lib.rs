@@ -77,6 +77,14 @@ onto_core::register_ontos! { onto_core::OntosType {
     links: &[ifas_entity::RelationshipKind::HostedOn],
 }}
 
+// Versions (MySQL 8.0 to 8.4 LTS and the 9.x innovation releases), stability, identity.
+onto_core::register_ontos_meta! { onto_core::OntosMeta {
+    id: "ontos-db-mysql",
+    stability: onto_core::Stability::Stable,
+    versions: &[onto_core::VersionRange { from: "8.0", to: Some("8.4") }, onto_core::VersionRange { from: "9.0", to: None }],
+    identity: &["host", "port", "server_uuid"],
+}}
+
 // Debug without secrets: passwords, tokens and DSN passwords print redacted.
 ifas_entity::redacted_debug!(Config { dsn: dsn, schemas: plain, executor: plain });
 onto_core::dsn_config!(Config);
