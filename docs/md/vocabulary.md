@@ -74,9 +74,18 @@ aomation GmbH, Hamburg — December 2026
 - Two templates exist: `db/postgres.yaml`, `vm/vsphere.yaml`.
 - They are consumed through fndn's `ifas_estate::AssetTemplate` (`instantiate`, `check_given`).
 
-# 8. Tests
+# 8. Checking a configuration
+
+- Every ontos registers its `Config` with the parser that reads it (`onto_core::register_config!`).
+- `onto_core::check_config(id, json)` answers whether a given JSON document is a configuration of that ontos; `check_config_text` takes the text.
+- The ontos's own parser decides: a missing field, a wrong type or an unknown variant is refused in the parser's words, with the ontos id in front.
+- A caller checks a configuration without linking the ontos's type: the id is enough.
+- `onto_core::config_checks()` lists the registered checks; 340 of the 343 ontos carry a `Config` (Satellite, orcharhino and S3 object storage have none of their own).
+- A published JSON Schema of the configurations is not there yet: it rests on the JSON Schema of fndn's asset model (the auth and runner types every `Config` uses).
+
+# 9. Tests
 
 - `cargo test --workspace` in `op/onto` and in `cl/onto`.
-- onto-core: the registry wiring, the capability gate of every action, versions and ranges, identity keys of every category, the DSN rules, the Turtle export, the crosswalk.
-- onto-registry: the whole vocabulary is collected, the published ontology is whole and current, the crosswalk covers the vocabulary, ids are unique and well formed.
+- onto-core: the registry wiring, the capability gate of every action, versions and ranges, identity keys of every category, the DSN rules, the Turtle export, the crosswalk, the configuration check.
+- onto-registry: the whole vocabulary is collected, the published ontology is whole and current, the crosswalk covers the vocabulary, ids are unique and well formed, every `Config` is registered for the check.
 - Product crates: default pins, and for the ontos with a secret a test that `Debug` prints none.

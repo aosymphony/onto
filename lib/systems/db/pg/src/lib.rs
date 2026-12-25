@@ -72,6 +72,9 @@ pub enum Error {
 
 
 // ── ontology registration ──
+// The configuration check of this ontos (onto_core::check_config).
+onto_core::register_config!("ontos-db-pg", Config);
+
 onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-db-pg",
     category: "db",

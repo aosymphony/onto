@@ -85,6 +85,9 @@ pub enum Error {
 
 
 // ── ontology registration (Phase 4 category-default; refine per-vendor later) ──
+// The configuration check of this ontos (onto_core::check_config).
+onto_core::register_config!("ontos-fs-lnx-xfs", Config);
+
 onto_core::register_ontos! { onto_core::OntosType {
     id: "ontos-fs-lnx-xfs",
     category: "fs",
