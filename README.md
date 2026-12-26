@@ -6,10 +6,10 @@ external product the AO platform integrates with.** One small
 `lib/systems/<cat>/<id>/` and `lib/products/<group>/<id>/`, 8 of them in
 this open part) exposes a serde `Config` describing how to address
 that product, an `Auth` type (commonly the canonical
-`asset::HttpServiceAuth` alias), and a product-specific `Error`. These
+`HttpServiceAuth` of fndn), and a product-specific `Error`. These
 crates are **vocabulary only** — the discoverers, extractors, and
-emitters that consume them live in `ao-disc` / `ao-extr` / `ao-emit` /
-`ao-mftr` / `ao-prot`. Split out of `ao-base` (it was ~86% of that repo, a
+emitters that consume them live in `disc` / `extr` / `emit` /
+`obsv`. Split out of `base` (it was ~86% of that repo, a
 distinct concern from vendor-independent canonical types) so the
 fndn floor stays lean.
 
@@ -18,7 +18,7 @@ fndn floor stays lean.
 ## Surfaces
 
 - **Library** — depend on the `ontos-<cat>-<id>` crates (e.g.
-  `ontos-db-ora`, `ontos-wf-cicd-gitlab`). Each provides `Config`
+  `ontos-db-pg`, `ontos-db-mysql`). Each provides `Config`
   + `Auth` + `Error` for one external product and nothing else; an
   emitter/extractor pulls in exactly the products it speaks to. No CLI,
   no GUI, no binaries — this repo ships types, not commands.
@@ -26,16 +26,16 @@ fndn floor stays lean.
 ## Layout
 
 ```
-ao-onto/
+onto/
 ├── lib/core/             onto-core: the registry (OntosType), versions,
 │                         stability and identity keys (OntosMeta), the DSN
 │                         rules, the OWL export, the crosswalk
 ├── lib/systems/<cat>/<id>/  one product-fndn crate per external product,
 │                         e.g. lib/systems/db/pg — each exposes Config +
-│                         Auth (asset::HttpServiceAuth) + Error
+│                         Auth (fndn's HttpServiceAuth) + Error
 ├── templates/            attribute templates per kind
 ├── docs/md/              vocabulary.md — the family document
-├── scripts/              deploy.sh generate — man pages, cli.yaml, API docs
+├── scripts/              aoex.sh — build, test, generate
 ├── Makefile              build / test / doc / fmt / clippy
 └── Cargo.toml            workspace
 ```
@@ -60,7 +60,7 @@ The 343 crates are grouped into product categories (the closed part `cl/onto` ho
 | `obsv` | observability | `iac` | infra-as-code |
 | `cm` | config management | `stor-net` | storage networking |
 
-Each crate is a leaf: it depends only on `fndn-asset-entity` (from `ao-fndn`)
+Each crate is a leaf: it depends only on `fndn-asset-entity` (from `fndn`)
 plus `serde` / `thiserror`.
 
 ## Secrets
@@ -90,13 +90,13 @@ dependents out-neighbours.
 **The Rust graph** — repos (families) importing each other's crates by
 git tag:
 
-- **rust-dependencies:** `ao-asfm` — the `fndn-asset-entity` crate, for the
+- **rust-dependencies:** `fndn` — the `fndn-asset-entity` crate, for the
   shared `HttpServiceAuth` / `RunnerKind` primitives the per-product
-  types reuse — and `ao-wfen` (`wfen-lib-planner`, consumed by the
-  generator crate). Nothing else cross-repo.
+  types reuse. The closed part adds `wfen` (`wfen-lib-planner`, consumed
+  by the generator crate). Nothing else cross-repo.
 - **rust-dependents:** downstream repos (families) that
-  discover/extract/emit against external systems — `ao-disc`,
-  `ao-emit`, `ao-extr` — each
+  discover/extract/emit against external systems — `disc`,
+  `emit`, `extr`, `obsv` — each
   consuming the handful of `ontos-*` crates for the products it
   integrates with.
 
