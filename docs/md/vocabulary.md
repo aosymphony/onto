@@ -6,7 +6,7 @@ kind: architecture
 
 *One typed description per external product: how AO addresses it, how it authenticates, what it can do, which versions it is written for, what identifies one instance, and where it stands in the standards*
 
-aomation GmbH, Hamburg — December 2026
+aomation GmbH, Hamburg
 
 # 1. What onto is
 
@@ -15,7 +15,7 @@ aomation GmbH, Hamburg — December 2026
 - 343 ontos are registered: 8 in the open part (`op/onto`: Docker, MySQL, PostgreSQL, btrfs, ext4, XFS, ZFS, S3), 335 in the closed part (`cl/onto`).
 - The closed part also holds `onto-registry` (links every ontos) and `onto-generator` (compiles a goal into a workflow from the declared capabilities).
 - The crates live under `lib/systems/<category>/<product>` and, for the product groups, `lib/products/<group>/<product>` (mftr, obsv, prot).
-- Consumers are the families that speak to external systems: disc, extr, emit, prot, mftr, trfm.
+- Consumers are the families that speak to external systems: disc, extr, emit, obsv.
 
 # 2. The registry
 
