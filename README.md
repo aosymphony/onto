@@ -13,7 +13,7 @@ emitters that consume them live in `disc` / `extr` / `emit` /
 distinct concern from vendor-independent canonical types) so the
 fndn floor stays lean.
 
-> **substrate · embedded** · surfaces: **library**
+> **commons · embedded** · surfaces: **library**
 
 ## Surfaces
 

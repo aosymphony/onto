@@ -1,5 +1,5 @@
 ---
-translated_from: {source: ../README.md, sha256: ec7c4a989a4dacad31e2573507de73ef2fa49deea438122a0b398c3e35b64fb2, lang: de}
+translated_from: {source: ../README.md, sha256: bea3d243269bd9aaf970b7ec33a47aead2ef58cb76ed08fe0e8626888fbbc205, lang: de}
 ---
 
 # onto — Config/Auth/Error-Vokabular je externem Produkt
@@ -17,7 +17,7 @@ Emitter, die sie nutzen, liegen in `disc` / `extr` / `emit` /
 anderes Anliegen als herstellerunabhängige kanonische Typen), damit die
 fndn-Grundebene schlank bleibt.
 
-> **Substrat · eingebettet** · Oberflächen: **Bibliothek**
+> **Commons · eingebettet** · Oberflächen: **Bibliothek**
 
 ## Oberflächen
 
