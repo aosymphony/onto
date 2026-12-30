@@ -221,6 +221,7 @@ mod tests {
             ("ontos-db-mariadb-galera", "mariadb"),
             ("ontos-db-mssql-ag", "microsoft.sql_server"),
             ("ontos-db-ora-exa-rac", "oracle.db"),
+            ("ontos-db-db2-purescale", "ibm.db2"),
             ("ontos-db-db2-zos", "ibm.db2"),
             ("ontos-db-mongodb-atlas", "mongodb"),
             ("ontos-db-sap-hana", "sap.hana"),
